@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
+import BreadcrumbLd from "@/components/ui/BreadcrumbLd";
 import Card from "@/components/ui/Card";
 import Media from "@/components/ui/Media";
 import { getAllPosts } from "@/lib/blog";
@@ -84,6 +85,7 @@ export default function BlogPage() {
       </section>
 
       <Footer />
+      <BreadcrumbLd trail={[{ name: "Blog", path: "/blog" }]} />
     </>
   );
 }

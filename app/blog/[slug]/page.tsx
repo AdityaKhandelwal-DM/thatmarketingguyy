@@ -7,6 +7,7 @@ import Button from "@/components/ui/Button";
 import Media from "@/components/ui/Media";
 import BreadcrumbLd from "@/components/ui/BreadcrumbLd";
 import { getAllPosts, getPost } from "@/lib/blog";
+import { stats } from "@/lib/stats";
 
 export function generateStaticParams() {
   return getAllPosts().map((p) => ({ slug: p.slug }));
@@ -123,6 +124,31 @@ export default async function PostPage({
             className="prose-post w-full max-w-[760px] mx-auto px-4 sm:px-6 lg:px-10"
             dangerouslySetInnerHTML={{ __html: post.html }}
           />
+          {/* Author box: who wrote this and why they're worth listening to (E-E-A-T). */}
+          <div className="w-full max-w-[760px] mx-auto px-4 sm:px-6 lg:px-10 mt-12">
+            <div className="flex flex-col sm:flex-row gap-5 items-start bg-bg-light border border-border rounded-card p-6">
+              <Media
+                src="aditya-square"
+                alt="Aditya Khandelwal, performance marketing expert"
+                className="w-16 h-16 rounded-full flex-none"
+                sizes="64px"
+              />
+              <div>
+                <div className="text-[12px] tracking-[.06em] uppercase font-semibold text-text-muted">Written by</div>
+                <div className="text-[17px] font-bold text-text-primary mt-0.5">Aditya Khandelwal</div>
+                <p className="text-[14px] text-text-secondary leading-relaxed mt-2">
+                  Performance marketing expert running Meta Ads and Google Ads for clinics, restaurants, resorts,
+                  D2C brands and local businesses since 2021, across {stats.accounts} ad accounts and {stats.spend} (~{stats.spendUsd}) of
+                  spend. Founder of Indian Blocks Print, his own D2C brand.
+                </p>
+                <div className="flex flex-wrap gap-x-4 gap-y-1 mt-3 text-[13px] font-semibold">
+                  <Link href="/about" className="text-primary hover:text-primary-dark">About Aditya</Link>
+                  <Link href="/results" className="text-primary hover:text-primary-dark">Results</Link>
+                  <a href="https://www.linkedin.com/in/aditya-khandelwal-performance-marketer/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary-dark">LinkedIn</a>
+                </div>
+              </div>
+            </div>
+          </div>
           {/* Guides and case studies are written to help first, so they end with
               one quiet line instead of the contact box. Other posts keep the box:
               /contact plus the service page that matches the post's platform. */}

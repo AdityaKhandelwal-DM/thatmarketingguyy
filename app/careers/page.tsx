@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
+import BreadcrumbLd from "@/components/ui/BreadcrumbLd";
 import Button from "@/components/ui/Button";
 import Card from "@/components/ui/Card";
 import Media from "@/components/ui/Media";
@@ -195,6 +196,7 @@ export default function CareersPage() {
       </section>
 
       <Footer />
+      <BreadcrumbLd trail={[{ name: "Careers", path: "/careers" }]} />
     </>
   );
 }
