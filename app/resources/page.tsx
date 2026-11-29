@@ -48,7 +48,7 @@ const faqsResources = [
   { q: "Is there a free Facebook ads checklist for small business?",
     a: "It's being written. The \"Stop Wasting Ad Budget\" checklist is first in the queue of seven, and it covers the mistakes that turn up most often in real accounts: the wrong campaign objective, creative that's gone stale, and results judged before the learning phase has finished. Ask for it and you'll get it the day it's done." },
   { q: "Are the guides really free?",
-    a: "They will be. No email wall, no card details, no trial that quietly becomes a charge. They aren't published yet, which is why nothing here asks you to sign up for a download that doesn't exist." },
+    a: "Yes. They aren't published yet. Tell me which one you need and I'll send it as soon as it's done." },
   { q: "Why Instagram DM instead of a download button?",
     a: "Two reasons. It skips the email-capture routine nobody enjoys, and a DM means I can send one follow-up tip that fits your business rather than a generic sequence. If DMs aren't your thing, the contact page reaches me the same way." },
   { q: "Which guide should I start with?",
@@ -70,13 +70,12 @@ export default function ResourcesPage() {
               <div className="text-[11px] tracking-[.06em] text-text-muted mb-4">
                 <Link href="/" className="hover:text-primary transition-colors duration-[250ms]">Home</Link> / Free PDFs
               </div>
-              <span className="eyebrow block mb-5">Coming soon, and free when it lands</span>
+              <span className="eyebrow block mb-5">Coming soon</span>
               <h1 className="text-[clamp(28px,4.5vw,56px)] font-bold text-text-primary max-w-[760px] leading-[1.08]">
 7 free guides to stop wasting your ad budget.
               </h1>
               <p className="text-[17px] md:text-[18px] text-text-secondary mt-5 max-w-[620px] leading-[1.7]">
-I&apos;m writing these now. No fluff and no email gymnastics when they land, and
-                nothing to pay. Tell me which one you need most and I&apos;ll send it first.
+I&apos;m writing these now. Tell me which one you need most and I&apos;ll send it first.
               </p>
             </div>
             <Media

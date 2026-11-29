@@ -1,0 +1,56 @@
+{
+ "type": "compare",
+ "eyebrow": "CTR calculator",
+ "title": "Same spend, same impressions, very different clicks",
+ "highlight": "very different clicks",
+ "platforms": [
+  "meta",
+  "google-ads"
+ ],
+ "left": {
+  "name": "0.8% CTR",
+  "rows": [
+   [
+    "Spend",
+    "500"
+   ],
+   [
+    "Impressions",
+    "60,000"
+   ],
+   [
+    "Clicks",
+    "480"
+   ],
+   [
+    "Cost per click",
+    "1.04"
+   ]
+  ],
+  "verdict": "The ad isn't stopping people"
+ },
+ "right": {
+  "name": "2.5% CTR",
+  "rows": [
+   [
+    "Spend",
+    "500"
+   ],
+   [
+    "Impressions",
+    "60,000"
+   ],
+   [
+    "Clicks",
+    "1,500"
+   ],
+   [
+    "Cost per click",
+    "0.33"
+   ]
+  ],
+  "verdict": "Three times the clicks for the same money",
+  "good": true
+ },
+ "takeaway": "Then check what happens after the click: a high CTR only matters if those clicks convert."
+}

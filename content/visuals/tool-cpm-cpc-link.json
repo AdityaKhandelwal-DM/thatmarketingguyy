@@ -1,0 +1,56 @@
+{
+ "type": "compare",
+ "eyebrow": "CPM calculator",
+ "title": "Same CPM, different CTR, different cost per click",
+ "highlight": "different cost per click",
+ "platforms": [
+  "meta",
+  "google-ads"
+ ],
+ "left": {
+  "name": "Ad A",
+  "rows": [
+   [
+    "CPM",
+    "10.00"
+   ],
+   [
+    "CTR",
+    "0.5%"
+   ],
+   [
+    "Clicks per 1,000 views",
+    "5"
+   ],
+   [
+    "Cost per click",
+    "2.00"
+   ]
+  ],
+  "verdict": "Impressions bought, few clicks"
+ },
+ "right": {
+  "name": "Ad B",
+  "rows": [
+   [
+    "CPM",
+    "10.00"
+   ],
+   [
+    "CTR",
+    "2.0%"
+   ],
+   [
+    "Clicks per 1,000 views",
+    "20"
+   ],
+   [
+    "Cost per click",
+    "0.50"
+   ]
+  ],
+  "verdict": "Same price to be seen, 4× cheaper clicks",
+  "good": true
+ },
+ "takeaway": "CPC = CPM ÷ (CTR × 1,000). Check CPM first to see why clicks got dearer."
+}

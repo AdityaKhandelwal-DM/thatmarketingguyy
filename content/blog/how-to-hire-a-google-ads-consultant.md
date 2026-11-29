@@ -14,7 +14,7 @@ I've also made the mistakes a bad consultant makes, and I publish them. These ar
 
 ## What does a Google Ads consultant do?
 
-A Google Ads consultant reviews and runs your account: choosing the searches you pay for, writing ads, setting bids and budgets, making sure calls and forms are tracked, blocking wasted searches every week, and reporting cost per enquiry. Some only audit and advise; others manage the account month to month. Ask which one you're getting.
+A Google Ads consultant reviews and runs your account: choosing the searches you pay for, writing ads, setting bids and budgets, making sure calls and forms are tracked, blocking wasted searches every week, and reporting cost per enquiry. Some only audit and advise; others manage the account month to month. Ask which one you're getting. Most hiring starts with a first call, so it helps to know [what a good Google Ads consultation should cover](/blog/google-ads-consultation) before you book one.
 
 ## How much does a Google Ads consultant cost?
 

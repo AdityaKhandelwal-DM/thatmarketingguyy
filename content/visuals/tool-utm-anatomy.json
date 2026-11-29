@@ -1,0 +1,32 @@
+{
+ "type": "steps",
+ "eyebrow": "UTM builder",
+ "title": "How a tagged link is built",
+ "highlight": "tagged link",
+ "platforms": [
+  "analytics"
+ ],
+ "steps": [
+  {
+   "title": "Your page",
+   "detail": "example.com/offer"
+  },
+  {
+   "title": "utm_source",
+   "detail": "Where: facebook, newsletter, whatsapp"
+  },
+  {
+   "title": "utm_medium",
+   "detail": "How: paid_social, email, messaging"
+  },
+  {
+   "title": "utm_campaign",
+   "detail": "Which campaign: spring_sale"
+  },
+  {
+   "title": "utm_content",
+   "detail": "Which ad or link (optional)"
+  }
+ ],
+ "takeaway": "Lowercase, no spaces, the same names every time, and never on internal links."
+}

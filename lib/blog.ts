@@ -33,7 +33,7 @@ export interface Post extends PostMeta {
   faq: FaqItem[];
 }
 
-function parseFrontmatter(raw: string): { meta: Record<string, string>; body: string } {
+export function parseFrontmatter(raw: string): { meta: Record<string, string>; body: string } {
   const m = raw.match(/^---\n([\s\S]*?)\n---\n?/);
   if (!m) return { meta: {}, body: raw };
   const meta: Record<string, string> = {};
@@ -50,13 +50,17 @@ function escapeHtml(s: string): string {
 
 /** inline: bold, italic, links. Runs on already-escaped text. */
 function inline(s: string): string {
+  // `code` first, so its contents aren't treated as bold, italics or links
+  const codes: string[] = [];
+  s = s.replace(/`([^`]+)`/g, (_, c) => `\u0000${codes.push(c) - 1}\u0000`);
   return s
     .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
     .replace(/(^|[^*])\*([^*\n]+)\*/g, "$1<em>$2</em>")
     .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, t, h) => {
       const ext = /^https?:\/\//.test(h) && !h.includes("thatmarketingguyy.com");
       return `<a href="${h}"${ext ? ' target="_blank" rel="noopener noreferrer"' : ""}>${t}</a>`;
-    });
+    })
+    .replace(/\u0000(\d+)\u0000/g, (_, i) => `<code>${codes[Number(i)]}</code>`);
 }
 
 /** Minimal markdown → HTML: h2/h3, p, ul/ol, blockquote, hr. */
@@ -79,8 +83,28 @@ export function renderMarkdown(md: string): string {
     }
   };
 
+  // Tables: consecutive "| a | b |" lines; the second line is the |---| rule.
+  let table: string[][] = [];
+  const cells = (t: string) => t.replace(/^\||\|$/g, "").split("|").map((c) => c.trim());
+  const flushTable = () => {
+    if (!table.length) return;
+    const [head, ...rows] = table;
+    out.push(
+      `<div class="table-wrap"><table><thead><tr>${head.map((c) => `<th>${inline(c)}</th>`).join("")}</tr></thead><tbody>` +
+        rows.map((r) => `<tr>${r.map((c) => `<td>${inline(c)}</td>`).join("")}</tr>`).join("") +
+        `</tbody></table></div>`
+    );
+    table = [];
+  };
+
   for (const line of lines) {
     const t = line.trim();
+    if (t.startsWith("|") && t.endsWith("|")) {
+      flushPara(); flushList();
+      if (!/^\|[\s:|-]+\|$/.test(t)) table.push(cells(t));
+      continue;
+    }
+    flushTable();
     if (!t) { flushPara(); flushList(); continue; }
 
     const img = t.match(/^!\[([^\]]*)\]\(([^)\s]+)\)$/);
@@ -88,7 +112,7 @@ export function renderMarkdown(md: string): string {
       flushPara(); flushList();
       const src = img[2].startsWith("/") ? img[2] : `/images/${img[2]}.webp`;
       out.push(
-        `<figure><img src="${src}" alt="${img[1]}" width="1200" height="800" loading="lazy" />` +
+        `<figure><img src="${src}" alt="${img[1]}" width="1200" height="675" loading="lazy" />` +
           (img[1] ? `<figcaption>${img[1]}</figcaption>` : "") +
           `</figure>`
       );
@@ -119,7 +143,7 @@ export function renderMarkdown(md: string): string {
       para.push(t);
     }
   }
-  flushPara(); flushList();
+  flushTable(); flushPara(); flushList();
   return out.join("\n");
 }
 

@@ -1,0 +1,16 @@
+{
+  "type": "map",
+  "eyebrow": "The Lead-to-Booking Decision Map",
+  "title": "What needs fixing first in a Meta account",
+  "highlight": "fixing first",
+  "platforms": ["meta"],
+  "columns": ["Constraint", "Signal you can see", "First decision"],
+  "rows": [
+    { "name": "Tracking", "cells": ["Ads Manager and your bookings disagree", "Fix Pixel, Conversions API and events"] },
+    { "name": "Objective", "cells": ["Results that aren't the result you want", "Match the objective to the real action"] },
+    { "name": "Offer & creative", "cells": ["People see the ad but don't act", "Give a reason to act this week"] },
+    { "name": "Follow-up", "cells": ["Leads arrive, few become conversations", "Reply the same day, move to WhatsApp"] },
+    { "name": "Economics", "cells": ["Bookings come, but cost too much", "Judge cost per booking, then scale"] }
+  ],
+  "takeaway": "Fix them in this order. Cheaper leads don't help if Meta can't see bookings or nobody replies."
+}

@@ -51,7 +51,7 @@ const feed: { img: string; alt: string }[] = [
 // ─── Page ─────────────────────────────────────────────────────────────────────
 
 export const metadata: Metadata = {
-  title: "About Aditya Khandelwal, Performance Marketing Consultant",
+  title: { absolute: "Aditya Khandelwal | That Marketing Guy, Ads Consultant" },
   description:
     "Performance marketing consultant in Jaipur, India, working with SME owners in the US, UK, UAE, Australia and Singapore. Meta Ads, Google Ads, local SEO.",
   alternates: { canonical: "/about" },
@@ -74,9 +74,6 @@ export default function AboutPage() {
           <h1 className="text-[clamp(28px,4.5vw,56px)] font-bold text-text-primary max-w-[820px] leading-[1.08]">
             I&apos;m Aditya. Here&apos;s what I can do <span className="text-primary">for you.</span>
           </h1>
-          <p className="text-[17px] md:text-[18px] text-text-secondary mt-5 max-w-[640px] leading-[1.7]">
-            Not a credentials dump. Not a timeline. Just the honest answer to: &ldquo;Why should I listen to this guy?&rdquo;
-          </p>
         </div>
       </section>
 
@@ -166,9 +163,6 @@ export default function AboutPage() {
             <h2 className="text-[clamp(22px,3.3vw,42px)] font-bold text-text-primary">
               Marketing, broken down in minutes.
             </h2>
-            <p className="text-[15px] md:text-[17px] text-text-secondary mt-3">
-              Real campaigns. Real numbers. Explained on screen. No theory slides.
-            </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal-stagger">
             {reels.map((v) => (

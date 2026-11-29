@@ -1,0 +1,39 @@
+{
+ "type": "flow",
+ "eyebrow": "Break-even ROAS calculator",
+ "title": "From order value to your break-even ROAS",
+ "highlight": "break-even ROAS",
+ "platforms": [
+  "meta",
+  "google-ads"
+ ],
+ "steps": [
+  {
+   "label": "Order value",
+   "value": "60.00",
+   "note": "What the customer pays"
+  },
+  {
+   "label": "Costs per order",
+   "value": "−29.80",
+   "note": "Product, shipping, fees, other"
+  },
+  {
+   "label": "Profit before ads",
+   "value": "30.20",
+   "note": "Most you can pay per sale"
+  },
+  {
+   "label": "Margin",
+   "value": "50.3%",
+   "note": "30.20 ÷ 60"
+  },
+  {
+   "label": "Break-even ROAS",
+   "value": "1.99×",
+   "note": "1 ÷ 50.3%"
+  }
+ ],
+ "leak": 4,
+ "takeaway": "Below 1.99× every order loses money once the ads are paid for."
+}

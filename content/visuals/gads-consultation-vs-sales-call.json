@@ -1,0 +1,19 @@
+{
+  "type": "compare",
+  "eyebrow": "Before you book",
+  "title": "A real consultation vs a sales call",
+  "highlight": "real consultation",
+  "platforms": ["google-ads"],
+  "left": {
+    "name": "Sales call",
+    "rows": [["Looks at your search terms", "No"], ["Checks conversion tracking", "No"], ["Asks about your margins", "Rarely"], ["You leave with", "A price"]],
+    "verdict": "You still don't know what's wrong"
+  },
+  "right": {
+    "name": "Real consultation",
+    "rows": [["Looks at your search terms", "Yes"], ["Checks conversion tracking", "Yes"], ["Asks about your margins", "First"], ["You leave with", "A written plan"]],
+    "verdict": "You could fix the top problem yourself",
+    "good": true
+  },
+  "takeaway": "Judge the call by what you can act on afterwards, not by how it felt."
+}

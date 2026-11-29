@@ -10,9 +10,22 @@ the correct result: an empty day is better than a weak post.
 
 | Type (`type:` in frontmatter) | What it is | Length | Ending |
 |---|---|---|---|
-| `post` (default) | Answers a question someone asks **before hiring** (cost, agency vs freelancer, red flags, not working…). | 600–1,200 words | Normal contact box. |
-| `guide` | **Industry playbook:** "Facebook ads for [business]" / "Google Ads for [business]". Written to help the owner run ads themselves, step by step, for that kind of business. | 1,200–2,000 words | One quiet line offering help (the site renders it). No sales pitch in the body. |
-| `case-study` | **Breakdown of real businesses that grew with Meta or Google ads**, built from published, citable sources, plus Aditya's own analysis and one comparable campaign of his. | 1,000–1,600 words | One quiet line offering help (the site renders it). |
+| `post` (default) | Answers a question someone asks **before hiring** (cost, agency vs freelancer, red flags, not working…). Built on the **problem-post outline** in README.md: diagnosis order, "what I check" per item, real-number examples, a named framework, "what I would not do first", FAQ. | 1,800–2,800 words | Normal contact box. |
+| `guide` | **Industry playbook:** "Facebook ads for [business]" / "Google Ads for [business]". Written to help the owner run ads themselves, step by step, for that kind of business. | 1,800–2,500 words | One quiet line offering help (the site renders it). No sales pitch in the body. |
+| `case-study` | **Breakdown of real businesses that grew with Meta or Google ads**, built from published, citable sources, plus Aditya's own analysis and one comparable campaign of his. | 1,500–2,200 words | One quiet line offering help (the site renders it). |
+
+**Every post carries visuals:** a custom banner plus **2–4 explanatory
+visuals** (funnel, before/after comparison, the named framework, a checklist
+or steps), made with `scripts/make-visuals.mjs` from specs in
+`content/visuals/` (see content/blog/README.md). Each visual explains one idea
+from the text with real or clearly labelled hypothetical numbers; no
+decorative images.
+
+**Hiring pages** (`/facebook-ads-expert`, `/google-ads-expert`) carry a
+2,000–3,000 word long-form section in `content/pages/<page>.md` under the
+cards: what to expect, right fit, experience with context, a decision map,
+cheap vs real results, the first 30 days, how to choose, fees vs ad spend,
+onboarding questions. Same truth rules as posts.
 
 Guides and case studies exist to help first. The only link to hiring Aditya
 inside the body is at most one natural sentence near the end (e.g. "if you'd
@@ -87,7 +100,12 @@ site adds a quiet line under the post automatically.
   numbers.
 - **One first-hand detail** that no other post on the site uses: a specific
   case, a mistake, a step Aditya actually takes.
-- **Length fits the question and the type** (see section 0). Never pad to hit a count;
+- **No filler lines.** No reassurance or disclaimer taglines ("plain-English",
+  "no fluff", "no email needed", "numbers unmodified, names withheld",
+  "honest answer"). State facts where they help the reader; otherwise leave
+  them out.
+- **Length fits the question and the type** (see section 0). Depth comes from
+  more checks, examples and decisions, never from padding. Never pad to hit a count;
   never stretch a one-paragraph answer into a post (that one belongs in an
   FAQ on an existing post).
 - **Truth.** Only verified numbers; hypotheticals labelled; no platform

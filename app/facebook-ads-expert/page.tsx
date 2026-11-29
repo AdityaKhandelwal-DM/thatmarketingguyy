@@ -2,7 +2,11 @@ import type { Metadata } from "next";
 import ServicePage from "@/components/service/ServicePage";
 import { MetaLogo } from "@/components/ui/BrandLogos";
 import { SearchCheck, Target, Clapperboard, Users, TrendingUp, BarChart3 } from "lucide-react";
+import fs from "fs";
+import path from "path";
 import { stats } from "@/lib/stats";
+
+const ARTICLE = fs.readFileSync(path.join(process.cwd(), "content", "pages", "facebook-ads-expert.md"), "utf8");
 
 /*
  * Hire-intent page for "facebook ads expert / specialist / freelancer".
@@ -104,7 +108,6 @@ export default function FacebookAdsExpertPage() {
         { k: "Form leads", v: stats.metaLeads },
         { k: "Best ROAS", v: "8.2×", sub: "textile D2C" },
       ]}
-      statsNote="Lifetime figures pulled from Meta's own reporting, last synced 30 Oct 2026. The 8.2× ROAS is a pre-2023 engagement reported from my own records, because that ad account has since closed."
       headings={{
         services: "What I do as your Facebook ads specialist",
         industries: "Industries I run Facebook ads for",
@@ -160,7 +163,7 @@ export default function FacebookAdsExpertPage() {
           ],
         },
       ]}
-      casesNote="Each card is a single campaign, not an account total. These ran in India, where Meta's auction is much cheaper than in the US, UK or UAE, so expect a higher cost per lead in your market. What carries over is the method: the right objective, an offer worth replying to, and cutting what doesn't work."
+      article={{ eyebrow: "Before you hire", heading: "What to expect from a Facebook ads expert", markdown: ARTICLE }}
       remote={[
         {
           title: "You own the ad account",

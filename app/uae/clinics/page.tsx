@@ -55,7 +55,7 @@ const steps = [
     n: "03",
     title: "A weekly WhatsApp report you can read",
     body:
-      "Every week, in plain English: what was spent, how many calls came in, what each call cost. No 40-page PDF, no impressions dashboard. If you cannot explain your own numbers back to me, I have not done my job.",
+      "Every week: what was spent, how many calls came in, and what each call cost. If you cannot explain your own numbers back to me, I have not done my job.",
   },
 ];
 
@@ -419,11 +419,6 @@ export default function UaeClinicsLanding() {
             ))}
           </div>
 
-          <p className="text-[12.5px] text-text-muted mt-5 max-w-[70ch]">
-            Client names are withheld until each case study is published with written
-            permission. On the call I screen-share the live account so you can see the
-            numbers yourself.
-          </p>
         </div>
       </section>
 

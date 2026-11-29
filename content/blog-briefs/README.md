@@ -25,14 +25,14 @@ brief wins on structure, keywords and links.
 | **Search intent** | Stated in the brief (commercial investigation / informational-with-hire-intent / local). The opening paragraph must answer that intent immediately. |
 | **Featured-snippet answer** | The paragraph straight after the named H2 answers the question in 40–55 words, plainly, before any nuance. Lists of steps use a numbered list. |
 | **H2/H3 outline** | Follow the brief's order. H2s are the main questions; H3s split an H2 only when there are 2+ distinct parts. No skipped levels (no H3 straight under H1). |
-| **FAQ section** | `## Frequently asked questions`, then 3–4 `### Question?` each followed by a 1–3 sentence answer. Put it just before the closing section. The site turns this into FAQPage structured data automatically, so the questions must be real searcher questions and the answers must stand alone. |
+| **FAQ section** | `## Frequently asked questions`, then 5–7 `### Question?` each followed by a 1–3 sentence answer. Put it just before the closing section. The site turns this into FAQPage structured data automatically, so the questions must be real searcher questions and the answers must stand alone. |
 | **Proof points** | Only the figures listed in the brief (all from /results or the homepage). ₹ always with ~$ equivalent. Always say these are Indian campaigns and costs differ abroad. Hypotheticals are labelled "hypothetical". |
 | **E-E-A-T** | First person, real experience, one failure or limitation stated honestly, author is Aditya (added automatically). |
 | **Internal links** | 4–6 per post, descriptive anchors (never "click here"): the matching service page, /results, /contact, and the related posts the brief names. Every new post must also be linked FROM one older post (the brief names it): add one natural sentence with the link to that older post in the same commit. |
 | **External link** | Max one, only to an official source (Google Ads Help, Meta Business Help Centre) when the brief asks for it. |
-| **Images** | Banner: `public/images/blog-<slug>.webp`, 1200×630, headline from the brief, platform mark (Meta infinity for Facebook/Instagram, Google Ads mark for Google). 1–2 inline images from `public/images/` with a real-sentence caption that ideally contains a secondary keyword. |
+| **Images** | Banner: `public/images/blog-<slug>.webp`, 1200×630, headline from the brief, platform mark (Meta infinity for Facebook/Instagram, Google Ads mark for Google), made with `scripts/make-visuals.mjs` (spec `content/visuals/blog-<slug>.json`, type `banner`). Plus **2–4 explanatory visuals** (types `flow`, `compare`, `map`, `checklist`, `steps`), spec files `content/visuals/<short-slug>-<name>.json`, placed right after the paragraph they explain with `![caption](id)`. The caption is a real sentence, ideally with a secondary keyword. The brief lists each visual: type, what it shows, the numbers it uses. |
 | **CTA** | The closing section points to /results then /contact, in plain words. The site adds the contact box and service button itself; do not duplicate it. |
-| **Length & readability** | 900–1,200 words (posts can go to 1,200 when the brief has an FAQ). Paragraphs ≤ 4 sentences, sentences mostly under 20 words, one idea per paragraph, bullets for lists of 3+. |
+| **Length & readability** | Per RULES.md section 0: `post` 1,800–2,800, `guide` 1,800–2,500, `case-study` 1,500–2,200. Short paragraphs (1–3 sentences, single-line punches allowed), sentences mostly under 20 words, one idea per paragraph, bullets for lists of 3+. Tables (`| a | b |`) for comparisons of 3+ rows. |
 | **Schema** | Article + BreadcrumbList are automatic. FAQPage comes from the FAQ section. Nothing to add by hand. |
 | **Freshness** | When an existing post is meaningfully refreshed, add `updated: YYYY-MM-DD` to its frontmatter (feeds dateModified). |
 
@@ -45,6 +45,33 @@ brief wins on structure, keywords and links.
   Raw notes in `../marketing/seo-research/` (outside this repo).
 - Goal until ~Mar 2027: hire-intent searches from the US, UK, UAE, Australia
   and Singapore. DIY/how-to topics stay parked.
+
+## Standard outline — `post` (problem / hiring question)
+
+The structure that makes a post read like an expert working through a real
+account. Headings in the searcher's words; keyword in the first H2.
+
+1. **Opening scene (3–6 short lines):** the reader's situation as they see it
+   ("Your ads are live… But the phone isn't ringing."), the wrong conclusion
+   they're tempted by, then what this post will do. Keyword in the first 100
+   words. One sentence of context on where Aditya's numbers come from.
+2. `## [The question]?` — the 40–55 word snippet answer.
+3. `## First: [define / find where it breaks]` — the reader writes their own
+   numbers into stages before changing anything. Visual: `flow`.
+4. `## The [N] [reasons / checks / signs]` — numbered H3s. Each item uses the
+   same bold labels: **What it looks like:** / **What I check:** /
+   **From my accounts:** (a verified /results figure, ₹ with ~$) or
+   **A hypothetical, not a client:** (labelled). At least one item gets a
+   `compare` visual with real before/after numbers.
+5. `## The [Named] Map / Framework` — Aditya's own diagnostic framework for
+   this problem, 4–6 stages with "signal" and "first move". Visual: `map`.
+   Name it once, plainly (e.g. "The Ad-to-Customer Leak Map").
+6. `## If you see this, check this first` — 4–6 "symptom: check" bullets.
+7. `## What I would not do first` — 3–5 bullets of tempting wrong moves.
+8. Optional H2 for an adjacent question (e.g. "ads not showing at all").
+9. `## Frequently asked questions` — 5–7 real questions.
+10. Closing H2: the one idea to remember, then links to the matching hiring
+    page, /results and /contact in one or two plain sentences.
 
 ## Standard outline — `guide` (industry playbook)
 

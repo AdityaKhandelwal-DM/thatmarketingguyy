@@ -1,0 +1,28 @@
+{
+ "type": "steps",
+ "eyebrow": "WhatsApp link generator",
+ "title": "A click-to-chat link in four steps",
+ "highlight": "click-to-chat link",
+ "platforms": [
+  "whatsapp"
+ ],
+ "steps": [
+  {
+   "title": "Number",
+   "detail": "Country code + number, no plus, no leading 0."
+  },
+  {
+   "title": "Message",
+   "detail": "A short pre-filled line saying what they want."
+  },
+  {
+   "title": "Link",
+   "detail": "wa.me/447700900123?text=Hi…"
+  },
+  {
+   "title": "Share",
+   "detail": "Website, Instagram bio, Business Profile, QR codes."
+  }
+ ],
+ "takeaway": "The link only works if someone replies quickly. Set an away message."
+}

@@ -1,0 +1,13 @@
+{
+  "type": "banner",
+  "eyebrow": "Meta Ads diagnosis",
+  "title": "Facebook ads not working? 9 things I check",
+  "highlight": "9 things I check",
+  "platforms": ["meta", "instagram"],
+  "side": {
+    "kind": "stat",
+    "label": "Cost per lead, objective fixed",
+    "value": "₹45",
+    "note": "Was ₹21,691 on the wrong objective. Same audience, same creative."
+  }
+}

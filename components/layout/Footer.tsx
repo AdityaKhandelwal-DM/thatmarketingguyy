@@ -29,6 +29,7 @@ export default function Footer() {
               { label: "Facebook Ads Expert", href: "/facebook-ads-expert" },
               { label: "Google Ads Expert",   href: "/google-ads-expert" },
               { label: "Results",   href: "/results" },
+              { label: "Free Marketing Tools", href: "/free-digital-marketing-tools" },
               { label: "Free PDFs", href: "/resources" },
               { label: "Learn",     href: "/learn" },
               { label: "Blog",      href: "/blog" },

@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     template: "%s | thatmarketingguy",
   },
   description:
-    `I run Meta and Google Ads for small businesses worldwide. ${stats.spendUsd}+ managed, ${stats.leads} leads, 8.2× best ROAS. No agency jargon, no long contracts.`,
+    `I run Meta and Google Ads for small businesses worldwide. ${stats.spendUsd}+ managed, ${stats.leads} leads, 8.2× best ROAS.`,
   alternates: { canonical: "/" },
   openGraph: {
     siteName: "thatmarketingguy",
@@ -47,10 +47,22 @@ const personLd = {
   address: { "@type": "PostalAddress", addressLocality: "Jaipur", addressCountry: "IN" },
 };
 
+// Site name for Google's results. People search the brand with spaces
+// ("that marketing guy"), so that spelling is the name and the one-word
+// forms are alternates.
+const websiteLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "That Marketing Guy",
+  alternateName: ["thatmarketingguy", "thatmarketingguyy", "Aditya Khandelwal"],
+  url: "https://www.thatmarketingguyy.com/",
+};
+
 const serviceLd = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   name: "thatmarketingguy",
+  alternateName: "That Marketing Guy",
   url: "https://www.thatmarketingguyy.com",
   founder: { "@type": "Person", name: "Aditya Khandelwal" },
   areaServed: ["US", "GB", "AE", "AU", "SG", "IN"],
@@ -77,6 +89,10 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceLd) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteLd) }}
         />
       </body>
     </html>

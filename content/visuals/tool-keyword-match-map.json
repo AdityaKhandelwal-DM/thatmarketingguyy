@@ -1,0 +1,45 @@
+{
+ "type": "map",
+ "eyebrow": "Keyword match type generator",
+ "title": "Three match types, three levels of control",
+ "highlight": "levels of control",
+ "platforms": [
+  "google-ads"
+ ],
+ "columns": [
+  "Match type",
+  "Written as",
+  "Can show your ad for"
+ ],
+ "rows": [
+  {
+   "name": "Broad",
+   "cells": [
+    "emergency dentist",
+    "Related searches, even without your words"
+   ]
+  },
+  {
+   "name": "Phrase",
+   "cells": [
+    "\"emergency dentist\"",
+    "Searches including your meaning, with extra words"
+   ]
+  },
+  {
+   "name": "Exact",
+   "cells": [
+    "[emergency dentist]",
+    "Searches with the same meaning"
+   ]
+  },
+  {
+   "name": "Negative",
+   "cells": [
+    "-jobs (in a negative list)",
+    "Blocks searches you never want to pay for"
+   ]
+  }
+ ],
+ "takeaway": "Start tighter on small budgets. Check the search terms report every week."
+}

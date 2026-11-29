@@ -6,6 +6,8 @@ import Media from "@/components/ui/Media";
 import FAQ, { type FAQItem } from "@/components/ui/FAQ";
 import BreadcrumbLd from "@/components/ui/BreadcrumbLd";
 import { Check, type LucideIcon } from "lucide-react";
+import { renderMarkdown } from "@/lib/blog";
+import { fillStats } from "@/lib/stats";
 
 /*
  * Shared layout for the hire-intent service pages (/facebook-ads-expert,
@@ -36,13 +38,19 @@ export interface ServicePageProps {
   PlatformLogo: React.ComponentType<{ className?: string }>;
   platformName: string;
   stats: { k: string; v: string; sub?: string }[];
-  statsNote: string;
+  statsNote?: string;
   /** Section H2s — written per page so each carries a keyword variant */
   headings: { services: string; industries: string; proof: string; remote: string; steps: string; faq: string };
   services: { icon: LucideIcon; title: string; desc: string }[];
   industries: { title: string; desc: string }[];
   cases: ServiceCase[];
-  casesNote: string;
+  casesNote?: string;
+  /**
+   * Long-form hiring guide in blog Markdown (tables and visuals allowed),
+   * rendered after the proof section. The depth that makes a hiring page
+   * rank: approach, decision framework, fees, how to choose, onboarding.
+   */
+  article?: { eyebrow: string; heading: string; markdown: string };
   remote: { title: string; desc: string }[];
   steps: { title: string; desc: string }[];
   faqs: FAQItem[];
@@ -154,7 +162,7 @@ export default function ServicePage(p: ServicePageProps) {
               </div>
             ))}
           </div>
-          <p className="text-[12px] text-text-muted mt-3 max-w-[820px]">{p.statsNote}</p>
+          {p.statsNote && <p className="text-[12px] text-text-muted mt-3 max-w-[820px]">{p.statsNote}</p>}
         </div>
       </section>
 
@@ -232,9 +240,23 @@ export default function ServicePage(p: ServicePageProps) {
               </div>
             ))}
           </div>
-          <p className="text-[12px] text-text-muted mt-4 max-w-[820px]">{p.casesNote}</p>
+          {p.casesNote && <p className="text-[12px] text-text-muted mt-4 max-w-[820px]">{p.casesNote}</p>}
         </div>
       </section>
+
+      {/* ══ LONG-FORM HIRING GUIDE ═══════════════════════════════════════════ */}
+      {p.article && (
+        <section className="py-10 md:py-16 lg:py-20">
+          <div className="w-full max-w-[760px] mx-auto px-4 sm:px-6 lg:px-10">
+            <span className="eyebrow block mb-4">{p.article.eyebrow}</span>
+            <h2 className="text-[clamp(22px,3.3vw,40px)] font-bold text-text-primary mb-2">{p.article.heading}</h2>
+            <div
+              className="prose-post"
+              dangerouslySetInnerHTML={{ __html: renderMarkdown(fillStats(p.article.markdown)) }}
+            />
+          </div>
+        </section>
+      )}
 
       {/* ══ WORKING REMOTELY ══════════════════════════════════════════════════ */}
       <section className="py-10 md:py-16 lg:py-20">

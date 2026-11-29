@@ -1,0 +1,28 @@
+{
+ "type": "steps",
+ "eyebrow": "Google review link generator",
+ "title": "From Place ID to more Google reviews",
+ "highlight": "more Google reviews",
+ "platforms": [
+  "gbp"
+ ],
+ "steps": [
+  {
+   "title": "Find your Place ID",
+   "detail": "Search your business in Google's Place ID Finder."
+  },
+  {
+   "title": "Make the link",
+   "detail": "Paste the ID; copy the direct review link."
+  },
+  {
+   "title": "Ask at the right moment",
+   "detail": "WhatsApp, SMS, email or a QR code after the visit."
+  },
+  {
+   "title": "Reply to every review",
+   "detail": "Thank people; answer complaints calmly."
+  }
+ ],
+ "takeaway": "Ask every customer, never offer a reward, and keep asking steadily."
+}

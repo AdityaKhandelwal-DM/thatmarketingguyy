@@ -1,0 +1,16 @@
+{
+  "type": "flow",
+  "eyebrow": "Step one",
+  "title": "Find where the path from ad to customer breaks",
+  "highlight": "breaks",
+  "platforms": ["meta"],
+  "steps": [
+    { "label": "Ad seen", "note": "Wrong objective, tiny audience, tired creative" },
+    { "label": "Click or form open", "note": "No offer, ad doesn't say who it's for" },
+    { "label": "Lead or message", "note": "Slow page, long form, promise doesn't match" },
+    { "label": "Reply", "note": "Nobody calls back the same day" },
+    { "label": "Customer", "note": "Offer or sales script isn't closing" }
+  ],
+  "leak": 3,
+  "takeaway": "Fix the earliest broken stage first. Cheaper leads don't help if nobody answers them."
+}
