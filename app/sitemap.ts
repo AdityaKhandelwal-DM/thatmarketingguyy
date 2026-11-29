@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { getAllPosts } from "@/lib/blog";
+import { HUB, TOOLS, toolPath } from "@/lib/tools";
 
 const BASE = "https://www.thatmarketingguyy.com";
 
@@ -18,5 +19,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "yearly" as const,
     priority: 0.6,
   }));
-  return [...staticRoutes, ...posts];
+  const tools = [HUB.path, ...TOOLS.map((t) => toolPath(t.slug))].map((p) => ({
+    url: `${BASE}${p}`,
+    lastModified: new Date(),
+    changeFrequency: "monthly" as const,
+    priority: p === HUB.path ? 0.8 : 0.7,
+  }));
+  return [...staticRoutes, ...tools, ...posts];
 }

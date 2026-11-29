@@ -1,0 +1,19 @@
+{
+  "type": "compare",
+  "eyebrow": "Check 1 · from a real venue account",
+  "title": "Same audience, same creative. Only the objective changed.",
+  "highlight": "Only the objective changed.",
+  "platforms": ["meta"],
+  "left": {
+    "name": "Sales objective",
+    "rows": [["Audience", "Same"], ["Creative", "Same"], ["What Meta optimised for", "Purchases"], ["Cost per lead", "₹21,691"]],
+    "verdict": "Meta looked for buyers of a product the venue doesn't sell online"
+  },
+  "right": {
+    "name": "Lead objective (instant form)",
+    "rows": [["Audience", "Same"], ["Creative", "Same"], ["What Meta optimised for", "Enquiries"], ["Cost per lead", "₹45"]],
+    "verdict": "482× cheaper per enquiry",
+    "good": true
+  },
+  "takeaway": "Meta optimises for exactly what you ask for. Ask for the result you actually want."
+}

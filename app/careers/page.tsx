@@ -101,7 +101,7 @@ export default function CareersPage() {
           <div className="max-w-[640px] mb-7 md:mb-12 reveal">
             <span className="eyebrow block mb-4">How we work</span>
             <h2 className="text-[clamp(22px,3.3vw,42px)] font-bold text-text-primary">
-              No politics. No jargon. Just work.
+              Fast, clear and focused on the work.
             </h2>
             <p className="text-[15px] md:text-[17px] text-text-secondary mt-3">
               We move fast, communicate clearly, and care about the output, not the hours.

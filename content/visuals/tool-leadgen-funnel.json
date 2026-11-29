@@ -1,0 +1,34 @@
+{
+ "type": "flow",
+ "eyebrow": "Lead generation calculator",
+ "title": "What each stage of a lead funnel really costs",
+ "highlight": "really costs",
+ "platforms": [
+  "meta",
+  "google-ads"
+ ],
+ "steps": [
+  {
+   "label": "Clicks",
+   "value": "1,600",
+   "note": "1.25 each"
+  },
+  {
+   "label": "Leads",
+   "value": "120",
+   "note": "16.67 each"
+  },
+  {
+   "label": "Qualified",
+   "value": "60",
+   "note": "33.33 each"
+  },
+  {
+   "label": "Customers",
+   "value": "12",
+   "note": "166.67 each"
+  }
+ ],
+ "leak": 3,
+ "takeaway": "From 2,000 of ad spend. Judge the campaign on cost per customer, not cost per lead."
+}

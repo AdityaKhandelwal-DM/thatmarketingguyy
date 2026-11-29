@@ -1,0 +1,56 @@
+{
+ "type": "compare",
+ "eyebrow": "ROAS calculator",
+ "title": "Same 3× ROAS, opposite results",
+ "highlight": "opposite results",
+ "platforms": [
+  "meta",
+  "google-ads"
+ ],
+ "left": {
+  "name": "70% margin",
+  "rows": [
+   [
+    "Ad spend",
+    "1,000"
+   ],
+   [
+    "Revenue",
+    "3,000"
+   ],
+   [
+    "Gross profit",
+    "2,100"
+   ],
+   [
+    "Profit after ads",
+    "+1,100"
+   ]
+  ],
+  "verdict": "Making money",
+  "good": true
+ },
+ "right": {
+  "name": "20% margin",
+  "rows": [
+   [
+    "Ad spend",
+    "1,000"
+   ],
+   [
+    "Revenue",
+    "3,000"
+   ],
+   [
+    "Gross profit",
+    "600"
+   ],
+   [
+    "Profit after ads",
+    "−400"
+   ]
+  ],
+  "verdict": "Losing money on every sale"
+ },
+ "takeaway": "ROAS is a ratio of revenue. Your margin decides whether it's profit."
+}

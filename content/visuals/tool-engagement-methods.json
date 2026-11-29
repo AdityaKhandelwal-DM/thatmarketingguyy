@@ -1,0 +1,47 @@
+{
+ "type": "compare",
+ "eyebrow": "Engagement rate calculator",
+ "title": "The same carousel, measured two ways",
+ "highlight": "two ways",
+ "platforms": [
+  "instagram"
+ ],
+ "left": {
+  "name": "By followers",
+  "rows": [
+   [
+    "Interactions",
+    "530"
+   ],
+   [
+    "Divided by",
+    "12,000 followers"
+   ],
+   [
+    "Engagement rate",
+    "4.42%"
+   ]
+  ],
+  "verdict": "Easy to get, common for comparing creators"
+ },
+ "right": {
+  "name": "By reach",
+  "rows": [
+   [
+    "Interactions",
+    "530"
+   ],
+   [
+    "Divided by",
+    "7,200 reached"
+   ],
+   [
+    "Engagement rate",
+    "7.36%"
+   ]
+  ],
+  "verdict": "Fairer when few followers see each post",
+  "good": true
+ },
+ "takeaway": "Pick one method, use it every time, and say which you used."
+}

@@ -1,105 +1,168 @@
 ---
-title: Why Are My Facebook Ads Not Working? 9 Fixes From {{accounts}} Real Ad Accounts
+title: Why Are My Facebook Ads Not Working? 9 Things I Check in Every Account
 metaTitle: Facebook Ads Not Working? 9 Fixes From {{accounts}} Ad Accounts
-description: Facebook ads not working? The 9 reasons Meta ads fail that I see most, from {{accounts}} ad accounts and {{spend}} (~{{spendUsd}}) of spend, with the fix for each.
+description: Facebook ads not working? The 9 checks I run in every Meta account, from objective and offer to follow-up, with real numbers from {{accounts}} ad accounts.
 date: 2026-08-02
-updated: 2026-11-18
+updated: 2026-11-29
 keyword: why are my facebook ads not working
-image: work_dashboard
+image: blog-why-are-my-facebook-ads-not-working
 ---
 
-Why are my Facebook ads not working? In almost every account I open, it comes down to one of nine problems: the wrong objective, weak offer, tired creative, the wrong audience, impatience, a slow landing page, unanswered leads, or losers nobody switched off. I've managed {{accounts}} ad accounts and {{spend}} (~{{spendUsd}}) of spend across clinics, restaurants, D2C brands, resorts and entertainment venues, and the platform itself is rarely the problem.
+Your ads are live. Money is leaving the account every day. Ads Manager shows reach, clicks, maybe even a few leads.
 
-Here are the nine, with what each looks like in your Ads Manager and what I actually do about it.
+But the phone isn't ringing and nobody is booking.
+
+The easy conclusion is that Facebook ads don't work for your business. I've heard it from clinic owners, restaurant owners and D2C founders, and in almost every account I open it turns out to be wrong. Why are my Facebook ads not working is really a question about *where* the path from ad to customer is breaking, and that answer is sitting in your own account.
+
+I've managed {{accounts}} ad accounts and {{spend}} (~{{spendUsd}}) of spend across clinics, restaurants, resorts, D2C brands and entertainment venues. These are the nine checks I run, in the order I run them. The campaigns quoted here ran in India, where Meta's auction is cheaper than in the US, UK or UAE, so read the before-and-after ratios rather than the rupee amounts.
 
 ## Why are my Facebook ads not working?
 
-Usually because the campaign is asking Meta for the wrong thing, the offer gives people no reason to act, or nobody follows up on the leads. Check these in order:
+Usually because the campaign is asking Meta for the wrong result, the offer gives people no reason to act now, or the leads that do arrive are never answered. The platform itself is rarely the problem. Find the stage where people drop out, then fix that stage before touching budget or targeting.
 
-1. Wrong campaign objective
-2. Optimising for clicks when you sell offline
-3. No real offer
-4. Creative fatigue
-5. Audiences that are too narrow
-6. Judging results too early
-7. A landing page that loses people
-8. Leads nobody answers
-9. Losing campaigns nobody cuts
+## First: find where the path breaks
 
-## The 9 reasons, and what I do about each
+Before changing anything, write your funnel down as stages and put a number against each one for the last 30 days:
 
-### 1. Wrong campaign objective
+Ad → Click or form open → Lead or message → Reply → Customer
 
-The most expensive mistake I've ever audited: a venue running a **Sales** objective when they wanted leads. Cost per lead: ₹21,691 (~$260). We rebuilt the same audience and creative as an instant-form lead campaign, and cost per lead fell to ₹45 (~$0.54).
+Then look for the biggest drop. 10,000 people reached and 40 leads is a different problem from 400 leads and 3 customers. The first is an ad or offer problem. The second is almost always follow-up.
 
-Meta optimises for exactly what you ask. Ask for the wrong thing and it delivers the wrong thing, efficiently.
+![The five stages between a Facebook ad and a paying customer, and what usually breaks at each one.](fb-not-working-funnel)
 
-![Reading the numbers in Ads Manager is where every fix starts.](work_charts)
+Owners usually skip this step and go straight to changing the audience. That's like replacing the tyres when the engine light is on.
 
-### 2. Optimising for clicks when you sell offline
+## The 9 checks, and what I do about each
 
-Traffic campaigns are for profile visits and blog readers. If your business runs on walk-ins, calls or WhatsApp messages, a traffic objective will get you thousands of clicks from people who never buy. Switch to leads or a messaging objective and judge it on cost per conversation, not cost per click.
+### 1. The campaign objective is asking for the wrong result
 
-A rooftop lounge I run did exactly this: instant-form reservation ads replaced generic traffic pushes and brought 382 table leads at ₹38 (~$0.45) each.
+**What it looks like:** spend is going out, the campaign reports "results", but those results aren't the thing you wanted.
 
-### 3. No offer, just "we exist" ads
+**What I check:** the objective at campaign level and the conversion event at ad-set level. Meta optimises for exactly what you ask for. Ask for the wrong thing and it delivers the wrong thing, efficiently.
 
-People don't respond to logos. They respond to a reason to act this week. A D2C skincare serum launch on my results page sat at 0.11× ROAS, and I paused it at ₹4.7K (~$56). The targeting was fine. The offer was wrong, so we rebuilt the funnel before spending another rupee.
+**From my accounts:** the most expensive mistake I've audited was a venue running a **Sales** objective when what they needed was enquiries. Cost per lead was ₹21,691 (~$260). We kept the same audience and the same creative and rebuilt it as an instant-form lead campaign. Cost per lead fell to ₹45 (~$0.54).
 
-### 4. Creative fatigue you haven't noticed
+![Same venue, same audience, same creative: only the campaign objective changed.](fb-not-working-objective)
 
-Frequency above 3 means the same people are seeing your ad again and again. Check the Frequency column every month. When it climbs and results fall, the ad is tired, not the platform.
+### 2. You're buying clicks when your customers buy offline
 
-For a farmhouse event venue I run one scaled WhatsApp campaign and refresh the creative the moment it fatigues. It holds at ₹6.36 (~$0.08) per conversation.
+**What it looks like:** a low cost per click, thousands of link clicks, and no extra walk-ins, calls or messages.
 
-### 5. Audiences that are too clever
+**What I check:** whether a traffic objective is running for a business that sells in person or over the phone. Traffic campaigns find people who click. They don't find people who book.
 
-Stacked interest targeting ("yoga AND organic food AND 30 to 45 AND...") shrinks your audience until Meta can't optimise. My best lead campaign, 2,766 leads at ₹34 (~$0.40) each for a career institute, ran on broad targeting with strong video. The algorithm is better at finding your buyer than your interest stack is. Give it room.
+**From my accounts:** a rooftop lounge was running generic traffic pushes. We replaced them with instant-form reservation ads and got 382 table leads at ₹38 (~$0.46) each. For businesses that live on WhatsApp, a messaging objective judged on cost per conversation does the same job.
 
-### 6. Judging results in the wrong window
+### 3. There's no offer, only "we exist"
 
-Owners kill campaigns on day two, before the learning phase finishes, then conclude ads don't work. Meta needs a steady flow of results, roughly 50 conversion events a week, to settle. If your budget can't produce that at your current cost per result, optimise for a cheaper event higher up the funnel first.
+**What it looks like:** a decent click-through rate, people visit, and almost nobody acts.
 
-### 7. The landing page is the problem, not the ad
+**What I check:** the ad and the landing page together. Is there a reason to act this week: a price, a slot, a package, a first-visit offer? People don't respond to logos.
 
-Here is a hypothetical example, not a client result. Say you pay $0.80 a click, which is fine, but your page takes eight seconds to load on a phone. Most of those people leave before they see your offer, and the campaign gets blamed. Test your own page on a phone, on mobile data, before you blame the ads.
+**From my accounts:** a D2C skincare serum launch sat at 0.11× ROAS. The targeting was fine. The offer wasn't, so I paused it at ₹4.7K (~$56) and we rebuilt the funnel before spending more. Stopping early is part of the job.
 
-### 8. No one answers the leads
+### 4. The creative is tired and nobody noticed
 
-This one hurts the most. A nightlife venue was generating leads at ₹2,264 (~$27) each, which is terrible, but the deeper issue was that nobody called the forms back. We moved to conversation ads so enquiries landed where staff already replied. Leads go cold by the hour. If you can't reply the same day, fix that before you spend more.
+**What it looks like:** results that used to be good are slowly getting worse while nothing in the account changed.
 
-### 9. Nobody ever cuts the losers
+**What I check:** the Frequency column for the last 7 and 30 days, against cost per result over the same window. When frequency climbs past about 3 and results fall, the same people are seeing the same ad again and again.
 
-In my own portfolio I've killed a webinar funnel at 0.07× ROAS and walked a client out of a call campaign that had burned ₹4.79L (~$5,700) at ₹3,043 per conversion. Every account has losers. The difference between profitable and unprofitable accounts is how fast someone notices and stops them. I publish mine, wins and write-offs both, on the [results page](/results).
+**From my accounts:** for a farmhouse event venue I run one scaled WhatsApp campaign and refresh the creative the moment it fatigues. It holds at ₹6.36 (~$0.08) per conversation because it never gets the chance to go stale.
+
+### 5. The audience is too narrow for Meta to learn
+
+**What it looks like:** high CPMs, a small audience size, and a campaign that never leaves the learning phase.
+
+**What I check:** stacked interests ("yoga AND organic food AND 30 to 45 AND…"), tiny locations and overlapping ad sets competing for the same people.
+
+**From my accounts:** my best lead campaign, 2,766 leads at ₹34 (~$0.41) each for a career institute, ran on broad targeting with strong video creative. The algorithm is better at finding your buyer than an interest stack is, as long as the creative tells it who the ad is for.
+
+### 6. Results are being judged in the wrong window
+
+**What it looks like:** campaigns switched off after two or three days, then a new one launched, then switched off again.
+
+**What I check:** the edit history and whether ad sets ever had time to exit learning. Meta needs roughly 50 conversion events a week per ad set before its delivery settles.
+
+**What I do:** if the budget can't produce that many results at the current cost, I optimise for a cheaper event earlier in the funnel first, or consolidate ad sets so the data isn't split three ways.
+
+### 7. The landing page is losing people, not the ad
+
+**What it looks like:** good click-through and cost per click, very few leads.
+
+**What I check:** the page on a phone, on mobile data, from the ad itself. Does it load quickly? Does the first screen repeat the promise the ad made? Is the form short?
+
+**A hypothetical, not a client:** say you pay $0.80 a click, which is fine, but the page takes eight seconds to load on mobile. Most of those people leave before they see the offer, and the campaign gets blamed for it.
+
+### 8. Leads arrive and nobody answers them
+
+**What it looks like:** a reasonable cost per lead in Ads Manager and a sales team that says "the leads are rubbish".
+
+**What I check:** how long it takes for a lead to get a reply, who receives the notification, and how many leads were never contacted at all. Leads go cold by the hour.
+
+**From my accounts:** a nightlife venue was paying ₹2,264 (~$27) per lead, which is poor, but the deeper problem was that nobody called the forms back. We moved to conversation ads so enquiries landed in the WhatsApp inbox where staff already replied. For a family entertainment centre, always-on WhatsApp ads now run at ₹18 (~$0.22) per conversation for the same reason.
+
+### 9. Losing campaigns are never switched off
+
+**What it looks like:** an account with fifteen campaigns, three of which carry all the results.
+
+**What I check:** cost per result by campaign over 30 and 90 days, sorted worst first.
+
+**From my accounts:** I've killed a webinar funnel at 0.07× ROAS, and walked a client out of a call campaign that had already burned ₹4.79L (~$5,740) at ₹3,043 (~$36) per conversion. Every account has losers. Profitable accounts are the ones where someone notices quickly. I publish mine, wins and write-offs both, on the [results page](/results).
+
+## The Ad-to-Customer Leak Map
+
+When an owner asks me why their Facebook ads aren't working, I sort the answer into one of five stages. Each stage has a signal you can see and a first move that costs nothing.
+
+![The Ad-to-Customer Leak Map: five places a Facebook campaign leaks, the signal for each, and the first move.](fb-not-working-leak-map)
+
+The point of the map is order. Fix the earliest broken stage first. There's no use buying cheaper leads if nobody answers the ones you already have.
+
+## If you see this, check this first
+
+- **Spend is high, results are zero:** the objective (check 1) and whether the conversion event is firing at all.
+- **Cheap clicks, no leads:** the landing page (check 7) and the offer (check 3).
+- **Leads are cheap but "bad":** follow-up speed (check 8) before targeting.
+- **It worked last month and now it doesn't:** frequency and creative (check 4).
+- **Cost per result jumps every few days:** too many edits and too little data per ad set (checks 5 and 6).
+
+## What I would not do first
+
+- **I wouldn't narrow the audience.** Narrower usually means more expensive and harder for Meta to learn.
+- **I wouldn't double the budget** to "push through". More spend on a broken stage only makes the leak bigger.
+- **I wouldn't switch platforms.** Moving to Google Ads won't fix an offer nobody wants or leads nobody answers.
+- **I wouldn't judge from my own feed.** You may not be in the audience. Use the ad preview in Ads Manager instead.
 
 ## Facebook ads not showing at all?
 
-That is a different problem. If your ads aren't spending or aren't delivering, the cause is usually review status, payment, a tiny audience, a cost cap set too low, or a budget too small for the goal. If your ads are spending but bringing nothing back, it's one of the nine above.
-
-Don't judge by whether you can see your own ad in your feed. You may not be in the audience. Use the preview in Ads Manager instead.
-
-![The fix is usually in the account, not the platform.](work_analytics)
+That's a different problem from ads that spend and return nothing. If your ads aren't delivering, look at review status, payment method, a cost cap or bid cap set too low, an audience that's too small, or a daily budget too small for the result you've chosen. Once they're spending, come back to the nine checks above.
 
 ## Frequently asked questions
 
 ### Why are my Facebook ads getting clicks but no sales?
 
-Usually the objective is clicks or traffic, the landing page loses people on mobile, or the offer gives no reason to buy now. Check them in that order.
+Usually the objective is traffic rather than leads or sales, the landing page loses people on mobile, or the offer gives no reason to buy now. Check them in that order.
 
 ### Is it Facebook ads or Meta ads now?
 
-Same thing. Meta is the company behind Facebook, Instagram, Messenger and WhatsApp, and all of their ads are run from Meta Ads Manager. If your Meta ads are not working, the same nine checks apply.
+Same thing. Meta is the company behind Facebook, Instagram, Messenger and WhatsApp, and all of their ads run from Meta Ads Manager. If your Meta ads are not working, the same nine checks apply.
 
 ### How long should I wait before deciding Facebook ads aren't working?
 
-Give a new campaign about a week, or until it has left the learning phase, before you judge it. Then judge on cost per lead or sale, not on likes or reach.
+Give a new campaign about a week, or until it has left the learning phase, before you judge it. Then judge it on cost per lead or sale, not on likes or reach.
+
+### Why did my Facebook ads suddenly stop working?
+
+Most sudden drops come from creative fatigue, a big edit that reset learning, a tracking change that stopped conversions being recorded, or a seasonal dip in demand. Check frequency and the edit history first.
+
+### Why are my Facebook ads so expensive?
+
+A narrow audience, tired creative and a weak offer all push cost up, because Meta charges more to show ads people don't engage with. Market matters too: the same campaign costs several times more in the US or UK than in India.
 
 ### Should I hire someone or fix Facebook ads myself?
 
-If the problem is one of the first four, you can often fix it yourself in an afternoon. If you've already tried and cost per result keeps climbing, a second pair of eyes is cheaper than another month of spend.
+If the problem is one of the first four checks, you can often fix it yourself in an afternoon. If you've already tried and cost per result keeps climbing, a second pair of eyes is cheaper than another month of spend.
 
 ## The pattern behind all nine
 
-None of these are "Facebook doesn't work." All nine are settings, creative or follow-up, things you can see in your own Ads Manager once you know where to look. If you already pay an agency and see these problems, read [what to do when your Facebook ads agency isn't delivering](/blog/facebook-ads-agency-not-delivering-results).
+None of these is "Facebook doesn't work". All nine are settings, creative, pages or follow-up: things you can see in your own account once you know where to look. If you already pay an agency and recognise these problems, read [what to do when your Facebook ads agency isn't delivering](/blog/facebook-ads-agency-not-delivering-results).
 
-If you'd rather someone found these in your account now, you can [hire a Facebook ads expert](/facebook-ads-expert) who shows you the numbers. Look at the [results](/results) first, then [tell me what you're running](/contact) and I'll take a look.
+If you'd rather someone found the leak in your account for you, see how I work as a [Facebook ads expert](/facebook-ads-expert), look through the [results](/results), then [tell me what you're running](/contact).

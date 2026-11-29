@@ -108,3 +108,13 @@
 .prose-post figure { @apply my-8; }
 .prose-post figure img { @apply w-full rounded-card shadow-card; }
 .prose-post figcaption { @apply text-[12.5px] text-text-muted mt-2.5 text-center; }
+.prose-post figure img { @apply h-auto border border-border; }
+/* diagrams carry small text: let them run wider than the text column on desktop */
+@media (min-width: 1100px) { .prose-post figure { margin-left: -90px; margin-right: -90px; } }
+.prose-post .table-wrap { @apply my-6 overflow-x-auto rounded-card border border-border; }
+.prose-post table { @apply w-full border-collapse text-[14.5px] md:text-[15px]; }
+.prose-post th { @apply bg-text-primary text-white text-left font-semibold px-4 py-3 whitespace-nowrap; }
+.prose-post td { @apply px-4 py-3 text-text-secondary border-t border-border align-top leading-relaxed; }
+.prose-post tbody tr:nth-child(even) td { @apply bg-bg-light; }
+.prose-post td:first-child { @apply font-semibold text-text-primary; }
+.prose-post code { @apply font-mono text-[0.88em] bg-bg-light border border-border rounded-md px-1.5 py-0.5 text-text-primary [overflow-wrap:anywhere]; }

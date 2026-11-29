@@ -13,11 +13,16 @@ const services = [
   { label: "Google Ads Expert",   href: "/google-ads-expert",   desc: "Search, Maps, Performance Max & YouTube" },
 ];
 
+const resources = [
+  { label: "Free Marketing Tools", href: "/free-digital-marketing-tools", desc: "Ad calculators, UTM and link builders" },
+  { label: "Free PDFs",            href: "/resources",                    desc: "Guides in progress" },
+];
+
 const navLinks = [
   { label: "Home",     href: "/" },
   { label: "Services", href: "/facebook-ads-expert", children: services },
   { label: "Results",  href: "/results" },
-  { label: "Free PDFs", href: "/resources" },
+  { label: "Resources", href: "/free-digital-marketing-tools", children: resources },
   { label: "Blog",     href: "/blog" },
   { label: "About",    href: "/about" },
   { label: "Careers",  href: "/careers" },

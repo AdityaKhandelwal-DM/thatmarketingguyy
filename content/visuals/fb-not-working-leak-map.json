@@ -1,0 +1,16 @@
+{
+  "type": "map",
+  "eyebrow": "The Ad-to-Customer Leak Map",
+  "title": "Five places a Facebook campaign leaks",
+  "highlight": "leaks",
+  "platforms": ["meta"],
+  "columns": ["Stage", "Signal you can see", "First move"],
+  "rows": [
+    { "name": "Delivery", "cells": ["Low spend, stuck in learning, tiny audience", "Widen the audience, merge ad sets"] },
+    { "name": "Attention", "cells": ["CTR under ~1%, frequency rising", "New creative with a clear offer"] },
+    { "name": "Click to lead", "cells": ["Good CTR, very few leads", "Fix the page or shorten the form"] },
+    { "name": "Lead to reply", "cells": ["Leads arrive, few conversations", "Reply faster, move to WhatsApp"] },
+    { "name": "Reply to sale", "cells": ["Conversations, no bookings", "Check the offer and the sales script"] }
+  ],
+  "takeaway": "Fix the earliest broken stage first."
+}

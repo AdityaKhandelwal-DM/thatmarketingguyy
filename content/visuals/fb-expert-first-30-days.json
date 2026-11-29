@@ -1,0 +1,14 @@
+{
+  "type": "steps",
+  "eyebrow": "Working together",
+  "title": "The first 30 days with a new Meta account",
+  "highlight": "first 30 days",
+  "platforms": ["meta", "whatsapp"],
+  "steps": [
+    { "title": "Audit", "detail": "Pixel, Conversions API, objectives, frequency and 90 days of spend." },
+    { "title": "Fix what's broken", "detail": "Tracking gaps, wrong objectives and campaigns that never paid back." },
+    { "title": "Rebuild around one result", "detail": "One objective, a real offer, 2–3 creative angles, a reply process." },
+    { "title": "Scale what earns it", "detail": "Budget moves in steps to whatever books customers at a cost you can afford." }
+  ],
+  "takeaway": "You keep the ad account. Reports lead with cost per lead and cost per booking."
+}

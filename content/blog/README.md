@@ -23,14 +23,37 @@ brief; when it is set the site does not add "| thatmarketingguy". `updated:
 YYYY-MM-DD` is optional and only for meaningful refreshes of an older post.
 
 `image` is the post's hero/thumbnail. It must be the name (no extension) of a
-`.webp` file in `public/images/`. Preferred: a custom banner made in Canva for
-this post, saved as `public/images/blog-<slug>.webp` (see "Banner" below). If
+`.webp` file in `public/images/`. Preferred: a custom banner for this post, saved
+as `public/images/blog-<slug>.webp` (see "Banner and visuals" below). If
 no banner could be made, pick the most topical existing file
 (`ls public/images/*.webp`; all licence-free). Never hotlink an external image.
 
-## Banner (Canva)
+## Banner and visuals (scripts/make-visuals.mjs)
 
-- 1200×630 px, exported PNG, converted to WebP at quality ~82, under 250 KB.
+Banners and in-post diagrams are generated, not drawn in Canva:
+
+1. Write a JSON spec per image in `content/visuals/<id>.json`. Types and
+   fields are defined in `components/visuals/Visual.tsx`:
+   `banner` (headline + platform logos + a stat or short list),
+   `flow` (funnel stages, one marked as the leak), `compare` (A vs B with a
+   verdict), `map` (the named framework: stage / signal / first move),
+   `checklist`, `steps`. Platforms: `meta`, `instagram`, `whatsapp`,
+   `google-ads`, `google`, `youtube`, `gbp`, `analytics`, `gtm`.
+2. Run `node scripts/make-visuals.mjs <id> [<id>…]` locally. It renders each
+   spec with the site's own fonts, colours and logos and writes
+   `public/images/<id>.webp` (1200 wide, ~25–50 KB).
+3. Reference diagrams in the post as `![Caption sentence.](<id>)`. The
+   caption is also the image's alt text, so it is never empty: one real
+   sentence describing what the image shows (numbers included), ideally with
+   a secondary keyword. Every image on the site needs alt text; describe
+   what is actually in it (a stock photo is not "Aditya").
+
+The cloud routine writes the specs; the PR reviewer runs the script locally
+and commits the images. Canva is optional, for hero photos only.
+
+Rules for every banner and visual:
+
+- 1200×630 (banner) or 1200×675 (diagram), WebP, under 250 KB.
 - Brand (marketing/BRAND.md): white or `#F8FAFC` background, Bice Blue
   `#036D9A` as the main colour, Maize `#FDEA6F` only as a small highlight with
   dark text on it, text `#0F172A`. Montserrat only, 600/700 for the headline.

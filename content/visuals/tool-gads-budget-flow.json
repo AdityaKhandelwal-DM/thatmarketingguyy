@@ -1,0 +1,38 @@
+{
+ "type": "flow",
+ "eyebrow": "Google Ads budget calculator",
+ "title": "How a Google Ads budget becomes conversions",
+ "highlight": "becomes conversions",
+ "platforms": [
+  "google-ads"
+ ],
+ "steps": [
+  {
+   "label": "Budget",
+   "value": "1,500",
+   "note": "50 a day for 30 days"
+  },
+  {
+   "label": "Cost per click",
+   "value": "2.50",
+   "note": "From your account or Keyword Planner"
+  },
+  {
+   "label": "Clicks",
+   "value": "600",
+   "note": "1,500 ÷ 2.50"
+  },
+  {
+   "label": "Conversion rate",
+   "value": "5%",
+   "note": "Calls, forms or sales"
+  },
+  {
+   "label": "Conversions",
+   "value": "30",
+   "note": "50 each"
+  }
+ ],
+ "leak": 3,
+ "takeaway": "Doubling the conversion rate halves the cost of each conversion at the same budget."
+}

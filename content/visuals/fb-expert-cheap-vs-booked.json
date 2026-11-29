@@ -1,0 +1,19 @@
+{
+  "type": "compare",
+  "eyebrow": "Hypothetical example",
+  "title": "Cheap leads can be expensive customers",
+  "highlight": "expensive customers",
+  "platforms": ["meta"],
+  "left": {
+    "name": "Campaign A",
+    "rows": [["Leads", "200"], ["Cost per lead", "$10"], ["Bookings", "10"], ["Cost per booking", "$200"]],
+    "verdict": "Looks better in Ads Manager"
+  },
+  "right": {
+    "name": "Campaign B",
+    "rows": [["Leads", "120"], ["Cost per lead", "$15"], ["Bookings", "24"], ["Cost per booking", "$75"]],
+    "verdict": "Actually brings customers cheaper",
+    "good": true
+  },
+  "takeaway": "Judge Meta campaigns on cost per booking, not cost per lead."
+}

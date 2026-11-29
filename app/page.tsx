@@ -7,6 +7,7 @@ import CountUp from "@/components/ui/CountUp";
 import Media from "@/components/ui/Media";
 import Image from "next/image";
 import {
+  GoogleLogo,
   GoogleAdsLogo,
   AnalyticsLogo,
   GTMLogo,
@@ -25,66 +26,21 @@ import {
   Store,
   Gamepad2,
   Frown,
-  Calendar,
-  Coffee,
-  Rocket,
-  Handshake,
-  BarChart3,
-  MapPin,
-  Smartphone,
-  Target,
+  ArrowUpRight,
   type LucideIcon,
 } from "lucide-react";
 
 import { stats } from "@/lib/stats";
+import { getAllPosts, type PostMeta } from "@/lib/blog";
 // ─── Data ─────────────────────────────────────────────────────────────────────
 
 const niches: { icon: LucideIcon; title: string; desc: string; img: string; alt: string }[] = [
   { icon: HeartPulse, title: "Clinic owners", desc: "Fill your calendar with patient walk-ins, not vanity likes.", img: "clinic_consult", alt: "Doctor consulting a patient in a clinic" },
   { icon: UtensilsCrossed, title: "Restaurants & bakeries", desc: "Turn nearby phones into tables booked and orders placed.", img: "fb_partyfood", alt: "Dishes from a restaurant client's campaign shoot" },
-  { icon: Package, title: "D2C founders", desc: "Scale ad spend without lighting money on fire.", img: "fb_saree", alt: "Hand-block printed saree from a client campaign shoot" },
+  { icon: Package, title: "D2C founders", desc: "Scale ad spend without lighting money on fire.", img: "d2c_textile", alt: "Clothing rail from a D2C fashion brand" },
   { icon: Store, title: "Local store owners", desc: "Own the Google Map Pack so your shop shows up first.", img: "ind_jaipur", alt: "Hawa Mahal, Jaipur, with autorickshaws on the street below" },
   { icon: Gamepad2, title: "FunZone & venues", desc: "Pack weekends and slow days with local footfall.", img: "ent_arcade", alt: "Arcade games lit up inside an entertainment venue" },
   { icon: Frown, title: "Burned by agencies", desc: "Finally understand exactly what your money is doing.", img: "work_team", alt: "Team mapping out a plan on a whiteboard" },
-];
-
-const cases = [
-  {
-    name: "Skin Clinic, Jaipur", tag: "Clinic",
-    img: "clinic_med", alt: "Clinician checking a phone between appointments",
-    struggle: "Empty appointment book, low walk-ins.",
-    action: "Meta lead ads + Google Map Pack push.",
-    metrics: [
-      { k: "Walk-ins", v: "+78%", highlight: true },
-      { k: "ROAS", v: "5.0×", highlight: true },
-      { k: "Spend", v: "₹8L+" },
-      { k: "Window", v: "90d" },
-    ],
-  },
-  {
-    name: "Cloud Kitchen, Jaipur", tag: "Restaurant",
-    img: "ind_samosa", alt: "Fresh samosas plated at a local kitchen",
-    struggle: "Weekday orders flat, high CPO.",
-    action: "Geo-fenced Meta ads + offer testing.",
-    metrics: [
-      { k: "Orders", v: "+150%", highlight: true },
-      { k: "ROAS", v: "6.0×", highlight: true },
-      { k: "Spend", v: "₹6.4L" },
-      { k: "CPO", v: "−41%" },
-    ],
-  },
-  {
-    name: "Local Store Map Pack", tag: "Local / SEO",
-    img: "ind_amber", alt: "Amber Fort above Jaipur at golden hour",
-    struggle: "Invisible on Google, no calls.",
-    action: "GBP optimisation + local SEO + reviews.",
-    metrics: [
-      { k: "Calls", v: "+300%", highlight: true },
-      { k: "Rank", v: "Top 3", highlight: true },
-      { k: "Spend", v: "₹0 ads" },
-      { k: "Window", v: "60d" },
-    ],
-  },
 ];
 
 // Client attribution intentionally omits names/photos until real permission
@@ -112,72 +68,157 @@ const testimonials = [
   },
 ];
 
-const storyStats: { n: string; l: string; icon: LucideIcon }[] = [
-  { n: "1,800+", l: "days in the game", icon: Calendar },
-  { n: "1,400+", l: "chai/coffee refills", icon: Coffee },
-  { n: "100+",   l: "projects shipped",   icon: Rocket },
-  { n: "100+",   l: "clients served",     icon: Handshake },
-];
+type Logo = React.ComponentType<{ className?: string }>;
 
-const workshops = [
+// Chip/tag label → platform logo. Facebook/Instagram topics use the current
+// Meta mark, never the old Facebook "f".
+const logoFor: Record<string, Logo> = {
+  "Meta Ads": MetaLogo,
+  "Google Ads": GoogleAdsLogo,
+  YouTube: YouTubeLogo,
+  "Business Profile": GBPLogo,
+  "Local search": GBPLogo,
+  "Tracking & reporting": AnalyticsLogo,
+  "Conversion tracking": AnalyticsLogo,
+};
+
+// Numbered service cards (01–04).
+const services: { logos: Logo[]; title: string; desc: string; href?: string }[] = [
   {
-    title: "Live Meta Ads Masterclass",
-    date: "Coming Soon",
-    type: "Webinar",
-    seats: "Limited seats",
-    desc: "A 2-hour live breakdown of what actually works in Meta Ads right now. Real account walkthroughs, no theory slides.",
-    free: false,
-    cta: "Get notified",
-    img: "work_charts", alt: "Live campaign dashboard showing performance trends",
+    logos: [MetaLogo, InstagramLogo],
+    title: "Meta Ads",
+    desc: "Facebook and Instagram campaigns built around walk-ins, orders and qualified leads, with creative testing and retargeting that keeps cost per result honest.",
+    href: "/facebook-ads-expert",
   },
   {
-    title: "Google Map Pack Sprint",
-    date: "Coming Soon",
-    type: "Workshop",
-    seats: "Free",
-    desc: "Get your local business ranking in the top 3 spots within 60 days. Step-by-step, live Q&A included.",
-    free: true,
-    cta: "Reserve a spot",
-    img: "seo_phone", alt: "Phone showing maps and social apps on a home screen",
+    logos: [GoogleAdsLogo, YouTubeLogo],
+    title: "Google Ads",
+    desc: "Search, Performance Max, YouTube and call campaigns that catch people already looking for what you sell, tuned for calls, bookings and store visits.",
+    href: "/google-ads-expert",
+  },
+  {
+    logos: [GBPLogo, GoogleLogo],
+    title: "Local search & Business Profile",
+    desc: "Google Business Profile, reviews and Map Pack visibility, so the customer two streets away finds you before the shop next door.",
+  },
+  {
+    logos: [AnalyticsLogo, GTMLogo, MetaLogo],
+    title: "Tracking & reporting",
+    desc: "GA4, Tag Manager, Meta Pixel and Conversions API set up properly, plus a weekly report you can actually read. You keep ownership of every account.",
   },
 ];
 
-const freeResources: { icon: LucideIcon; title: string }[] = [
-  { icon: BarChart3, title: "Stop Wasting Ad Budget Checklist" },
-  { icon: MapPin, title: "Google Map Pack Ranking Guide" },
-  { icon: Smartphone, title: "Meta Ads Setup for Beginners" },
-  { icon: HeartPulse, title: "Clinic Lead-Gen Starter Pack" },
-  { icon: UtensilsCrossed, title: "Restaurant Local-Ads Playbook" },
-  { icon: Package, title: "D2C Scaling Cheat-Sheet" },
-  { icon: Target, title: "FunZone Weekend-Fill Template" },
+// Selected work: single campaigns from the verified Results page
+// (app/results/page.tsx). Keep these in step with that page; never invent a
+// figure here that isn't there.
+const work: { tag: string; big: string; label: string; detail: string; chips: string[] }[] = [
+  {
+    tag: "D2C · Textiles",
+    big: "8.2×",
+    label: "ROAS on Meta Ads",
+    detail: "An export-only textile business with no direct-to-consumer channel. Full-funnel Meta build: ₹98L revenue from ₹12L spend.",
+    chips: ["Meta Ads", "Catalogue", "Retargeting"],
+  },
+  {
+    tag: "Clinic · Physiotherapy",
+    big: "18.6×",
+    label: "ROAS from YouTube Ads",
+    detail: "Video budget was going out with nothing measurable coming back. Re-optimised to conversions: 921 at ₹4.47 each.",
+    chips: ["YouTube", "Google Ads", "Conversion tracking"],
+  },
+  {
+    tag: "Education · Admissions",
+    big: "2,766",
+    label: "Admission leads at ₹34 each",
+    detail: "Enquiries were flat and cost per lead climbed every intake. Video-first lead ads with creative rotation across courses.",
+    chips: ["Lead ads", "Video creative", "Testing"],
+  },
+  {
+    tag: "Restaurant · Local",
+    big: "3,857",
+    label: "Calls & direction requests",
+    detail: "On Maps, but the phone wasn't ringing. Business Profile search ads run per outlet, at ₹2.68 per action.",
+    chips: ["Google Ads", "Business Profile", "Local"],
+  },
 ];
 
-const stack: { logo: React.ComponentType<{ className?: string }>; name: string }[] = [
-  { logo: MetaLogo, name: "Meta Ads" },
-  { logo: GoogleAdsLogo, name: "Google Ads" },
-  { logo: AnalyticsLogo, name: "Google Analytics" },
-  { logo: GTMLogo, name: "Tag Manager" },
-  { logo: SearchConsoleLogo, name: "Search Console" },
-  { logo: GBPLogo, name: "Business Profile" },
-  { logo: InstagramLogo, name: "Instagram Ads" },
-  { logo: WhatsAppLogo, name: "WhatsApp Business" },
-  { logo: YouTubeLogo, name: "YouTube Ads" },
+// Career timeline, from Aditya's LinkedIn (read 2026-11-29). Most recent first.
+const timeline: { when: string; role: string; org: string; desc: string }[] = [
+  {
+    when: "Jul 2024 – now",
+    role: "Founder",
+    org: "Indian Blocks Print",
+    desc: "My own hand-block print brand from Jaipur. Product, shoots, shipping and Meta ads, run end to end with my own money on the line.",
+  },
+  {
+    when: "Nov 2021 – now",
+    role: "Founder",
+    org: "Your Digital Buddies",
+    desc: `Performance marketing for clinics, restaurants, D2C brands and local businesses: ${stats.accounts} ad accounts across Meta and Google so far.`,
+  },
+  {
+    when: "May – Nov 2021",
+    role: "Head of Digital Marketing",
+    org: "Promotionwale",
+    desc: "Ran lead generation and local Google Ads for small businesses, and learned what a lead is worth once sales gets hold of it.",
+  },
+  {
+    when: "Feb – May 2021",
+    role: "Digital Marketing Intern",
+    org: "HoHo Media and Infotainment Agency",
+    desc: "Where it started: my first lead-generation campaigns, on other people's budgets.",
+  },
 ];
 
-// ─── Metric Card ──────────────────────────────────────────────────────────────
+const stackGroups: { title: string; tools: { logo: React.ComponentType<{ className?: string }>; name: string }[] }[] = [
+  {
+    title: "Paid media",
+    tools: [
+      { logo: MetaLogo, name: "Meta Ads" },
+      { logo: GoogleAdsLogo, name: "Google Ads" },
+      { logo: YouTubeLogo, name: "YouTube Ads" },
+      { logo: InstagramLogo, name: "Instagram Ads" },
+    ],
+  },
+  {
+    title: "Measurement",
+    tools: [
+      { logo: AnalyticsLogo, name: "Google Analytics 4" },
+      { logo: GTMLogo, name: "Tag Manager" },
+      { logo: SearchConsoleLogo, name: "Search Console" },
+    ],
+  },
+  {
+    title: "Local & messaging",
+    tools: [
+      { logo: GBPLogo, name: "Business Profile" },
+      { logo: WhatsAppLogo, name: "WhatsApp Business" },
+    ],
+  },
+];
 
-function MetricCard({ k, v, highlight }: { k: string; v: string; highlight?: boolean }) {
-  return (
-    <div className="bg-text-primary rounded-xl px-2.5 py-2 md:px-3 md:py-2.5 min-w-0">
-      <div className="text-[10px] tracking-[.06em] uppercase text-white/50">{k}</div>
-      <div className={`tabular-nums text-base md:text-lg mt-0.5 font-semibold ${highlight ? "text-secondary" : "text-white/85"}`}>
-        {v}
-      </div>
-    </div>
-  );
+// Resource hub: every published post, grouped, so the homepage links to the
+// whole library (it updates itself as new posts merge).
+const HIRING = /hire|cost|agency|consultation|expert-vs|worth/;
+function groupPosts(posts: PostMeta[]) {
+  const hiring = posts.filter((p) => HIRING.test(p.slug));
+  const rest = posts.filter((p) => !HIRING.test(p.slug));
+  const groups: { title: string; logos: Logo[]; posts: PostMeta[] }[] = [
+    { title: "Facebook & Meta Ads", logos: [MetaLogo], posts: rest.filter((p) => p.slug.includes("facebook")) },
+    { title: "Google Ads & local search", logos: [GoogleAdsLogo, GBPLogo], posts: rest.filter((p) => !p.slug.includes("facebook")) },
+    { title: "Hiring, costs & agencies", logos: [MetaLogo, GoogleAdsLogo], posts: hiring },
+  ];
+  return groups.filter((g) => g.posts.length > 0);
 }
 
-// ─── Page ─────────────────────────────────────────────────────────────────────
+const hubPages: { title: string; href: string }[] = [
+  { title: "Facebook Ads expert", href: "/facebook-ads-expert" },
+  { title: "Google Ads expert", href: "/google-ads-expert" },
+  { title: "Google Ads for clinics in Dubai", href: "/uae/clinics" },
+  { title: "Free marketing tools", href: "/free-digital-marketing-tools" },
+  { title: "Results & case studies", href: "/results" },
+  { title: "About Aditya", href: "/about" },
+];
 
 const faqsHome = [
   { q: "How much does a Facebook ads freelancer cost?",
@@ -194,64 +235,84 @@ const faqsHome = [
     a: "Meta needs roughly 50 conversion events a week per ad set before its optimisation settles. That's the learning phase, and judging results before it finishes is the most common mistake I see. On small budgets that usually means two to four weeks before the numbers mean anything. Google Search can show signal sooner, because the intent is already there when someone types the query." },
 ];
 
+
 export default function Home() {
+  const hub = groupPosts(getAllPosts());
+
   return (
     <>
       <Header />
 
-      {/* ══ HERO ══════════════════════════════════════════════════════════════ */}
-      <section className="py-10 md:py-20 lg:py-28 overflow-hidden">
+      {/* ══ HERO — name first, role second, proof underneath ═══════════════════ */}
+      <section className="py-10 md:py-20 lg:py-24 overflow-hidden">
         <div className="w-full max-w-site mx-auto px-4 sm:px-6 lg:px-10">
-          <div className="grid grid-cols-1 md:grid-cols-[1.1fr_0.9fr] gap-12 md:gap-16 items-center">
+          <div className="grid grid-cols-1 md:grid-cols-[1.15fr_0.85fr] gap-12 md:gap-16 items-center">
 
-            {/* Left — copy */}
             <div className="animate-fadeInUp">
-              <span className="eyebrow mb-5 block">Meta &amp; Google Ads consultant · remote, worldwide</span>
+              <span className="eyebrow mb-5 block">That Marketing Guy · Aditya Khandelwal</span>
 
               <h1 className="text-[clamp(32px,4.8vw,56px)] font-bold text-text-primary leading-[1.08]">
-                Your ads are running.<br />
-                <span className="text-primary">Are they working?</span>
+                Aditya Khandelwal,<br />
+                <span className="text-primary">Performance Marketing Expert</span>{" "}
+                <span className="text-primary/80 text-[0.62em] font-semibold align-middle whitespace-nowrap">(Meta &amp; Google Ads)</span>
               </h1>
 
-              <p className="text-[17px] md:text-[18px] text-text-primary/70 mt-6 mb-3 max-w-[540px] leading-[1.7]">
-                Most business owners don&apos;t know the answer, and that&apos;s not their fault. Agencies are built to keep it complicated.
+              <p className="text-[19px] md:text-[22px] font-semibold text-text-primary mt-5">
+                I turn ad spend into walk-ins, orders and leads, and show you exactly how.
               </p>
-              <p className="text-[17px] md:text-[18px] text-text-secondary max-w-[540px] leading-[1.7] mb-8">
-                I&apos;ve managed {stats.accounts} ad accounts across clinics, restaurants, D2C, and local stores.{" "}
-                <strong className="text-text-primary">I teach you to read the numbers yourself.</strong>
+              <p className="text-[16px] md:text-[17px] text-text-secondary mt-4 max-w-[560px] leading-[1.7]">
+                5+ years running Meta Ads, Google Ads, local search and tracking for clinics,
+                restaurants, D2C brands and local businesses. I work remotely with owners in the
+                US, UK, UAE, Australia and Singapore.
               </p>
 
-              <div className="flex flex-col sm:flex-row gap-3">
-                <Button href="/results">See real results</Button>
-                <Button href="/contact" variant="secondary">Work with me →</Button>
+              <div className="flex flex-col sm:flex-row gap-3 mt-8">
+                <Button href="/results">See my work →</Button>
+                <Button href="/contact" variant="secondary">Work with me</Button>
               </div>
 
-              {/* Trust stats */}
-              <div className="grid grid-cols-3 gap-4 mt-10 pt-8 border-t border-border">
+              <div className="flex flex-wrap gap-2 mt-8">
+                {["Meta Ads", "Google Ads", "Local search", "Tracking & reporting"].map((t) => {
+                  const L = logoFor[t];
+                  return (
+                    <span key={t} className="inline-flex items-center gap-1.5 text-[12px] font-semibold text-text-primary bg-white border border-border shadow-sm px-3 py-1.5 rounded-full">
+                      {L && <L className="w-4 h-4" />}
+                      {t}
+                    </span>
+                  );
+                })}
+              </div>
+
+              <div className="grid grid-cols-3 gap-4 mt-8 pt-8 border-t border-border">
                 {[
-                  { n: "89", l: "ad accounts managed" },
-                  { n: "7",   l: "industries served" },
-                  { n: "₹0",  l: "to start learning" },
+                  { n: stats.spendUsd, l: "ad spend managed" },
+                  { n: stats.leads, l: "leads & conversions" },
+                  { n: stats.accounts, l: "ad accounts run" },
                 ].map((t) => (
                   <div key={t.l} className="flex flex-col">
-                    <CountUp value={t.n} className="tabular-nums text-[22px] md:text-[28px] font-bold text-text-primary" />
+                    <CountUp value={t.n} className="tabular-nums text-[22px] md:text-[32px] font-bold text-text-primary" />
                     <span className="text-[11px] sm:text-[12.5px] text-text-secondary mt-0.5">{t.l}</span>
                   </div>
                 ))}
               </div>
             </div>
 
-            {/* Right — Aditya, clean portrait, no overlays */}
             <div className="order-first md:order-last animate-fadeInUp">
-              <div className="relative max-w-[420px] mx-auto md:ml-auto">
+              <div className="relative max-w-[400px] mx-auto md:ml-auto">
                 <Media
                   src="hero-aditya"
-                  alt="Aditya Khandelwal, performance marketing consultant, Jaipur"
+                  alt="Aditya Khandelwal, performance marketing expert for Meta and Google Ads, Jaipur"
                   className="aspect-[4/5] rounded-[22px] shadow-card"
-                  sizes="(max-width: 768px) 90vw, 420px"
+                  sizes="(max-width: 768px) 90vw, 400px"
                   priority
                   unoptimized
                 />
+                <div className="absolute -left-3 sm:-left-6 bottom-6 bg-white rounded-xl px-4 py-3 shadow-card border border-border">
+                  <div className="text-[10px] tracking-[.06em] uppercase text-text-muted">Best ROAS · textile D2C</div>
+                  <div className="tabular-nums text-[22px] font-bold text-text-primary mt-0.5">
+                    8.2<span className="text-primary">×</span>
+                  </div>
+                </div>
               </div>
             </div>
 
@@ -259,108 +320,212 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ══ QUOTE BAND ════════════════════════════════════════════════════════ */}
-      <section className="bg-bg-light py-10 md:py-16">
+      {/* ══ WHAT I DO — numbered cards ═══════════════════════════════════════ */}
+      <section className="py-10 md:py-16 lg:py-20 bg-bg-light">
         <div className="w-full max-w-site mx-auto px-4 sm:px-6 lg:px-10">
-          <div className="relative max-w-3xl mx-auto text-center reveal">
-            <span className="absolute -top-6 -left-2 md:-left-10 text-[90px] md:text-[120px] text-primary/15 font-bold leading-none select-none pointer-events-none">
-              &ldquo;
-            </span>
-            <p className="text-[clamp(20px,2.8vw,32px)] font-bold text-text-primary leading-snug relative z-10 px-6 md:px-10">
-              Marketing isn&apos;t about being seen everywhere.{" "}
-              <span className="text-primary">It&apos;s about being found by the right person at the right moment.</span>
-            </p>
-            <span className="text-[13px] text-text-secondary mt-8 block">
-              Aditya Khandelwal · thatmarketingguy
-            </span>
-          </div>
-        </div>
-      </section>
-
-      {/* ══ PROOF BAR ═════════════════════════════════════════════════════════ */}
-      <section className="bg-white border-y border-border py-10 md:py-12">
-        <div className="w-full max-w-site mx-auto px-4 sm:px-6 lg:px-10">
-          <div className="grid grid-cols-3 gap-4 text-center">
-            {[
-              { n: "89",     l: "Ad accounts managed" },
-              { n: stats.spend, l: `Ad spend managed (~${stats.spendUsd})` },
-              { n: stats.leads, l: "Leads & conversions delivered" },
-            ].map((c, i) => (
-              <div key={i} className={`px-2 relative ${i > 0 ? "border-l border-border" : ""}`}>
-                <CountUp
-                  value={c.n}
-                  className="block tabular-nums text-xl sm:text-2xl md:text-[clamp(26px,3.2vw,40px)] font-bold text-text-primary"
-                />
-                <div className="text-[11px] sm:text-[13px] text-text-secondary mt-1">{c.l}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ══ THE STACK ═════════════════════════════════════════════════════════ */}
-      <section className="py-9 md:py-14">
-        <div className="w-full max-w-site mx-auto px-4 sm:px-6 lg:px-10">
-          <div className="text-center mb-8 reveal">
-            <span className="eyebrow justify-center mb-3">The stack</span>
-            <h2 className="text-[clamp(20px,2.6vw,30px)] font-bold text-text-primary">
-              The tools I work in every single day.
+          <div className="max-w-[720px] mb-7 md:mb-12 reveal">
+            <span className="eyebrow block mb-4">What I do</span>
+            <h2 className="text-[clamp(24px,3.4vw,42px)] font-bold text-text-primary">
+              Paid ads, local search and the tracking that proves they work.
             </h2>
+            <p className="text-[15px] md:text-[17px] text-text-secondary mt-3">
+              I work across the whole path from ad to customer: the campaign, the page it lands on,
+              and the numbers that tell you whether it paid off.
+            </p>
           </div>
-          <div className="flex flex-wrap justify-center gap-3 reveal">
-            {stack.map((t) => (
-              <div
-                key={t.name}
-                className="flex items-center gap-2.5 bg-white border border-border rounded-xl px-4 py-2.5 shadow-card hover:-translate-y-0.5 hover:border-primary/30 transition-all duration-[250ms]"
-              >
-                <t.logo className="w-5 h-5 flex-none" />
-                <span className="text-[13px] font-semibold text-text-primary whitespace-nowrap">{t.name}</span>
-              </div>
-            ))}
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-5 reveal-stagger">
+            {services.map((s, i) => {
+              const inner = (
+                <>
+                  <div className="flex items-start justify-between mb-6">
+                    <span className="tabular-nums text-[13px] font-bold text-text-muted">{String(i + 1).padStart(2, "0")}</span>
+                    {s.href && (
+                      <ArrowUpRight className="w-5 h-5 text-text-muted group-hover:text-primary transition-colors duration-[250ms]" />
+                    )}
+                  </div>
+                  <div className="flex items-center gap-2 mb-5">
+                    {s.logos.map((L, j) => (
+                      <div key={j} className="w-12 h-12 rounded-2xl bg-white border border-border shadow-sm flex items-center justify-center">
+                        <L className="w-6 h-6" />
+                      </div>
+                    ))}
+                  </div>
+                  <h3 className="text-[18px] md:text-[20px] font-bold text-text-primary mb-2">{s.title}</h3>
+                  <p className="text-[14px] md:text-[15px] text-text-secondary leading-relaxed">{s.desc}</p>
+                </>
+              );
+              const cls =
+                "block h-full bg-white border border-border rounded-card p-6 md:p-8 shadow-card transition-all duration-[250ms] reveal group";
+              return s.href ? (
+                <Link key={s.title} href={s.href} className={`${cls} hover:-translate-y-1 hover:border-primary/30`}>
+                  {inner}
+                </Link>
+              ) : (
+                <div key={s.title} className={cls}>{inner}</div>
+              );
+            })}
+          </div>
+
+          <div className="mt-8 md:mt-10 rounded-card border border-primary/15 bg-primary/[.06] px-6 py-5 md:px-8 md:py-6 reveal">
+            <p className="text-[16px] md:text-[19px] font-bold text-text-primary">Growth is one connected system.</p>
+            <p className="text-[14px] md:text-[16px] text-text-secondary mt-1.5 leading-relaxed">
+              Ads bring the people. Your page turns them into enquiries. Tracking proves what worked.
+              <span className="mark text-text-primary font-semibold"> And you understand every number.</span>
+            </p>
           </div>
         </div>
       </section>
 
-      {/* ══ STORY STATS ═══════════════════════════════════════════════════════ */}
+      {/* ══ SELECTED WORK — one big number per campaign ═══════════════════════ */}
       <section className="py-10 md:py-16 lg:py-20">
         <div className="w-full max-w-site mx-auto px-4 sm:px-6 lg:px-10">
-          <div className="grid grid-cols-1 lg:grid-cols-[0.85fr_1.15fr] gap-10 lg:gap-14 items-center">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-7 md:mb-12 reveal">
+            <div className="max-w-[680px]">
+              <span className="eyebrow block mb-4">Selected work</span>
+              <h2 className="text-[clamp(24px,3.4vw,42px)] font-bold text-text-primary">
+                Real campaigns across D2C, clinics, education and local business.
+              </h2>
+            </div>
+            <div className="flex-none">
+              <Button href="/results" variant="secondary">All case studies →</Button>
+            </div>
+          </div>
 
-            {/* Working photo */}
-            <div className="reveal order-last lg:order-first">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-5 reveal-stagger">
+            {work.map((w, i) => (
+              <Link
+                key={w.label}
+                href="/results"
+                className="group bg-white border border-border rounded-card p-6 md:p-8 shadow-card hover:-translate-y-1 hover:border-primary/30 transition-all duration-[250ms] flex flex-col reveal"
+              >
+                <div className="flex items-center justify-between mb-5">
+                  <span className="text-[11px] tracking-[.06em] uppercase font-semibold text-primary bg-primary/10 px-2.5 py-1 rounded-lg">
+                    {w.tag}
+                  </span>
+                  <span className="tabular-nums text-[13px] font-bold text-text-muted">{String(i + 1).padStart(2, "0")}</span>
+                </div>
+                <div className="tabular-nums text-[clamp(40px,5vw,60px)] font-bold text-text-primary leading-none">{w.big}</div>
+                <div className="text-[16px] md:text-[18px] font-bold text-text-primary mt-2">{w.label}</div>
+                <p className="text-[14px] text-text-secondary leading-relaxed mt-3 flex-1">{w.detail}</p>
+                <div className="flex flex-wrap items-center gap-2 mt-5 pt-5 border-t border-border">
+                  {w.chips.map((c) => {
+                    const L = logoFor[c];
+                    return (
+                      <span key={c} className="inline-flex items-center gap-1.5 text-[11.5px] text-text-secondary bg-bg-light border border-border px-2.5 py-1 rounded-md">
+                        {L && <L className="w-3.5 h-3.5" />}
+                        {c}
+                      </span>
+                    );
+                  })}
+                  <ArrowUpRight className="w-5 h-5 ml-auto text-text-muted group-hover:text-primary transition-colors duration-[250ms]" />
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ══ FOUNDER PROOF — the one thing an agency can't claim ══════════════════ */}
+      <section className="py-10 md:py-16 lg:py-20 bg-bg-light">
+        <div className="w-full max-w-site mx-auto px-4 sm:px-6 lg:px-10">
+          <div className="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-10 lg:gap-16 items-center">
+            <div className="reveal">
               <Media
-                src="work_desk"
-                alt="Reviewing campaign numbers together over a laptop"
+                src="fb_saree"
+                alt="Hand-block printed cotton saree, the craft behind Indian Blocks Print"
                 className="aspect-[4/3] rounded-card shadow-card"
-                sizes="(max-width: 1024px) 100vw, 460px"
+                sizes="(max-width: 1024px) 100vw, 480px"
               />
             </div>
-
-            <div>
-              <div className="max-w-[640px] mb-6 md:mb-9 reveal">
-                <span className="eyebrow block mb-4">A small backstory</span>
-                <h2 className="text-[clamp(24px,3.4vw,42px)] font-bold text-text-primary">
-                  This is what 5+ years of showing up every day looks like.
-                </h2>
-                <p className="text-[15px] md:text-[17px] text-text-secondary mt-3">
-                  Not a big agency. Just one person, one laptop, and a lot of chai. Here&apos;s the tally,
-              and I write up what I learn on <Link href="/blog" className="text-primary font-medium hover:underline">the blog</Link>.
-                </p>
-              </div>
-              <div className="grid grid-cols-2 gap-4 reveal-stagger">
-                {storyStats.map((s) => (
-                  <Card
-                    key={s.l}
-                    className="p-5 md:p-6 flex flex-col items-center text-center hover:-translate-y-1 transition-transform duration-[250ms] reveal"
-                  >
-                    <s.icon className="w-7 h-7 text-primary mb-2.5" strokeWidth={2} />
-                    <CountUp value={s.n} className="tabular-nums text-[clamp(22px,2.6vw,32px)] font-bold text-text-primary" />
-                    <span className="text-[12.5px] text-text-secondary mt-1 leading-snug">{s.l}</span>
-                  </Card>
+            <div className="reveal">
+              <span className="eyebrow block mb-4">Skin in the game</span>
+              <h2 className="text-[clamp(24px,3.4vw,42px)] font-bold text-text-primary">
+                I don&apos;t only run ads for clients. <span className="text-primary">I run my own brand.</span>
+              </h2>
+              <p className="text-[15px] md:text-[17px] text-text-secondary mt-4 leading-relaxed">
+                In 2024 I started Indian Blocks Print, a hand-block print label from Jaipur. Rather
+                than show you a PDF portfolio, I built a real brand: the product, the shoots, the courier
+                disputes and the Meta ads, all paid for with my own money.
+              </p>
+              <blockquote className="mt-6 border-l-4 border-primary pl-5 text-[15px] md:text-[17px] font-semibold text-text-primary leading-snug">
+                &ldquo;Ads are just the final chapter of the story. The real work happens before you click Publish.&rdquo;
+              </blockquote>
+              <ul className="mt-6 grid gap-3">
+                {[
+                  "Product, creative and ads under one roof, so I know what the ad can and can't fix",
+                  "The same problems you face: returns, COD, shipping charges and slow weeks",
+                  "What I learn spending on my own brand shapes how I run yours",
+                ].map((b) => (
+                  <li key={b} className="flex items-start gap-3 text-[14px] md:text-[15px] text-text-secondary">
+                    <span className="mt-2 w-1.5 h-1.5 rounded-full bg-primary flex-none" />
+                    {b}
+                  </li>
                 ))}
-              </div>
+              </ul>
             </div>
+          </div>
+        </div>
+      </section>
 
+      {/* ══ CAREER TIMELINE ═══════════════════════════════════════════════════ */}
+      <section className="py-10 md:py-16 lg:py-20">
+        <div className="w-full max-w-site mx-auto px-4 sm:px-6 lg:px-10">
+          <div className="max-w-[720px] mb-8 md:mb-12 reveal">
+            <span className="eyebrow block mb-4">The journey</span>
+            <h2 className="text-[clamp(24px,3.4vw,42px)] font-bold text-text-primary">
+              5+ years, from my first lead campaign to building a brand of my own.
+            </h2>
+          </div>
+
+          <ol className="relative border-l-2 border-border ml-2 md:ml-3 grid gap-8 md:gap-10 reveal-stagger">
+            {timeline.map((t, i) => (
+              <li key={t.org} className="relative pl-7 md:pl-10 reveal">
+                <span
+                  className={`absolute -left-[9px] top-1.5 w-4 h-4 rounded-full border-4 border-white ${i === 0 ? "bg-primary" : "bg-text-muted"} shadow`}
+                  aria-hidden="true"
+                />
+                <div className="text-[12px] tracking-[.06em] uppercase font-semibold text-primary">{t.when}</div>
+                <h3 className="text-[18px] md:text-[21px] font-bold text-text-primary mt-1">
+                  {t.role} <span className="text-text-secondary font-semibold">· {t.org}</span>
+                </h3>
+                <p className="text-[14px] md:text-[15px] text-text-secondary leading-relaxed mt-1.5 max-w-[680px]">{t.desc}</p>
+              </li>
+            ))}
+          </ol>
+
+          <p className="flex flex-wrap items-center gap-x-1.5 text-[13px] text-text-muted mt-8 md:mt-10">
+            Before marketing: a B.Sc. in Biotechnology (2017–2020).
+            <span className="inline-flex items-center gap-1.5">
+              <GBPLogo className="w-4 h-4" /> Certified in Google My Business.
+            </span>
+          </p>
+        </div>
+      </section>
+
+      {/* ══ THE STACK — grouped ═══════════════════════════════════════════════ */}
+      <section className="py-10 md:py-14 bg-bg-light">
+        <div className="w-full max-w-site mx-auto px-4 sm:px-6 lg:px-10">
+          <div className="max-w-[680px] mb-8 reveal">
+            <span className="eyebrow block mb-4">The stack</span>
+            <h2 className="text-[clamp(22px,3vw,34px)] font-bold text-text-primary">
+              The platforms and tracking behind the work.
+            </h2>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-5 reveal-stagger">
+            {stackGroups.map((g) => (
+              <div key={g.title} className="bg-white border border-border rounded-card p-6 shadow-card reveal">
+                <h3 className="text-[13px] tracking-[.06em] uppercase font-bold text-text-muted mb-4">{g.title}</h3>
+                <div className="flex flex-col gap-3">
+                  {g.tools.map((t) => (
+                    <div key={t.name} className="flex items-center gap-3">
+                      <t.logo className="w-5 h-5 flex-none" />
+                      <span className="text-[14px] font-semibold text-text-primary">{t.name}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -378,9 +543,13 @@ export default function Home() {
             </p>
             <p className="text-[15px] md:text-[17px] text-text-secondary mt-3">
               Looking to hire? See how I work as a{" "}
-              <Link href="/facebook-ads-expert" className="text-primary font-semibold hover:underline">Facebook ads expert</Link>{" "}
+              <Link href="/facebook-ads-expert" className="inline-flex items-center gap-1 text-primary font-semibold hover:underline">
+                <MetaLogo className="w-4 h-4" /> Facebook ads expert
+              </Link>{" "}
               and as a{" "}
-              <Link href="/google-ads-expert" className="text-primary font-semibold hover:underline">Google Ads expert</Link>.
+              <Link href="/google-ads-expert" className="inline-flex items-center gap-1 text-primary font-semibold hover:underline">
+                <GoogleAdsLogo className="w-4 h-4" /> Google Ads expert
+              </Link>.
             </p>
           </div>
           <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 md:gap-5 reveal-stagger">
@@ -408,58 +577,6 @@ export default function Home() {
                 </div>
               </Card>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ══ CASE STUDIES — leaderboard rows, deliberately not a card grid ═══════ */}
-      <section className="py-10 md:py-16 lg:py-20">
-        <div className="w-full max-w-site mx-auto px-4 sm:px-6 lg:px-10">
-          <div className="max-w-[680px] mb-7 md:mb-12 reveal">
-            <span className="eyebrow block mb-4">The receipts</span>
-            <h2 className="text-[clamp(24px,3.4vw,42px)] font-bold text-text-primary">
-              Real campaigns. Real numbers. No retouching.
-            </h2>
-            <p className="text-[15px] md:text-[17px] text-text-secondary mt-3">
-              A few below. The full portfolio lives on the Results page.
-            </p>
-          </div>
-          <div className="flex flex-col gap-4 reveal-stagger">
-            {cases.map((c) => (
-              <Card key={c.name} className="p-0 overflow-hidden reveal group">
-                <div className="flex flex-col lg:flex-row lg:items-center gap-5 lg:gap-8 p-6 md:p-7">
-                  <Media
-                    src={c.img}
-                    alt={c.alt}
-                    className="w-full lg:w-[132px] h-[120px] lg:h-[104px] flex-none rounded-xl"
-                    sizes="(max-width: 1024px) 100vw, 132px"
-                    zoomOnHover
-                  />
-                  <div className="lg:w-[260px] flex-none">
-                    <div className="flex items-center gap-2 mb-2">
-                      <span className="font-bold text-text-primary text-[16px] leading-tight">{c.name}</span>
-                      <span className="text-[10px] tracking-[.06em] uppercase text-primary bg-primary/10 px-2.5 py-1 rounded-lg flex-none">
-                        {c.tag}
-                      </span>
-                    </div>
-                    <p className="text-[13px] text-text-secondary leading-relaxed">
-                      <span className="text-text-muted">Struggle:</span> {c.struggle}
-                    </p>
-                    <p className="text-[13px] text-text-secondary leading-relaxed mt-1">
-                      <span className="text-text-muted">Fix:</span> {c.action}
-                    </p>
-                  </div>
-                  <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 flex-1">
-                    {c.metrics.map((m) => (
-                      <MetricCard key={m.k} {...m} />
-                    ))}
-                  </div>
-                </div>
-              </Card>
-            ))}
-          </div>
-          <div className="text-center mt-10">
-            <Button href="/results" variant="secondary">See all results →</Button>
           </div>
         </div>
       </section>
@@ -492,104 +609,77 @@ export default function Home() {
             ))}
           </div>
         </div>
-
-        <div className="w-full max-w-site mx-auto px-4 sm:px-6 lg:px-10 mt-6">
-          <p className="text-[12px] text-text-muted">
-            Client names and photos are withheld until each case study is published with permission.
-          </p>
-        </div>
       </section>
 
-      {/* ══ WORKSHOPS & WEBINARS ══════════════════════════════════════════════ */}
+      {/* ══ RESOURCE HUB — links the whole library (SEO + useful) ══════════════ */}
       <section className="py-10 md:py-16 lg:py-20">
         <div className="w-full max-w-site mx-auto px-4 sm:px-6 lg:px-10">
-          <div className="max-w-[680px] mb-7 md:mb-12 reveal">
-            <span className="eyebrow block mb-4">What&apos;s coming up</span>
-            <h2 className="text-[clamp(24px,3.4vw,42px)] font-bold text-text-primary">
-              Live workshops &amp; webinars.
-            </h2>
-            <p className="text-[15px] md:text-[17px] text-text-secondary mt-3">
-              Where theory stops and real strategy begins. Show up, ask questions, leave with a plan.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-5 reveal-stagger">
-            {workshops.map((w) => (
-              <Card key={w.title} className="p-0 overflow-hidden hover:-translate-y-1 transition-transform duration-[250ms] flex flex-col reveal group">
-                <Media
-                  src={w.img}
-                  alt={w.alt}
-                  className="h-[120px] sm:h-auto sm:aspect-[21/9]"
-                  sizes="(max-width: 768px) 100vw, 560px"
-                  zoomOnHover
-                />
-                <div className="p-7 md:p-8 flex flex-col gap-4 flex-1">
-                <div className="flex items-start justify-between gap-3">
-                  <span
-                    className={`text-[10px] tracking-[.08em] uppercase px-2.5 py-1.5 rounded-md font-semibold ${
-                      w.free ? "bg-secondary/25 text-text-primary" : "bg-primary/10 text-primary"
-                    }`}
-                  >
-                    {w.type}
-                  </span>
-                  <span className="text-[12px] text-text-muted">{w.date}</span>
-                </div>
-                <h3 className="font-bold text-text-primary text-[20px] md:text-[22px] leading-tight">{w.title}</h3>
-                <p className="text-[14px] md:text-[15px] text-text-secondary leading-relaxed flex-1">{w.desc}</p>
-                <div className="flex items-center justify-between gap-4 pt-2 border-t border-border">
-                  <span className="text-[13px] font-semibold text-primary">
-                    {w.seats}
-                  </span>
-                  <Button href="/contact" variant={w.free ? "secondary" : "primary"} className="text-[13px] px-5 py-2.5">
-                    {w.cta}
-                  </Button>
-                </div>
-                </div>
-              </Card>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ══ FREE RESOURCES ════════════════════════════════════════════════════ */}
-      <section className="py-10 md:py-16 lg:py-20 bg-bg-light">
-        <div className="w-full max-w-site mx-auto px-4 sm:px-6 lg:px-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-7 md:mb-12 reveal">
-            <div className="max-w-[600px]">
-              <span className="eyebrow block mb-4">Free value, no strings, coming soon</span>
+            <div className="max-w-[680px]">
+              <span className="eyebrow block mb-4">Free guides</span>
               <h2 className="text-[clamp(24px,3.4vw,42px)] font-bold text-text-primary">
-7 guides. Zero cost. Being written now.
+                Everything I&apos;ve written about Meta Ads, Google Ads and hiring help.
               </h2>
-              <p className="text-[15px] md:text-[17px] text-text-secondary mt-3">
-You shouldn&apos;t need to pay to understand marketing basics. These aren&apos;t
-                published yet, so tell me which one you need and it gets written first.
-              </p>
             </div>
             <div className="flex-none">
-              <Button href="/resources">See what&apos;s coming →</Button>
+              <Button href="/blog" variant="secondary">Visit the blog →</Button>
             </div>
           </div>
-          <div className="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3 md:gap-4">
-            {freeResources.map((r) => (
-              <Link
-                key={r.title}
-                href="/resources"
-                className="bg-white border border-border rounded-card p-5 flex items-start gap-4 hover:-translate-y-1 hover:border-primary/30 transition-all duration-[250ms] group shadow-card"
-              >
-                <r.icon className="w-6 h-6 text-primary flex-none" strokeWidth={2} />
-                <div>
-                  <span className="text-[9px] tracking-[.08em] uppercase text-text-muted mb-1 block font-semibold">PDF · soon</span>
-                  <span className="text-[13px] font-semibold text-text-primary group-hover:text-primary transition-colors duration-[250ms] leading-snug">
-                    {r.title}
+
+          {/* One row per topic; every guide gets its own box. */}
+          <div className="flex flex-col gap-10 md:gap-14">
+            {hub.map((g) => (
+              <div key={g.title}>
+                <div className="flex items-center gap-3 mb-5 pb-4 border-b border-border">
+                  <div className="flex items-center gap-1.5">
+                    {g.logos.map((L, j) => (
+                      <div key={j} className="w-9 h-9 rounded-xl bg-white border border-border shadow-sm flex items-center justify-center">
+                        <L className="w-5 h-5" />
+                      </div>
+                    ))}
+                  </div>
+                  <h3 className="text-[18px] md:text-[20px] font-bold text-text-primary">{g.title}</h3>
+                  <span className="ml-auto text-[12px] font-semibold text-text-muted tabular-nums">
+                    {g.posts.length} {g.posts.length === 1 ? "guide" : "guides"}
                   </span>
                 </div>
-              </Link>
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                  {g.posts.map((p) => (
+                    <Link
+                      key={p.slug}
+                      href={`/blog/${p.slug}`}
+                      className="group flex flex-col justify-between gap-5 bg-white border border-border rounded-card p-5 md:p-6 shadow-card hover:-translate-y-1 hover:border-primary/30 transition-all duration-[250ms]"
+                    >
+                      <span className="text-[15px] font-semibold text-text-primary leading-snug group-hover:text-primary transition-colors duration-[250ms]">
+                        {p.title}
+                      </span>
+                      <span className="flex items-center justify-between text-[12px] text-text-muted">
+                        {p.readMinutes} min read
+                        <ArrowUpRight className="w-4 h-4 group-hover:text-primary transition-colors duration-[250ms]" />
+                      </span>
+                    </Link>
+                  ))}
+                </div>
+              </div>
             ))}
-            <Link
-              href="/resources"
-              className="bg-primary rounded-card p-5 flex items-center justify-center gap-2 text-white font-semibold text-[15px] hover:bg-primary-dark hover:-translate-y-1 transition-all duration-[250ms]"
-            >
-See what&apos;s coming →
-            </Link>
+
+            <div>
+              <div className="flex items-center gap-3 mb-5 pb-4 border-b border-border">
+                <h3 className="text-[18px] md:text-[20px] font-bold text-text-primary">Services &amp; results</h3>
+              </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                {hubPages.map((p) => (
+                  <Link
+                    key={p.href}
+                    href={p.href}
+                    className="group flex items-center justify-between gap-3 bg-primary/[.06] border border-primary/15 rounded-card px-5 py-4 hover:-translate-y-1 hover:border-primary/40 transition-all duration-[250ms]"
+                  >
+                    <span className="text-[14px] font-semibold text-primary leading-snug">{p.title}</span>
+                    <ArrowUpRight className="w-4 h-4 text-primary flex-none" />
+                  </Link>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -599,10 +689,9 @@ See what&apos;s coming →
         {/* Photo sits behind a heavy wash so the type keeps AA contrast */}
         <Image
           src="/images/band-workshop.webp"
-          alt=""
+          alt="Small business owners at a marketing workshop, watching a presentation"
           fill
           sizes="100vw"
-          aria-hidden="true"
           className="object-cover opacity-[.18]"
         />
         <div
@@ -613,13 +702,9 @@ See what&apos;s coming →
           <span className="eyebrow justify-center mb-5 block" style={{ color: "#FDEA6F" }}>
             Ready when you are
           </span>
-          <h2 className="text-[clamp(26px,3.8vw,52px)] font-bold text-white mb-4">
+          <h2 className="text-[clamp(26px,3.8vw,52px)] font-bold text-white mb-8">
             Stop guessing. Start knowing.
           </h2>
-          <p className="text-[15px] md:text-[18px] text-white/60 mb-8 max-w-lg mx-auto leading-relaxed">
-The guides, workshops and masterclass are all in production. Right now the fastest
-            way in is simply to tell me what you&apos;re running.
-          </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button href="/contact">Tell me what you&apos;re running</Button>
             <Button href="/learn" variant="light">See what&apos;s coming →</Button>

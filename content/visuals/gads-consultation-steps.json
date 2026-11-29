@@ -1,0 +1,15 @@
+{
+  "type": "steps",
+  "eyebrow": "Google Ads consultation",
+  "title": "What a useful first call covers",
+  "highlight": "useful first call",
+  "platforms": ["google-ads"],
+  "steps": [
+    { "title": "Goals and margins", "detail": "What a customer is worth and what you can pay for one." },
+    { "title": "Account access", "detail": "Read-only, so nothing changes while it's checked." },
+    { "title": "Search terms", "detail": "What people actually typed, and what it cost." },
+    { "title": "Tracking", "detail": "Whether Google counts real enquiries or junk." },
+    { "title": "A written plan", "detail": "A budget and the first 30 days." }
+  ],
+  "takeaway": "If a call skips search terms and tracking, it was a sales pitch."
+}

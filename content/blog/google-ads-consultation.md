@@ -3,6 +3,7 @@ title: "Google Ads Consultation: What You Should Get From the First Call"
 metaTitle: "Google Ads Consultation: What a Good First Call Covers"
 description: A Google Ads consultation should end with a clear plan, not a sales pitch. What to bring, what to ask, and what a good consultant checks first.
 date: 2026-11-19
+updated: 2026-11-29
 keyword: google ads consultation
 image: blog-google-ads-consultation
 ---
@@ -20,6 +21,8 @@ A useful Google Ads consultation moves through five steps in about 30 to 45 minu
 5. **A plan.** A budget and the first 30 days, in writing.
 
 If a call skips steps 3 and 4, it was a pitch.
+
+![The five steps of a useful Google Ads consultation, from goals and margins to a written plan.](gads-consultation-steps)
 
 ## What should I bring to a Google Ads consultation?
 
@@ -67,6 +70,31 @@ It depends on the pricing model, and you should ask which one is being quoted. T
 
 I don't quote fees in a blog post because they depend on your account. I do explain how each model works, with hypothetical examples, in [what it costs to hire a Facebook or Google Ads freelancer](/blog/facebook-ads-agency-or-freelancer-cost). To think about the ad budget itself, read [how much to spend on Google Ads per day](/blog/google-ads-cost-per-day).
 
+## A real consultation vs a sales call
+
+Both can feel friendly and both can last 45 minutes. The difference shows in what gets looked at and what you're left holding when the call ends.
+
+![A useful Google Ads consultation looks at search terms and tracking and ends with a written plan; a sales call ends with a proposal.](gads-consultation-vs-sales-call)
+
+A simple test: after the call, could you fix the top problem yourself using only what you were told? If yes, it was a consultation. If all you have is a price, it was a sales call.
+
+## If you see this in your account, mention it on the call
+
+Bringing one specific symptom makes the first call far more useful than a general "it isn't working":
+
+- **Clicks are coming in, but no calls or forms:** ask the consultant to start with conversion tracking and the landing page.
+- **Cost per click keeps rising:** ask about match types and the search terms report.
+- **Lots of "conversions", few real customers:** ask what is being counted as a conversion.
+- **Spend is going to places you don't serve:** ask about location settings ("presence" vs "interest").
+- **An agency set it up and you can't log in:** ask how to get ownership of the account first.
+
+## What I would not do on a first call
+
+- **Rebuild the account.** Nothing should be torn down before the search terms and tracking have been checked.
+- **Raise the budget.** More spend on a leaking account only makes the leak bigger.
+- **Promise a cost per lead.** Nobody can know that before seeing your account, your margins and your market.
+- **Ask for admin ownership.** Read-only access is enough to look, and the account stays yours.
+
 ## Red flags on the call
 
 - A guaranteed result or a guaranteed ranking
@@ -88,6 +116,14 @@ A first call usually takes 30 to 45 minutes. A full audit of a live account take
 ### Do I need to give the consultant access to my account?
 
 Read-only access is enough for a first look, and you should never hand over ownership. Google explains how to add users in its [Google Ads Help guide to account access](https://support.google.com/google-ads/answer/6372672).
+
+### What questions should I ask in a Google Ads consultation?
+
+Ask what they'd check first in your account, who will actually work on it, who will own the account, and what the report will show each week. Then ask for one campaign of theirs that didn't work and what they changed.
+
+### What's the difference between a Google Ads consultation and an audit?
+
+A consultation is a first conversation and a quick look at the account. An audit is a slower, written review of tracking, search terms, structure and spend, ending with a prioritised list of fixes.
 
 ### What is a free Google Ads audit?
 

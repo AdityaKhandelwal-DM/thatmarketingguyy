@@ -9,7 +9,7 @@ import { getAllPosts } from "@/lib/blog";
 export const metadata: Metadata = {
   title: "Ads & Local SEO Blog: Real Tactics, Real Accounts",
   description:
-    "What actually works in Meta Ads, Google Ads and the Map Pack, taken from live ad accounts and explained in plain English.",
+    "What actually works in Meta Ads, Google Ads and the Map Pack, taken from live ad accounts.",
   alternates: { canonical: "/blog" },
 };
 
@@ -38,8 +38,8 @@ export default function BlogPage() {
             Real tactics from real ad accounts.
           </h1>
           <p className="text-[17px] md:text-[18px] text-text-secondary mt-5 max-w-[620px] leading-[1.7]">
-            Plain-English breakdowns of what actually works in Meta Ads, Google Ads
-            and the Map Pack. No theory, no recycled gyan. A new post every third day.
+            What works in Meta Ads, Google Ads and the Map Pack, from the accounts
+            I manage. A new post every third day.
           </p>
         </div>
       </section>

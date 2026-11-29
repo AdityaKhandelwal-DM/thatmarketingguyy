@@ -1,0 +1,45 @@
+{
+ "type": "map",
+ "eyebrow": "Meta Ads calculator",
+ "title": "Read your Meta numbers in this order",
+ "highlight": "in this order",
+ "platforms": [
+  "meta"
+ ],
+ "columns": [
+  "Stage",
+  "Metrics",
+  "If it looks wrong, check"
+ ],
+ "rows": [
+  {
+   "name": "Delivery",
+   "cells": [
+    "CPM, frequency",
+    "Audience size, competition, creative fatigue"
+   ]
+  },
+  {
+   "name": "The ad",
+   "cells": [
+    "CTR, CPC",
+    "Offer, first line, image or video"
+   ]
+  },
+  {
+   "name": "The page",
+   "cells": [
+    "Click to lead or purchase",
+    "Form length, page speed, promise match"
+   ]
+  },
+  {
+   "name": "The result",
+   "cells": [
+    "Cost per lead or sale, ROAS",
+    "Objective, follow-up, margin"
+   ]
+  }
+ ],
+ "takeaway": "Fix the first stage that looks wrong. Later stages depend on it."
+}
