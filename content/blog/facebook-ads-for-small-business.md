@@ -5,7 +5,7 @@ description: Facebook ads for small business, shown through three real case stud
 date: 2026-11-29
 type: case-study
 keyword: facebook ads for small business
-image: work_dashboard
+image: blog-facebook-ads-for-small-business
 ---
 
 Facebook ads for small business are easier to judge when you can see what a real shop, a real designer and a real agency did with them. Here are three: a barbershop chain in Poland, a garden designer in Ireland and an estate agency in France. Each one published its own results on Meta's success-story pages, and I've added my read on why it worked and what you could copy.
