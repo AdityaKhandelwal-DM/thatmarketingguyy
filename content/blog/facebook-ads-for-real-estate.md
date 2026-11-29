@@ -86,3 +86,5 @@ Across {{accounts}} ad accounts I've managed {{spend}} (about {{spendUsd}}) of a
 If you're weighing up whether to [hire a Facebook ads expert](/facebook-ads-expert), ask them what happens to a lead after the form is submitted. If they have no answer, keep looking. For more questions worth asking, see [how to hire a Facebook ads expert](/blog/how-to-hire-a-facebook-ads-expert).
 
 Have a look at my [results](/results), then [get in touch](/contact) with your market, your listings and your budget. I'll tell you honestly whether Facebook ads make sense for you yet.
+
+For a published example of an agency that kept advertising through a closure, see the ORPI Douai story in [Facebook ads for small business: 3 real case studies](/blog/facebook-ads-for-small-business).
