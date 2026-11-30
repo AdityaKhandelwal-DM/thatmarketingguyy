@@ -57,6 +57,8 @@ H2/H3 in the searcher's wording.
 | 25 | todo | Meta | How Much Do Instagram Ads Cost, and Are They Worth It for a Small Business? | instagram ads cost (2,900) · post | [brief](blog-briefs/instagram-ads-cost.md) |
 | 24 | todo | Google | Google Ads for Plumbers, HVAC and Home Services: Calls, Not Clicks | google ads for plumbers (260) + home services cluster (~600) · guide | [brief](blog-briefs/google-ads-for-plumbers.md) |
 | 49 | todo | Meta | Facebook Lead Ads: How to Get Leads That Actually Answer the Phone | facebook lead ads (880) · guide | [brief](blog-briefs/facebook-lead-ads.md) |
+| 55 | todo | Google | Google Local Services Ads: Cost, Eligibility and When to Use Them Instead of Google Ads | google local services ads (33,100) + cost (170) · guide | [brief](blog-briefs/google-local-services-ads.md) |
+| 56 | todo | Meta | Facebook Ads for B2B: How to Get Qualified Leads, Not Just Cheap Ones | facebook ads for b2b (210) · guide | [brief](blog-briefs/facebook-ads-for-b2b.md) |
 | 37 | todo | Google | Google Ads for Law Firms: How Small Firms Get Cases Without Burning Budget | google ads for law firms (320) + lawyers (260) · guide | [brief](blog-briefs/google-ads-for-law-firms.md) |
 | 45 | todo | Meta | Facebook Ads for Chiropractors: New Patient Offers That Fill the Schedule | facebook ads for chiropractors (480) · guide | [brief](blog-briefs/facebook-ads-for-chiropractors.md) |
 | 40 | todo | Google | Google Ads for Real Estate: Buyer and Seller Leads for Agents, Step by Step | google ads for real estate (390) + agents (210) · guide | [brief](blog-briefs/google-ads-for-real-estate.md) |
@@ -80,6 +82,10 @@ H2/H3 in the searcher's wording.
 | 46 | todo | Google | Google Ads for Chiropractors: Get Found When Patients Search Nearby | google ads for chiropractors (170) · guide | [brief](blog-briefs/google-ads-for-chiropractors.md) |
 | 54 | todo | Meta | Facebook Ads for Personal Trainers and Gyms: Filling Sessions With Local Clients | facebook ads for personal trainers (210) + gyms (90) · guide | [brief](blog-briefs/facebook-ads-for-personal-trainers.md) |
 | 47 | todo | Google | PPC Agency or PPC Specialist? How to Choose (and What PPC Management Includes) | ppc agency (6,600) + ppc management (1,900) · post | [brief](blog-briefs/ppc-agency.md) |
+| 58 | todo | Meta | Facebook Ads for Financial Advisors: Getting Leads Within Meta's Financial Ad Rules | facebook ads for financial advisors (110) + insurance agents (50) + mortgage brokers (40) · guide | [brief](blog-briefs/facebook-ads-for-financial-advisors.md) |
+| 57 | todo | Google | Google Ads for Nonprofits: Google Ad Grants, the Rules and When to Pay for Ads | google ad grants (4,400) + google ads for nonprofits (590) · guide | [brief](blog-briefs/google-ads-for-nonprofits.md) |
+| 60 | todo | Meta | Facebook Ads for Cleaning Businesses: Booked Jobs and Repeat Clients | facebook ads for cleaning business (110) · guide | [brief](blog-briefs/facebook-ads-for-cleaning-business.md) |
+| 59 | todo | Google | Google Ads for SaaS: Getting Trials and Demos Without Paying for Every "Free Tool" Search | google ads for saas (110) · guide | [brief](blog-briefs/google-ads-for-saas.md) |
 | 33 | hold: under 100 searches/mo (gate 1) | Google | Google Ads for Schools and Colleges | google ads for schools (40) | [brief](blog-briefs/google-ads-for-schools.md) |
 | 27 | hold: under 100 searches/mo (gate 1) | Meta | Meta Ads Audit: What a Good One Checks | meta ads audit (40) + facebook ads audit (40) | [brief](blog-briefs/meta-ads-audit.md) |
 | 22 | hold: under 100 searches/mo (gate 1) | Google | Hiring a Remote Google Ads Consultant in Singapore, Australia or the UK | remote google ads consultant (no data) | [brief](blog-briefs/remote-google-ads-consultant.md) |
@@ -96,6 +102,15 @@ Google/Meta alternating, max 2 per topic group in 30 days (cost posts:
 Instagram cost waits until 3 Dec because the Facebook and Google cost posts
 went live 31 Oct / 1 Nov). At one post every 2 days it runs to ~22 Jan 2027.
 Topics under 100 searches are on hold.
+
+Rows 55–60 added 30 Nov 2026 from Keyword Planner (US+UK+AU+SG+UAE, 40
+candidates checked). Below 100 and not added: FB salons/hair salons/beauty
+(20–40), FB med spa (—), FB insurance agents (50) and mortgage brokers (40)
+(folded into row 58), Google HVAC (70, home-services row 24), Google cleaning
+(50, row 60), Google insurance/mortgage/vets/gyms/lawn/salons/solar/travel
+(10–40), FB coaches (40), FB photographers (90), Google moving (90), Google ads
+agency for small business (90). "performance max" (1,900) is a platform
+tutorial: parked under Later.
 
 ## Refresh backlog (existing posts with bigger keywords — 1 refresh per 6 new posts)
 
@@ -118,12 +133,13 @@ add sections and FAQ for the bigger keyword, set `updated:`; never change the UR
 | /blog/facebook-ads-vs-google-ads-for-local-business | google ads vs facebook ads | 590 | todo |
 | /blog/how-to-hire-a-facebook-ads-expert | facebook ads specialist + meta ads specialist + meta ads expert | ~480 | todo |
 | /blog/medical-practice-google-ads | google ads for doctors + google ads for healthcare | 110 + 110 | todo |
+| /blog/google-ads-cost-per-day | google ads cost per click (add an H2 + FAQ "What is the average cost per click on Google Ads?") | 590 | todo |
 
 ## Later (learning phase, ~Apr 2027) — do not write yet
 
 Facebook Ads Library for competitor research (facebook ads library, 74K) ·
 Facebook ad sizes and dimensions (2.9K) · Google Keyword Planner guide (3.6K) ·
 Create and claim a Google Business Profile (6.6K) · Google Business Profile
-suspended / appeals (590) · Google Ads retargeting (1K) · Boost post vs
+suspended / appeals (590) · Google Ads retargeting (1K) · Performance Max explained (1.9K) · Boost post vs
 Facebook ads (90) · How to read your Facebook Ads Manager report · How to run
 Meta ads yourself.
