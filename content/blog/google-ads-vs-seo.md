@@ -62,7 +62,7 @@ Those are Indian campaigns, where clicks cost far less than in the US, UK, UAE, 
 
 You do. Whether it's ads or SEO, your Google Ads account and Google Business Profile stay in your name, and I'm added as a manager. I work remotely across time zones by email and WhatsApp, and you get a written report on a fixed schedule showing calls, enquiries and cost per lead.
 
-If paid search looks like the right first step, you can [hire a Google Ads expert](/google-ads-expert) who will show you the numbers every month.
+If your business serves people near a shop or office, my [step-by-step guide to Google Ads for a local business](/blog/google-ads-for-local-business) shows how I set it up. If paid search looks like the right first step, you can [hire a Google Ads expert](/google-ads-expert) who will show you the numbers every month.
 
 ## The short version
 
