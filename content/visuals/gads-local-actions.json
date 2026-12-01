@@ -1,0 +1,16 @@
+{
+  "type": "flow",
+  "eyebrow": "What to count",
+  "title": "From a local search to a customer at the counter",
+  "highlight": "customer at the counter",
+  "platforms": ["google-ads", "gbp"],
+  "steps": [
+    { "label": "Search nearby", "note": "\"[product] near me\", \"[service] open now\"" },
+    { "label": "Ad on Search or Maps", "note": "Offer, hours, distance, call button" },
+    { "label": "Call or directions", "note": "The first action worth tracking" },
+    { "label": "Store visit", "note": "Measured if your account is eligible" },
+    { "label": "Sale", "note": "What the budget has to pay for" }
+  ],
+  "leak": 2,
+  "takeaway": "Count calls, directions and visits. A click on its own tells you very little."
+}
