@@ -14,16 +14,16 @@
  */
 
 const raw = {
-  metaSpendInr: 5_527_932,
-  metaAccounts: 73,
-  metaLeads: 12_550, // Meta form leads
+  metaSpendInr: 5_998_275,
+  metaAccounts: 80,
+  metaLeads: 17_551, // Meta form leads
   googleSpendInr: 2_469_425,
   googleAccounts: 16,
   googleConversions: 118_625, // calls, direction requests, form fills
   pre2023SpendInr: 1_700_000,
   pre2023Accounts: 2,
   inrPerUsd: 83.4, // rate used for the $ figures at the last sync
-  metaSyncedOn: "30 Oct 2026",
+  metaSyncedOn: "1 Dec 2026",
   googleSyncedOn: "1 Dec 2026",
 };
 
@@ -37,10 +37,10 @@ const totalSpendInr = raw.metaSpendInr + raw.googleSpendInr + raw.pre2023SpendIn
 
 export const stats = {
   raw,
-  spend: lakh(totalSpendInr), // ₹93.4L
-  spendUsd: usdK(totalSpendInr), // $112K
-  leads: num(raw.metaLeads + raw.googleConversions), // 79,212
-  accounts: String(raw.metaAccounts + raw.googleAccounts + raw.pre2023Accounts), // 89
+  spend: lakh(totalSpendInr), // ₹101.7L
+  spendUsd: usdK(totalSpendInr), // $122K
+  leads: num(raw.metaLeads + raw.googleConversions), // 136,176
+  accounts: String(raw.metaAccounts + raw.googleAccounts + raw.pre2023Accounts), // 98
   metaSpend: lakh(raw.metaSpendInr),
   metaSpendUsd: usdK(raw.metaSpendInr),
   metaAccounts: String(raw.metaAccounts),
