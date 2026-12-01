@@ -33,14 +33,17 @@ export function FacebookLogo({ className = "w-4 h-4" }: LogoProps) {
   );
 }
 
-/** Google Ads — yellow/blue bars + green dot */
+/**
+ * Google Ads — official mark: yellow left bar, blue right bar on top,
+ * green dot at the yellow bar's foot. Bars are equal width at ±30° from
+ * vertical; the dot's diameter equals the bar width.
+ */
 export function GoogleAdsLogo({ className = "w-5 h-5" }: LogoProps) {
   return (
-    <svg viewBox="0 0 48 48" className={className} aria-hidden="true">
-      <path fill="#FBBC04" d="M5.87 32.06L18.94 9.4a6.5 6.5 0 015.63-3.25L11.5 28.81l-5.63 3.25z" transform="rotate(0)" />
-      <rect x="14.5" y="5" width="13" height="35" rx="6.5" fill="#FBBC04" transform="rotate(30 21 22.5)" />
-      <rect x="20.5" y="5" width="13" height="35" rx="6.5" fill="#4285F4" transform="rotate(-30 27 22.5)" />
-      <circle cx="10.5" cy="35.5" r="6.5" fill="#34A853" />
+    <svg viewBox="17 0 158 158" className={className} aria-hidden="true">
+      <line x1="96" y1="36" x2="46" y2="122.6" stroke="#FBBC04" strokeWidth="52" strokeLinecap="round" />
+      <line x1="96" y1="36" x2="146" y2="122.6" stroke="#4285F4" strokeWidth="52" strokeLinecap="round" />
+      <circle cx="46" cy="122.6" r="26" fill="#34A853" />
     </svg>
   );
 }

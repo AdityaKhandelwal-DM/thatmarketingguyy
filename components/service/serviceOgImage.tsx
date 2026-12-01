@@ -30,10 +30,10 @@ const metaLogo = (
 );
 
 const googleAdsLogo = (
-  <svg width="200" height="200" viewBox="0 0 48 48">
-    <rect x="14.5" y="5" width="13" height="35" rx="6.5" fill="#FBBC04" transform="rotate(30 21 22.5)" />
-    <rect x="20.5" y="5" width="13" height="35" rx="6.5" fill="#4285F4" transform="rotate(-30 27 22.5)" />
-    <circle cx="10.5" cy="35.5" r="6.5" fill="#34A853" />
+  <svg width="200" height="200" viewBox="17 0 158 158">
+    <line x1="96" y1="36" x2="46" y2="122.6" stroke="#FBBC04" strokeWidth="52" strokeLinecap="round" />
+    <line x1="96" y1="36" x2="146" y2="122.6" stroke="#4285F4" strokeWidth="52" strokeLinecap="round" />
+    <circle cx="46" cy="122.6" r="26" fill="#34A853" />
   </svg>
 );
 
