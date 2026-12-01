@@ -6,7 +6,7 @@
 | Platform | Google |
 | URL slug | `/blog/is-google-ads-worth-it-for-small-business` |
 | Meta title | Are Google Ads Worth It for Small Business in 2026? |
-| Meta description | Is Google Ads worth it for a small business? When it pays, when it doesn't, and the simple sum I run before anyone spends a dollar, from 89 accounts. |
+| Meta description | Is Google Ads worth it for a small business? When it pays, when it doesn't, and the simple sum I run before anyone spends a dollar, from {{accounts}} accounts. |
 | Search volume | Keyword Planner (20 Nov 2026, US+UK+AU+SG+UAE avg. monthly searches): "are google ads worth it" **390**, "is google ads worth it" 320 |
 | H1 | Is Google Ads Worth It for a Small Business in 2026? An Honest Answer |
 | Primary keyword | are google ads worth it |
@@ -38,7 +38,7 @@
 
 ## Proof points
 
-- ₹21.1L (~$25K) of Google spend across 14 Google accounts, 66,662 conversions (calls, directions, forms).
+- {{googleSpend}} (~{{googleSpendUsd}}) of Google spend across {{googleAccounts}} Google accounts, {{googleConversions}} conversions (calls, directions, forms).
 - Restaurant GBP ads 3,857 actions at ₹2.68 (~$0.03); dry fruit retail 4,050 store actions at ₹25.62 (~$0.31); physio clinic YouTube 921 conversions at ₹4.47 (~$0.05), 18.6× ROAS.
 - Honest failure: education call campaign ₹3,043 per conversion.
 

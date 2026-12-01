@@ -11,7 +11,7 @@
 | Primary keyword | google ads management |
 | Secondary keywords | google ads management services · google ads management cost · google ads management for small business · google ads agency (4,400) · google ads expert (1,000) |
 | Gate 1, demand | Google Keyword Planner, 20 Nov 2026, US+UK+AU+SG+UAE combined avg. monthly searches: "google ads management" **1,900**, "google ads agency" 4,400, "google ads expert" 1,000, "google ads consultant" 880. |
-| Gate 5, new information | A concrete weekly/monthly checklist of what management covers (search terms, bids, ads, tracking, reports), drawn from how Aditya runs 89 accounts, plus his own costly mistake as the 'what happens without it' example. |
+| Gate 5, new information | A concrete weekly/monthly checklist of what management covers (search terms, bids, ads, tracking, reports), drawn from how Aditya runs {{accounts}} accounts, plus his own costly mistake as the 'what happens without it' example. |
 
 ## Angle
 
@@ -24,7 +24,7 @@ Follow the standard `post` outline in `content/blog-briefs/README.md`.
 
 ## Proof and sources (only these figures)
 
-- 89 ad accounts, ₹93.4L (~$112K) managed, ₹21.1L (~$25K) on Google, 79,212 leads and conversions (use once).
+- {{accounts}} ad accounts, {{spend}} (~{{spendUsd}}) managed, {{googleSpend}} (~{{googleSpendUsd}}) on Google, {{leads}} leads and conversions (use once).
 - Education call campaign: ₹4.79L for 157 conversions at ₹3,043 each — Max Clicks, broad keywords, no negatives (what unmanaged looks like).
 - Hotel: Performance Max + Search tuned for calls and directions, 1,170 actions at ₹9.87, 47.9% conversion rate.
 - Indian figures: always add the ~$ equivalent and say costs differ in the reader's market.

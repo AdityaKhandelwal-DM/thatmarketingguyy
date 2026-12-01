@@ -46,7 +46,7 @@
 
 - Education call campaign: ₹4.79L (~$5.7K) for 157 conversions at ₹3,043 (~$36) each; Max Clicks on broad course keywords, no negatives.
 - Restaurant GBP ads 3,857 actions at ₹2.68 (what it looks like when set up right).
-- ₹21.1L Google spend, 14 accounts.
+- {{googleSpend}} Google spend, {{googleAccounts}} accounts.
 
 ## Internal links
 

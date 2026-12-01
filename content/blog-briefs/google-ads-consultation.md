@@ -18,7 +18,7 @@
 
 ## Outline
 
-- Intro (first 100 words): name the keyword, say who I am (solo consultant, 89 accounts, works remotely with overseas owners), promise: by the end you'll know what a useful consultation looks like and how to spot a sales call.
+- Intro (first 100 words): name the keyword, say who I am (solo consultant, {{accounts}} accounts, works remotely with overseas owners), promise: by the end you'll know what a useful consultation looks like and how to spot a sales call.
 - **## What happens in a Google Ads consultation?** Snippet answer as numbered list: goals and margins → account access (read-only) → search terms check → conversion tracking check → plan with budget and first 30 days.
 - **## What should I bring to a Google Ads consultation?** Bullets: what a customer is worth, current monthly spend, read-only access, which leads turned into sales, your service area.
 - **## What a good consultant checks first** with H3s:
@@ -40,7 +40,7 @@
 
 ## Proof points (only these)
 
-- 89 ad accounts, ₹93.4L (~$112K) spend managed, ₹21.1L (~$25K) on Google, 79,212 leads and conversions.
+- {{accounts}} ad accounts, {{spend}} (~{{spendUsd}}) spend managed, {{googleSpend}} (~{{googleSpendUsd}}) on Google, {{leads}} leads and conversions.
 - Hotel: Performance Max + Search tuned for calls and directions, 1,170 actions at ₹9.87 (~$0.12), 47.9% conversion rate.
 - Failure to mention honestly: the education call campaign, ₹4.79L for 157 conversions at ₹3,043 each, because of Max Clicks on broad keywords with no negatives. This is exactly what a good consultation catches.
 

@@ -6,7 +6,7 @@
 | Platform | Meta |
 | URL slug | `/blog/meta-ads-not-spending` |
 | Meta title | Meta Ads Not Spending? 8 Reasons and How to Fix Them |
-| Meta description | Meta ads not spending or not showing? The 8 reasons I check first, in order, from 89 ad accounts, and when it's time to get someone to look at it. |
+| Meta description | Meta ads not spending or not showing? The 8 reasons I check first, in order, from {{accounts}} ad accounts, and when it's time to get someone to look at it. |
 | Search volume | Keyword Planner (20 Nov 2026, US+UK+AU+SG+UAE avg. monthly searches): "meta ads not spending" 70 + "facebook ads not spending" 70 + "facebook ads not delivering" 50 (cluster ~190) plus Search Console "not working" impressions |
 | H1 | Meta Ads Not Spending? 8 Reasons Your Facebook Ads Aren't Delivering |
 | Primary keyword | meta ads not spending |
@@ -47,7 +47,7 @@
 
 - Farmhouse event venue: one scaled WhatsApp campaign, creative refreshed "the moment it fatigued", cost per chat ₹6.36 (~$0.08), CPC ₹1.46. Use for reason 7.
 - Hair transplant clinic: cost per chat ₹93 → ₹33 (~$1.11 → ~$0.39) by retuning creative for intent.
-- 89 accounts, ₹93.4L (~$112K).
+- {{accounts}} accounts, {{spend}} (~{{spendUsd}}).
 
 ## Internal links
 

@@ -36,7 +36,7 @@
 
 ## Proof points
 
-- 89 accounts, ₹93.4L (~$112K), 79,212 leads and conversions; best ROAS 8.2×.
+- {{accounts}} accounts, {{spend}} (~{{spendUsd}}), {{leads}} leads and conversions; best ROAS 8.2×.
 - Career institute: 2,766 leads at ₹34 (~$0.40).
 - Rooftop lounge: 382 reservation leads at ₹38 (~$0.45).
 

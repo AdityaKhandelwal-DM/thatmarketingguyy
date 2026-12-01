@@ -11,7 +11,7 @@
 | Primary keyword | ppc agency |
 | Secondary keywords | ppc management (1,900) · ppc management services (1,600) · ppc specialist (720) · ppc consultant (390) |
 | Gate 1, demand | Google Keyword Planner, 21 Nov 2026, US+UK+AU+SG+UAE combined avg. monthly searches: "ppc agency" **6,600**, "ppc management" 1,900, "ppc management services" 1,600, "ppc specialist" 720, "ppc consultant" 390. |
-| Gate 5, new information | A buyer's checklist written by a specialist who has run 89 accounts, including his own most expensive mistake, and a plain explanation of what 'PPC management services' should cover each month. |
+| Gate 5, new information | A buyer's checklist written by a specialist who has run {{accounts}} accounts, including his own most expensive mistake, and a plain explanation of what 'PPC management services' should cover each month. |
 
 ## Angle
 
@@ -24,7 +24,7 @@ Follow the standard `post` outline in `content/blog-briefs/README.md`.
 
 ## Proof and sources (only these figures)
 
-- 89 ad accounts, ₹93.4L (~$112K) managed, ₹21.1L (~$25K) on Google (once).
+- {{accounts}} ad accounts, {{spend}} (~{{spendUsd}}) managed, {{googleSpend}} (~{{googleSpendUsd}}) on Google (once).
 - Education call campaign: ₹4.79L for 157 conversions at ₹3,043 — broad keywords, no negatives (what poor PPC management looks like).
 - Nightlife venue Smart campaign: 16,326 clicks for one conversion; moved to standard Search for control (/results cuts).
 - Indian figures: always add the ~$ equivalent and say costs differ in the reader's market.

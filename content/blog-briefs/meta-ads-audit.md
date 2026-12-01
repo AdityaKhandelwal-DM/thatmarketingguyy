@@ -37,7 +37,7 @@
 - D2C home textiles: ROAS sliding under break-even → 4.26× after CBO restructure, city-tier split, lookalikes on top buyers (an audit-led restructure).
 - Hair transplant clinic: ₹93 → ₹33 (~$1.11 → ~$0.39) per chat.
 - Nightlife venue whose leads were never being called back (from the restaurants post / results "cuts"): lead quality check.
-- 89 accounts, ₹93.4L (~$112K).
+- {{accounts}} accounts, {{spend}} (~{{spendUsd}}).
 
 ## Internal links
 

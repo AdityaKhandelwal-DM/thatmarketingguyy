@@ -17,14 +17,14 @@ const raw = {
   metaSpendInr: 5_527_932,
   metaAccounts: 73,
   metaLeads: 12_550, // Meta form leads
-  googleSpendInr: 2_110_800,
-  googleAccounts: 14,
-  googleConversions: 66_662, // calls, direction requests, form fills
+  googleSpendInr: 2_469_425,
+  googleAccounts: 16,
+  googleConversions: 118_625, // calls, direction requests, form fills
   pre2023SpendInr: 1_700_000,
   pre2023Accounts: 2,
   inrPerUsd: 83.4, // rate used for the $ figures at the last sync
   metaSyncedOn: "30 Oct 2026",
-  googleSyncedOn: "5 Nov 2026",
+  googleSyncedOn: "1 Dec 2026",
 };
 
 /** ₹ in lakh with one decimal, e.g. 93,38,732 → "₹93.4L". */

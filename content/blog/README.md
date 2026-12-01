@@ -75,8 +75,8 @@ in the current figure from `lib/stats.ts` (updated after every data sync):
 
 | Token | Renders as (today) |
 |---|---|
-| `{{spend}}` / `{{spendUsd}}` | total ad spend managed, ₹ / $ (₹93.4L / $112K) |
-| `{{leads}}` | leads and conversions (79,212) |
+| `{{spend}}` / `{{spendUsd}}` | total ad spend managed, ₹ / $ (₹97.0L / $116K) |
+| `{{leads}}` | leads and conversions (131,175) |
 | `{{accounts}}` | ad accounts (89) |
 | `{{metaSpend}}` / `{{metaSpendUsd}}` / `{{metaAccounts}}` / `{{metaLeads}}` | Meta totals |
 | `{{googleSpend}}` / `{{googleSpendUsd}}` / `{{googleAccounts}}` / `{{googleConversions}}` | Google totals |

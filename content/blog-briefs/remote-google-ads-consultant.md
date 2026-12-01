@@ -36,7 +36,7 @@
 
 ## Proof points
 
-- 89 accounts, ₹93.4L (~$112K), ₹21.1L (~$25K) Google.
+- {{accounts}} accounts, {{spend}} (~{{spendUsd}}), {{googleSpend}} (~{{googleSpendUsd}}) Google.
 - Hotel: 1,170 call/direction actions at ₹9.87 (~$0.12). Restaurant GBP: 3,857 actions at ₹2.68.
 - Caveat: Indian campaigns; costs differ.
 

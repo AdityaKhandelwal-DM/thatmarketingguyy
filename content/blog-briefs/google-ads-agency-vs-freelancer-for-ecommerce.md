@@ -36,7 +36,7 @@
 
 ## Proof points
 
-- ₹21.1L (~$25K) Google spend, 14 Google accounts, 66,662 conversions.
+- {{googleSpend}} (~{{googleSpendUsd}}) Google spend, {{googleAccounts}} Google accounts, {{googleConversions}} conversions.
 - Dry fruit retail: per-store Search + Performance Max, 4,050 store actions at ₹25.62 (~$0.31). Retail, not ecommerce: say so.
 - Honesty line: D2C ROAS proof is on Meta (8.2×, 5.4×, 4.26×), link the Meta ecommerce post.
 
