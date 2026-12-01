@@ -1,0 +1,11 @@
+{
+  "type": "banner",
+  "eyebrow": "Meta ads case studies",
+  "title": "Facebook ads for small business: 3 case studies",
+  "highlight": "3 case studies",
+  "platforms": ["meta", "instagram"],
+  "side": {
+    "kind": "list",
+    "items": ["Barbershop chain, Poland", "Garden designer, Ireland", "Estate agency, France"]
+  }
+}

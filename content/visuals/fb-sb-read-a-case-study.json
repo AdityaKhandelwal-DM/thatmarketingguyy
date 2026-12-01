@@ -1,0 +1,15 @@
+{
+  "type": "checklist",
+  "eyebrow": "Before you copy anything",
+  "title": "How to read a Facebook ads case study",
+  "highlight": "read",
+  "platforms": ["meta"],
+  "items": [
+    { "title": "What was measured?", "detail": "Customers, sales or leads, not reach or likes." },
+    { "title": "Over what period?", "detail": "Three years of growth is not a one-month result." },
+    { "title": "Who reported it?", "detail": "Meta's stories are self-reported by the business." },
+    { "title": "Which tools?", "detail": "Messenger, lead forms, pixel, lookalikes: the method." },
+    { "title": "Does it fit you?", "detail": "Similar price, buying cycle and local market." }
+  ],
+  "takeaway": "Copy the method. Never budget from someone else's numbers."
+}

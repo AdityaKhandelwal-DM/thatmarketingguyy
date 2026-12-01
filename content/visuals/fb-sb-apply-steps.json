@@ -1,0 +1,15 @@
+{
+  "type": "steps",
+  "eyebrow": "What to copy",
+  "title": "Five habits all three businesses shared",
+  "highlight": "Five habits",
+  "platforms": ["meta"],
+  "steps": [
+    { "title": "One paying result", "detail": "A booking, a viewing, a quote. Not likes." },
+    { "title": "Easy first reply", "detail": "A message or a short form, answered the same day." },
+    { "title": "Your own audience", "detail": "Customer list or pixel, then a lookalike." },
+    { "title": "Keep showing up", "detail": "A small budget and useful posts in quiet months." },
+    { "title": "Weekly cost per result", "detail": "And how many of those became money." }
+  ],
+  "takeaway": "None of these is a hidden setting. They are habits you can start this week."
+}

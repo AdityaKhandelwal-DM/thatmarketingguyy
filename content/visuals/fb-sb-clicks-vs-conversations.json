@@ -1,0 +1,48 @@
+{
+  "type": "compare",
+  "eyebrow": "From my own accounts",
+  "title": "Paying for volume vs paying for real conversations",
+  "highlight": "real conversations",
+  "platforms": [
+    "meta",
+    "whatsapp"
+  ],
+  "left": {
+    "name": "Tuned for volume",
+    "rows": [
+      [
+        "Who enquires",
+        "Many unqualified"
+      ],
+      [
+        "Cost per chat",
+        "₹93 (~$1.11)"
+      ],
+      [
+        "Judged on",
+        "Reach and clicks"
+      ]
+    ],
+    "verdict": "High-ticket consults buried under unqualified enquiries"
+  },
+  "right": {
+    "name": "Tuned for intent",
+    "rows": [
+      [
+        "Who enquires",
+        "Higher intent"
+      ],
+      [
+        "Cost per chat",
+        "₹33 (~$0.39)"
+      ],
+      [
+        "Judged on",
+        "Cost per real conversation"
+      ]
+    ],
+    "verdict": "Same clinic, ₹92K spend, 12.5L reach",
+    "good": true
+  },
+  "takeaway": "Measure the cost of a real conversation, not the size of the audience."
+}

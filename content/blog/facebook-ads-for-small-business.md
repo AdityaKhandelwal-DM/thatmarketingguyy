@@ -6,11 +6,22 @@ date: 2026-11-29
 type: case-study
 keyword: facebook ads for small business
 image: blog-facebook-ads-for-small-business
+updated: 2026-12-01
 ---
 
 Facebook ads for small business are easier to judge when you can see what a real shop, a real designer and a real agency did with them. Here are three: a barbershop chain in Poland, a garden designer in Ireland and an estate agency in France. Each one published its own results on Meta's success-story pages, and I've added my read on why it worked and what you could copy.
 
 One warning before the numbers. These are self-reported, written up by Meta from figures the businesses supplied. Read them for the method, not as a promise for your account.
+
+## How to read a Facebook ads case study
+
+Every platform publishes its best stories, so a success page is a highlight reel by design. That doesn't make it useless. It means you read it the way you'd read a CV: look for specifics and ignore adjectives.
+
+Before copying anything, I ask five questions of every case study, including the three below.
+
+![How to read a Facebook ads case study: five questions about what was measured, the period, who reported it, which tools were used and whether it fits your business.](fb-sb-read-a-case-study)
+
+The fifth question matters most. A barbershop with a 30-minute service and a garden designer with a five-figure project don't buy customers the same way, even on the same platform.
 
 ## The three businesses at a glance
 
@@ -60,8 +71,6 @@ Per Meta's page, the agency kept running Facebook and Instagram ads and used its
 
 Meta reports a 35% return on marketing investment year on year, 16 employees kept their jobs, and 20 new sellers were attributed to Facebook, described as "a potential €200,000 gross income". That last figure is the agency's own estimate of potential income, not confirmed revenue.
 
-![Reading a case study well means asking what was measured, over what period, and by whom.](work_analytics)
-
 ## Why it worked
 
 Side by side, the three stories share a few habits, and none is a hidden setting.
@@ -81,11 +90,28 @@ My caution: these businesses also had years of work behind the numbers. Meta's p
 4. **Keep a small budget running** when you're quiet, and swap the offer for something useful.
 5. **Report cost per result weekly**, with how many of those results turned into money.
 
+![Five habits the barbershop, the garden designer and the estate agency shared, from one paying result to a weekly cost-per-result check.](fb-sb-apply-steps)
+
+## Starting small: what a first month could look like
+
+None of the three businesses started with a big budget, and you don't need one to learn whether Facebook ads work for you. Here's a hypothetical first month for a small local business, not a client:
+
+- **Week 1:** one campaign, one offer, one result to pay for (messages or a short lead form). A modest daily budget you could lose without pain, for example $15 to $20 a day in the US or UK.
+- **Week 2:** read the comments and messages, not just the numbers. Are the people asking the right questions? Fix the offer or the form before touching targeting.
+- **Week 3:** upload your customer list and test a lookalike against broad targeting, with the same creative.
+- **Week 4:** count how many results turned into paying customers. Divide spend by that number. That cost per customer is the only figure that tells you whether to keep going.
+
+If the cost per customer is below what a customer is worth to you, raise the budget slowly. If it isn't, the problem is usually the offer or the follow-up, not the platform. My guide to [why Facebook ads don't work](/blog/why-are-my-facebook-ads-not-working) goes through the checks in order.
+
 ## What I've seen in my own accounts
 
 My closest comparison to the barbershop is a hair transplant clinic: an appointment-led business where most enquiries were people just browsing. I moved the campaign to conversation ads and tuned the creative for intent instead of volume. Cost per chat fell from ₹93 to ₹33 (about $1.11 to $0.39), on ₹92K of spend (about $1,100) and 12.5L reach.
 
-That's an Indian clinic, so costs in the US, UK or Australia will be higher. The method carries over: judge it by the cost of a real conversation, not by reach. My [results page](/results) lists the rest, including campaigns that went badly.
+![Hair transplant clinic: cost per chat fell from ₹93 to ₹33 when the campaign was tuned for intent instead of volume, on ₹92K of spend.](fb-sb-clicks-vs-conversations)
+
+A second, closer to the barbershop's habit of making the first step easy: a rooftop lounge was running generic traffic campaigns. We replaced them with instant-form reservation ads, and they brought 382 table leads at ₹38 (about $0.46) each. The lesson is the same as Warsztat's Messenger bookings: ask for the action that fills a seat, not a click to a website.
+
+Both are Indian campaigns, so costs in the US, UK or Australia will be higher. The method carries over: judge it by the cost of a real conversation, not by reach. My [results page](/results) lists the rest, including campaigns that went badly.
 
 ## Frequently asked questions
 
@@ -96,6 +122,10 @@ Official ones are self-reported and written to promote the platform. Look for sp
 ### How long did these businesses take to see results?
 
 Meta's pages mostly describe growth over years, such as the barbershop going from one chair to 14 in three years. The Irish Gardener reports its 4x figure for the first two weeks of lockdown, compared with an earlier period.
+
+### How much should a small business spend on Facebook ads?
+
+Start with a daily budget you can afford to test for a month, then judge it on cost per paying customer, not cost per click. Work backwards from what a customer is worth to you. I break down real costs in [how much Facebook ads cost](/blog/facebook-ads-cost).
 
 ### Can a small local business get similar results?
 
