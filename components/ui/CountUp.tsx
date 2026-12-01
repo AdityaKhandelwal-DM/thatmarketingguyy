@@ -37,7 +37,7 @@ export default function CountUp({ value, duration = 900, className }: CountUpPro
       let s = n.toFixed(decimals);
       if (hasComma) {
         const [i, d] = s.split(".");
-        s = Number(i).toLocaleString("en-IN") + (d ? "." + d : "");
+        s = Number(i).toLocaleString("en-US") + (d ? "." + d : "");
       }
       return prefix + s + suffix;
     };
