@@ -283,10 +283,11 @@ export default function Home() {
                 })}
               </div>
 
-              <div className="grid grid-cols-3 gap-4 mt-8 pt-8 border-t border-border">
+              <div className="grid grid-cols-2 gap-x-6 gap-y-5 mt-8 pt-8 border-t border-border max-w-[460px]">
                 {[
                   { n: stats.spendUsd, l: "ad spend managed" },
                   { n: stats.leads, l: "leads & conversions" },
+                  { n: stats.conversations, l: "WhatsApp & DM conversations" },
                   { n: stats.accounts, l: "ad accounts run" },
                 ].map((t) => (
                   <div key={t.l} className="flex flex-col">

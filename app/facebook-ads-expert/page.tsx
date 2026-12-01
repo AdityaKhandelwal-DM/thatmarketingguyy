@@ -104,8 +104,9 @@ export default function FacebookAdsExpertPage() {
       platformName="Meta Ads"
       stats={[
         { k: "Meta spend managed", v: stats.metaSpend, sub: `≈ ${stats.metaSpendUsd}` },
-        { k: "Meta ad accounts", v: "73" },
+        { k: "Meta ad accounts", v: stats.metaAccounts },
         { k: "Form leads", v: stats.metaLeads },
+        { k: "WhatsApp & DM conversations", v: stats.conversations },
         { k: "Best ROAS", v: "8.2×", sub: "textile D2C" },
       ]}
       headings={{

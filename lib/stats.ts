@@ -17,6 +17,7 @@ const raw = {
   metaSpendInr: 6_519_731,
   metaAccounts: 87,
   metaLeads: 21_899, // Meta form leads
+  metaConversations: 135_598, // WhatsApp, Messenger & Instagram DM conversations started (kept out of leads)
   googleSpendInr: 2_469_425,
   googleAccounts: 16,
   googleConversions: 118_625, // calls, direction requests, form fills
@@ -45,6 +46,7 @@ export const stats = {
   metaSpendUsd: usdK(raw.metaSpendInr),
   metaAccounts: String(raw.metaAccounts),
   metaLeads: num(raw.metaLeads),
+  conversations: num(raw.metaConversations), // 135,598
   googleSpend: lakh(raw.googleSpendInr),
   googleSpendUsd: usdK(raw.googleSpendInr),
   googleAccounts: String(raw.googleAccounts),

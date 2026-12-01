@@ -30,7 +30,7 @@ const WHATSAPP_URL = whatsappUrl(
 // ─── Data ────────────────────────────────────────────────────────────────────
 
 const trustStats = [
-  { n: "89", l: "clinic & SME ad accounts managed" },
+  { n: stats.accounts, l: "clinic & SME ad accounts managed" },
   { n: "AED 400K+", l: "ad spend managed to date" },
   { n: stats.leads, l: "leads & conversions delivered" },
 ];

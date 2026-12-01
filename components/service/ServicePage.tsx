@@ -151,7 +151,7 @@ export default function ServicePage(p: ServicePageProps) {
           </div>
 
           {/* Stat strip */}
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 mt-12 md:mt-14">
+          <div className={`grid grid-cols-2 ${p.stats.length > 4 ? "lg:grid-cols-5" : "lg:grid-cols-4"} gap-3 mt-12 md:mt-14`}>
             {p.stats.map((s) => (
               <div key={s.k} className="bg-white border border-border rounded-xl px-4 py-3.5">
                 <div className="text-[10px] tracking-[.06em] uppercase text-text-muted">{s.k}</div>

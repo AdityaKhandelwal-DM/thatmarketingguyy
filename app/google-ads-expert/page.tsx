@@ -104,7 +104,7 @@ export default function GoogleAdsExpertPage() {
         { k: "Conversions", v: stats.googleConversions },
         { k: "Best ROAS", v: "18.6×", sub: "clinic, YouTube" },
       ]}
-      statsNote="Lifetime figures from Google Ads manager-account reports, last synced 5 Nov 2026. Conversions are calls, direction requests and form fills."
+      statsNote={`Lifetime figures from Google Ads manager-account reports, last synced ${stats.googleSyncedOn}. Conversions are calls, direction requests and form fills.`}
       headings={{
         services: "What I do as your Google Ads specialist",
         industries: "Industries I run Google Ads for",

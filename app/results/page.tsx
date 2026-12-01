@@ -51,6 +51,7 @@ const portfolio: { k: string; v: string; sub?: string }[] = [
   { k: "Ad spend managed", v: stats.spend, sub: `≈ ${stats.spendUsd}` },
   { k: "Best ROAS", v: "8.2×", sub: "textile D2C" },
   { k: "Leads & conversions", v: stats.leads },
+  { k: "WhatsApp & DM conversations", v: stats.conversations },
   { k: "Ad accounts", v: stats.accounts },
 ];
 
@@ -363,7 +364,7 @@ export default function ResultsPage() {
           </p>
 
           {/* Portfolio strip */}
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 mt-9 max-w-[820px]">
+          <div className="grid grid-cols-2 lg:grid-cols-5 gap-3 mt-9 max-w-[1040px]">
             {portfolio.map((p) => (
               <div key={p.k} className="bg-white border border-border rounded-xl px-4 py-3.5">
                 <div className="text-[10px] tracking-[.06em] uppercase text-text-muted">{p.k}</div>
@@ -377,7 +378,7 @@ export default function ResultsPage() {
             ))}
           </div>
           <p className="text-[12px] text-text-muted mt-3">
-            {stats.metaAccounts} Meta accounts ({stats.metaSpend}, {stats.metaLeads} form leads) and{" "}
+            {stats.metaAccounts} Meta accounts ({stats.metaSpend}, {stats.metaLeads} form leads, plus {stats.conversations} WhatsApp, Messenger and Instagram conversations started, counted separately) and{" "}
             {stats.googleAccounts} Google accounts ({stats.googleSpend}, {stats.googleConversions} conversions:
             calls, direction requests and form fills) are pulled from live Ads reporting (Meta last
             synced {stats.metaSyncedOn}, Google {stats.googleSyncedOn}).

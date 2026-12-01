@@ -78,6 +78,7 @@ in the current figure from `lib/stats.ts` (updated after every data sync):
 | `{{spend}}` / `{{spendUsd}}` | total ad spend managed, ₹ / $ (₹106.9L / $128K) |
 | `{{leads}}` | leads and conversions (140,524) |
 | `{{accounts}}` | ad accounts (105) |
+| `{{conversations}}` | WhatsApp, Messenger & Instagram DM conversations started, kept separate from leads (135,598) |
 | `{{metaSpend}}` / `{{metaSpendUsd}}` / `{{metaAccounts}}` / `{{metaLeads}}` | Meta totals |
 | `{{googleSpend}}` / `{{googleSpendUsd}}` / `{{googleAccounts}}` / `{{googleConversions}}` | Google totals |
 
