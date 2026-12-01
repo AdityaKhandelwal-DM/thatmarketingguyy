@@ -1,0 +1,19 @@
+{
+  "type": "compare",
+  "eyebrow": "Several locations",
+  "title": "One campaign for all stores vs one per store",
+  "highlight": "one per store",
+  "platforms": ["google-ads"],
+  "left": {
+    "name": "One campaign",
+    "rows": [["Radius", "Whole city"], ["Budget goes to", "Cheapest clicks"], ["See results by store", "No"], ["Ad mentions", "Generic offer"]],
+    "verdict": "One blended total, no idea which store it helped"
+  },
+  "right": {
+    "name": "Per store",
+    "rows": [["Radius", "Each store's catchment"], ["Budget goes to", "Stores you choose"], ["See results by store", "Yes"], ["Ad mentions", "That store's stock and hours"]],
+    "verdict": "4,050 store actions at ₹25.62 each, readable store by store",
+    "good": true
+  },
+  "takeaway": "Split by store first. Then you can move money to where the visits come from."
+}

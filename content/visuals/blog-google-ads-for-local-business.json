@@ -1,0 +1,13 @@
+{
+  "type": "banner",
+  "eyebrow": "Google Ads guide",
+  "title": "Google Ads for local business, step by step",
+  "highlight": "local business",
+  "platforms": ["google-ads", "gbp"],
+  "side": {
+    "kind": "stat",
+    "label": "Store actions, 3-store retailer",
+    "value": "4,050",
+    "note": "₹25.62 (~$0.31) each with per-store campaigns and store-visit tracking."
+  }
+}

@@ -5,7 +5,7 @@ description: Google Ads for local business, step by step: local search and Maps 
 date: 2026-12-01
 type: guide
 keyword: google ads for local business
-image: retail_store
+image: blog-google-ads-for-local-business
 ---
 
 A local shop doesn't need a click, it needs someone to walk through the door, and Google Ads for local business works when you set it up around that. The goal is a phone call, a "get directions" tap or a store visit, not traffic to a website nobody reads on the way to your street.
@@ -28,11 +28,13 @@ A local business isn't an online shop, and three things change how I build the a
 - **Several locations need to be separated.** If you have more than one store, each one needs its own campaign or asset group, or you can't tell which store the ads helped.
 - **Stock and season decide the ad.** The ad should feature what's actually on the shelf in that store, and holidays or festivals drive a large share of the year's sales, so a flat budget wastes money.
 
-![Google Ads for a local business should be judged on calls, directions and store visits, not clicks.](retail_shop)
+![Google Ads for a local business: the path from a nearby search to a call or directions, a store visit and a sale, with calls and directions as the first action to track.](gads-local-actions)
 
 ## How to set up Google Ads for a local business, step by step
 
 Set up Google Ads for a local business in this order: pick the goal, set the location, choose search terms, write a clear offer, connect your Business Profile, track real actions, then set a budget per store. Start small with one campaign per location.
+
+![The seven setup steps for Google Ads for a local business, from picking one goal to setting a budget per store.](gads-local-setup-steps)
 
 ### Step 1: Choose the goal first
 
@@ -43,6 +45,8 @@ Decide what a good outcome is before you build anything. For most local business
 Target the area people actually travel from, not your whole city "just in case". For a neighbourhood shop that might be a few kilometres around the store. I draw the radius from where current customers live, then adjust after a month using the location report.
 
 If you have several stores, give each one its own campaign with its own radius and budget. Otherwise Google moves spend to wherever clicks are cheapest, and that may not be the store that needs customers.
+
+![One Google Ads campaign for all stores vs one campaign per store: only the per-store setup shows which location the ads helped.](gads-local-one-vs-per-store)
 
 ### Step 3: Pick searches that show intent to visit
 
@@ -67,7 +71,7 @@ This is the step most local businesses skip, and it's why they can't tell if ads
 - Store visits, if your account qualifies for them
 - Form fills or bookings, if you take them online
 
-Google's [store visit conversions help page](https://support.google.com/google-ads/answer/6190?hl=en) explains how store visits are measured. They need enough activity and your account must be eligible, so don't rely on them alone. Calls and direction requests work for almost every local business, so start there.
+Google's [store visit conversions help page](https://support.google.com/google-ads/answer/6100636) explains how store visits are measured. They need enough activity and your account must be eligible, so don't rely on them alone. Calls and direction requests work for almost every local business, so start there.
 
 ### Step 7: Set a budget per store
 
@@ -109,6 +113,18 @@ These are Indian costs. In the US, UK, UAE, Australia or Singapore a click costs
 - Turning on Performance Max with no calls or directions tracked
 - Never checking the search terms report
 
+## What I check every week
+
+A local account doesn't need daily fiddling, but it does need a short weekly look. This is the order I go through it, store by store.
+
+1. **Calls, directions and visits per store.** Not clicks. If one store's actions dropped, look at that store's campaign first, not the whole account.
+2. **The search terms report.** Add the wrong searches as negatives: jobs, wholesale, other towns, competitors you don't want to pay for.
+3. **Location report.** If actions keep coming from one side of the radius, tighten or shift it.
+4. **The Business Profile.** Hours, holiday closures, phone number. One wrong closing time sends a customer to a locked door.
+5. **Budget against the calendar.** Raise it a week or two before a festival or seasonal peak, lower it in the quiet weeks.
+
+Fifteen minutes a week on this does more than any new campaign type.
+
 ## Frequently asked questions
 
 ### Can Google Ads track store visits?
@@ -131,4 +147,4 @@ They do different jobs. Ads bring calls and visits soon; SEO and a strong Busine
 
 Decide whether a call, a direction request or a store visit is the goal, set the location tightly, separate each store, and track real actions rather than clicks. Match your ad to what's in the shop today.
 
-If you'd rather hand this over, you can [hire a Google Ads expert](/google-ads-expert). My [results page](/results) shows the campaigns above, and [contact](/contact) is open if you want to talk through your stores.
+If you'd rather hand this over, you can [hire a Google Ads expert](/google-ads-expert). My [results page](/results) shows the campaigns above.

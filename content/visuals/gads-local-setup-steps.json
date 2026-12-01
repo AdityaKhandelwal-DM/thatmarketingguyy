@@ -1,0 +1,17 @@
+{
+  "type": "steps",
+  "eyebrow": "Setup order",
+  "title": "Google Ads for a local business in 7 steps",
+  "highlight": "7 steps",
+  "platforms": ["google-ads"],
+  "steps": [
+    { "title": "Pick one goal", "detail": "A call, a direction request or a store visit." },
+    { "title": "Set the radius", "detail": "Where customers really travel from, per store." },
+    { "title": "Choose visit-intent searches", "detail": "Product plus place or \"near me\"." },
+    { "title": "Write a same-day offer", "detail": "Hours, street, stock, a slot." },
+    { "title": "Link your Business Profile", "detail": "Right phone, hours and photos." },
+    { "title": "Track real actions", "detail": "Calls, directions, store visits, named separately." },
+    { "title": "Budget per store", "detail": "Move money to the stores that produce visits." }
+  ],
+  "takeaway": "Skip step 6 and you can never tell whether the ads worked."
+}
