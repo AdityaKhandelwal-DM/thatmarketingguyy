@@ -1,0 +1,19 @@
+{
+  "type": "compare",
+  "eyebrow": "Before you pay",
+  "title": "Boosting a post vs a campaign in Ads Manager",
+  "highlight": "campaign",
+  "platforms": ["meta", "instagram"],
+  "left": {
+    "name": "Boosted post",
+    "rows": [["Goals to choose from", "Few"], ["Control over placements", "Limited"], ["Judged on", "Likes and reach"]],
+    "verdict": "Quick, but it buys attention, not enquiries"
+  },
+  "right": {
+    "name": "Ads Manager campaign",
+    "rows": [["Goals to choose from", "Leads, messages, sales"], ["Control over placements", "Full"], ["Judged on", "Cost per result"]],
+    "verdict": "You pick the result Meta optimises for",
+    "good": true
+  },
+  "takeaway": "For leads or bookings, set up a campaign, not a boost."
+}
