@@ -69,4 +69,6 @@ Working remotely from India isn't a barrier here. I run things over email and Wh
 
 Facebook ads are worth it for a business with a clear offer, a known customer value and someone who follows up on leads fast. They're not worth it as a hopeful last resort.
 
+If your business is visual and you're weighing Instagram too, I've covered [how much Instagram ads cost and whether they're worth it](/blog/instagram-ads-cost).
+
 If you want to see how I've handled campaigns like yours, look at the [results](/results). If you want to talk through whether ads make sense for your business, [get in touch](/contact). I'll tell you if I think they don't.

@@ -1,0 +1,15 @@
+{
+  "type": "checklist",
+  "eyebrow": "Before the first dollar",
+  "title": "Five checks before you run Instagram ads",
+  "highlight": "Five checks",
+  "platforms": ["meta", "instagram"],
+  "items": [
+    { "title": "A clear offer", "detail": "\"Book a table for two this Friday.\"" },
+    { "title": "Fast replies", "detail": "Messages and calls answered within hours." },
+    { "title": "Known customer value", "detail": "So you can judge cost per lead." },
+    { "title": "Your own photos and video", "detail": "Shot at your place, on a phone." },
+    { "title": "One goal", "detail": "One offer, one audience for the first test." }
+  ],
+  "takeaway": "If two of these are missing, fix them before you spend."
+}

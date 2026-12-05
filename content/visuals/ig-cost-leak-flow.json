@@ -1,0 +1,16 @@
+{
+  "type": "flow",
+  "eyebrow": "Reading a report",
+  "title": "From Instagram ad to paying customer",
+  "highlight": "paying customer",
+  "platforms": ["meta", "instagram"],
+  "steps": [
+    { "label": "Ad seen", "note": "Reach and frequency" },
+    { "label": "Tap or swipe", "note": "Click-through rate" },
+    { "label": "Lead or chat", "note": "Cost per result" },
+    { "label": "Reply or call back", "note": "Speed of follow-up" },
+    { "label": "Customer", "note": "What the budget must pay for" }
+  ],
+  "leak": 3,
+  "takeaway": "Likes and reach sit at step one. Judge the ads at steps three to five."
+}

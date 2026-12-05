@@ -1,0 +1,14 @@
+{
+  "type": "map",
+  "eyebrow": "From my own accounts",
+  "title": "Three Meta campaigns, three unit costs",
+  "highlight": "unit costs",
+  "platforms": ["meta", "instagram"],
+  "columns": ["Campaign", "Result", "What it ran"],
+  "rows": [
+    { "name": "Rooftop lounge", "cells": ["382 leads at ₹38 (~$0.45)", "Instant-form reservation ads"] },
+    { "name": "Farm stay", "cells": ["1,442 leads at ₹45 (~$0.54)", "Creator-led video lead ads"] },
+    { "name": "Banquet and restaurant", "cells": ["₹9.92 (~$0.12) per chat", "Creator content in conversation ads"] }
+  ],
+  "takeaway": "Indian costs, Facebook and Instagram placements together. Expect more abroad."
+}
