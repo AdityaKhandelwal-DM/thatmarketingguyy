@@ -154,7 +154,7 @@ Not by default. Both use the same auction, so the price depends more on your aud
 
 Enough to collect results you can judge. Work backwards from the number of leads you need to trust the data and what a lead costs in your market. My Facebook ads cost post has worked examples at $10 and $50 a day.
 
-## My honest answer
+## The short answer
 
 Instagram ads are worth it when your product is easy to show, the offer is clear and the follow-up is quick. They're a poor bet if you're after followers, or if you can't answer enquiries.
 
