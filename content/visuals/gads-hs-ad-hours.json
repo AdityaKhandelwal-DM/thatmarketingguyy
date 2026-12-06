@@ -1,0 +1,19 @@
+{
+  "type": "compare",
+  "eyebrow": "Hypothetical example",
+  "title": "Ad hours that match who answers",
+  "highlight": "who answers",
+  "platforms": ["google-ads"],
+  "left": {
+    "name": "Ads on 24/7",
+    "rows": [["Ad hours", "24 a day"], ["Phone answered", "8 am to 5 pm"], ["Night calls", "Ring out"]],
+    "verdict": "Paid clicks end at voicemail"
+  },
+  "right": {
+    "name": "Ads in answered hours",
+    "rows": [["Ad hours", "8 am to 5 pm"], ["Phone answered", "8 am to 5 pm"], ["Night calls", "None paid for"]],
+    "verdict": "Budget goes to calls you can take",
+    "good": true
+  },
+  "takeaway": "Run 24/7 only if someone answers 24/7."
+}
