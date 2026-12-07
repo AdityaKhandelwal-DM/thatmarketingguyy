@@ -73,7 +73,7 @@ If budget is tight, I'd start with Google for walk-in and reservation intent, th
 
 ## Working with me from overseas
 
-If you own a restaurant in the US, UK, UAE, Australia or Singapore, the time zone gap is easier than you'd think. I work remotely, you get a written report on a fixed schedule, and day-to-day messages go through email or WhatsApp. The ad account stays in your name, and you keep full access. I've managed {{accounts}} ad accounts and {{spend}} (about {{spendUsd}}) of ad spend, and the results page also lists campaigns that failed.
+If you own a restaurant in the US, UK, UAE, Australia or Singapore, the time zone gap is easier than you'd think. I work remotely, you get a written report on a fixed schedule, and day-to-day messages go through email or WhatsApp. The ad account stays in your name, and you keep full access. I've managed {{accounts}} ad accounts and {{spend}} (about {{spendUsd}}) of ad spend, and the results page also lists campaigns that failed. If you run a trades business rather than a restaurant, the same call-first logic applies, and I cover it in [Google Ads for plumbers and home services](/blog/google-ads-for-plumbers).
 
 ## A hypothetical example
 

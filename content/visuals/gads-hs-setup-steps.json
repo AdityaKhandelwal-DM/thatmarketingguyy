@@ -1,0 +1,15 @@
+{
+  "type": "steps",
+  "eyebrow": "Setup order",
+  "title": "Google Ads for home services in 5 steps",
+  "highlight": "5 steps",
+  "platforms": ["google-ads"],
+  "steps": [
+    { "title": "Split by service", "detail": "One campaign per job type and area." },
+    { "title": "Set the area", "detail": "Only where your vans can reach." },
+    { "title": "Job-sounding keywords", "detail": "Plus negatives for DIY and jobs." },
+    { "title": "Say what happens next", "detail": "Service, area, speed, a call button." },
+    { "title": "Track real calls", "detail": "Link the Business Profile; set a call length." }
+  ],
+  "takeaway": "Start with one service in one area, then add the next."
+}

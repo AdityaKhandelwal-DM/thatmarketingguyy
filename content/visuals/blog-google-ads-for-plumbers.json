@@ -1,0 +1,13 @@
+{
+  "type": "banner",
+  "eyebrow": "Google Ads guide",
+  "title": "Google Ads for home services: calls, not clicks",
+  "highlight": "calls, not clicks",
+  "platforms": ["google-ads"],
+  "side": {
+    "kind": "stat",
+    "label": "Actions, one hotel campaign",
+    "value": "1,170",
+    "note": "₹9.87 (~$0.12) each, tuned for calls and directions. Indian campaign, not a trades client."
+  }
+}

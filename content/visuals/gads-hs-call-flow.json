@@ -1,0 +1,16 @@
+{
+  "type": "flow",
+  "eyebrow": "Home services",
+  "title": "From a burst pipe to a booked job",
+  "highlight": "booked job",
+  "platforms": ["google-ads"],
+  "steps": [
+    { "label": "Search", "note": "\"Emergency plumber near me\"" },
+    { "label": "Ad and call button", "note": "Right area, right hours" },
+    { "label": "Call tracked", "note": "Counted if it lasts long enough" },
+    { "label": "Phone answered", "note": "Where most leaks happen" },
+    { "label": "Job booked", "note": "What the budget must pay for" }
+  ],
+  "leak": 3,
+  "takeaway": "A missed call is a paid click that went to your competitor."
+}
