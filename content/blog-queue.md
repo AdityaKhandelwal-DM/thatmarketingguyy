@@ -56,7 +56,7 @@ H2/H3 in the searcher's wording.
 | 31 | done 2026-12-01 | Google | Google Ads for Local Business: Calls, Directions and Store Visits, Step by Step | google ads for local business (880) · guide | [brief](blog-briefs/google-ads-for-local-business.md) |
 | 25 | done 2026-12-05 | Meta | How Much Do Instagram Ads Cost, and Are They Worth It for a Small Business? | instagram ads cost (2,900) · post | [brief](blog-briefs/instagram-ads-cost.md) |
 | 24 | done 2026-12-06 | Google | Google Ads for Plumbers, HVAC and Home Services: Calls, Not Clicks | google ads for plumbers (260) + home services cluster (~600) · guide | [brief](blog-briefs/google-ads-for-plumbers.md) |
-| 49 | todo | Meta | Facebook Lead Ads: How to Get Leads That Actually Answer the Phone | facebook lead ads (880) · guide | [brief](blog-briefs/facebook-lead-ads.md) |
+| 49 | done 2026-12-07 | Meta | Facebook Lead Ads: How to Get Leads That Actually Answer the Phone | facebook lead ads (880) · guide | [brief](blog-briefs/facebook-lead-ads.md) |
 | 55 | todo | Google | Google Local Services Ads: Cost, Eligibility and When to Use Them Instead of Google Ads | google local services ads (33,100) + cost (170) · guide | [brief](blog-briefs/google-local-services-ads.md) |
 | 56 | todo | Meta | Facebook Ads for B2B: How to Get Qualified Leads, Not Just Cheap Ones | facebook ads for b2b (210) · guide | [brief](blog-briefs/facebook-ads-for-b2b.md) |
 | 37 | todo | Google | Google Ads for Law Firms: How Small Firms Get Cases Without Burning Budget | google ads for law firms (320) + lawyers (260) · guide | [brief](blog-briefs/google-ads-for-law-firms.md) |

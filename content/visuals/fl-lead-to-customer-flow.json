@@ -1,0 +1,16 @@
+{
+  "type": "flow",
+  "eyebrow": "Where leads get lost",
+  "title": "From lead form to booked customer",
+  "highlight": "booked customer",
+  "platforms": ["meta"],
+  "steps": [
+    { "label": "Ad seen", "note": "Offer and next step" },
+    { "label": "Form submitted", "note": "Cost per lead" },
+    { "label": "Lead arrives", "note": "Email, sheet or CRM" },
+    { "label": "Call back", "note": "Within minutes" },
+    { "label": "Booked", "note": "Cost per booking" }
+  ],
+  "leak": 3,
+  "takeaway": "A nightlife venue paid ₹2,264 per lead because nobody called back."
+}

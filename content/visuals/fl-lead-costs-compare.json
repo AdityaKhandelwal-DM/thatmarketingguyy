@@ -1,0 +1,16 @@
+{
+  "type": "map",
+  "eyebrow": "From my own accounts",
+  "title": "Five lead campaigns, five unit costs",
+  "highlight": "unit costs",
+  "platforms": ["meta"],
+  "columns": ["Campaign", "Result", "What it ran"],
+  "rows": [
+    { "name": "Boutique retreat", "cells": ["142 leads at ₹25 (~$0.30)", "Instant-form booking ads"] },
+    { "name": "Career institute", "cells": ["2,766 leads at ₹34 (~$0.40)", "Video-first lead ads"] },
+    { "name": "Rooftop lounge", "cells": ["382 leads at ₹38 (~$0.45)", "Reservation instant forms"] },
+    { "name": "Party bookings", "cells": ["301 leads at ₹77 (~$0.92)", "Per-outlet enquiry forms"] },
+    { "name": "Wedding resort", "cells": ["562 leads at ₹138 (~$1.65)", "Always-on wedding lead ads"] }
+  ],
+  "takeaway": "Indian costs. A bigger sale can carry a bigger lead cost."
+}
