@@ -1,0 +1,15 @@
+{
+  "type": "checklist",
+  "eyebrow": "Before you launch",
+  "title": "Five checks on a lead form",
+  "highlight": "Five checks",
+  "platforms": ["meta"],
+  "items": [
+    { "title": "Leads objective", "detail": "Not sales or traffic." },
+    { "title": "One filtering question", "detail": "A date, a course, a budget range." },
+    { "title": "A \"what happens next\" line", "detail": "\"We'll call you today.\"" },
+    { "title": "Leads sent to a person", "detail": "Email, sheet, CRM or WhatsApp." },
+    { "title": "A test lead from your own phone", "detail": "Confirm it arrives and alerts someone." }
+  ],
+  "takeaway": "If the test lead never reaches a person, don't spend yet."
+}

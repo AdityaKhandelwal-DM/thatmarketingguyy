@@ -165,4 +165,6 @@ If the problem is one of the first four checks, you can often fix it yourself in
 
 None of these is "Facebook doesn't work". All nine are settings, creative, pages or follow-up: things you can see in your own account once you know where to look. If you already pay an agency and recognise these problems, read [what to do when your Facebook ads agency isn't delivering](/blog/facebook-ads-agency-not-delivering-results).
 
+If your leads come in but nobody picks up, the setup of the form itself matters too, and I cover it in my guide to [Facebook lead ads](/blog/facebook-lead-ads).
+
 If you'd rather someone found the leak in your account for you, see how I work as a [Facebook ads expert](/facebook-ads-expert), look through the [results](/results), then [tell me what you're running](/contact).
