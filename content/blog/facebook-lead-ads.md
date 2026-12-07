@@ -8,7 +8,7 @@ keyword: facebook lead ads
 image: blog-facebook-lead-ads
 ---
 
-Facebook lead ads are the easiest ad format to get numbers from and the easiest to get nothing from. A person taps the ad, a form opens inside Facebook or Instagram with their name and number already filled in, and they hit submit. The dashboard fills up with leads. Then you ring the first ten and four don't remember filling anything in.
+Facebook lead ads are the easiest ad format to get numbers from and the easiest to get nothing from. A person taps the ad, a form opens inside Facebook or Instagram with their name and number already filled in, and they hit submit. The dashboard fills up with leads. Then you ring a few of them and some don't remember filling anything in.
 
 That gap between a lead and a conversation is what this guide is about. I run Meta ads from India for owners overseas, and the lead campaigns below are my own. Their costs are Indian costs, so I show a dollar figure beside the rupees, and you should expect to pay more per lead in the US, UK, UAE, Australia or Singapore.
 
