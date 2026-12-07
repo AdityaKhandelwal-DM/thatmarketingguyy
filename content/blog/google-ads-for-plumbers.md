@@ -76,7 +76,7 @@ The two sit side by side in most trades businesses, but they want different ads.
 
 ### Emergency jobs
 
-Emergency searchers want a person, now. Lead with the phone: a call button, a number in the ad text and the hours you answer. Keep the landing page to one thing, the number. If you offer 24-hour cover, say so. If you don't, don't pretend.
+Emergency searchers want a person, now. Lead with the phone: a call button, a number in the ad text and the hours you answer. Google's [call ads](https://support.google.com/google-ads/answer/6341403) are built for this: the ad's main action is ringing your number. Keep the landing page to one thing, the number. If you offer 24-hour cover, say so. If you don't, don't pretend.
 
 I'd run emergency campaigns only in the hours someone will pick up. A call ad that rings out is worse than no ad, because the customer then rings your competitor and you have paid for the click that sent them.
 
@@ -109,7 +109,7 @@ My real campaigns show how far the numbers swing with the setup, though they are
 - A hotel campaign tuned for calls and "get directions" produced 1,170 actions at ₹9.87 (about $0.12) each, with a 47.9% conversion rate, on ₹12K of spend.
 - A three-store retailer's per-store campaigns produced 4,050 actions at ₹25.62 (about $0.31) each.
 
-Neither is a trade business, and a plumber's call costs far more than either figure. What carries over is the structure: count the action that matters, split by location, and let the data show where the money should go. For how I think about daily spend, read [how much to spend on Google Ads per day](/blog/google-ads-cost-per-day).
+Neither is a trade business, and a plumber's call costs far more than either figure. What carries over is the structure: count the action that matters, split by location, and let the data show where the money should go. The retailer's full setup is in my guide to [Google Ads for local business](/blog/google-ads-for-local-business). For how I think about daily spend, read [how much to spend on Google Ads per day](/blog/google-ads-cost-per-day).
 
 ## A failure worth learning from
 
