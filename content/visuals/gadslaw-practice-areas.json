@@ -1,0 +1,19 @@
+{
+  "type": "compare",
+  "eyebrow": "Campaign structure",
+  "title": "One campaign or one per practice area",
+  "highlight": "one per practice area",
+  "platforms": ["google-ads"],
+  "left": {
+    "name": "One campaign for everything",
+    "rows": [["Keywords", "Family, injury, criminal mixed"], ["Ads", "Generic"], ["Budget", "Goes to the cheapest clicks"]],
+    "verdict": "You can't see what pays"
+  },
+  "right": {
+    "name": "One campaign per area",
+    "rows": [["Keywords", "One practice area each"], ["Ads", "Written for that matter"], ["Budget", "Set by case value"]],
+    "verdict": "Each area proves itself",
+    "good": true
+  },
+  "takeaway": "Start with the one area that earns most per case."
+}

@@ -1,0 +1,16 @@
+{
+  "type": "flow",
+  "eyebrow": "Law firm intake",
+  "title": "From a search to a signed client",
+  "highlight": "signed client",
+  "platforms": ["google-ads"],
+  "steps": [
+    { "label": "Search", "note": "\"Divorce lawyer near me\"" },
+    { "label": "Ad and call button", "note": "Right area, right practice" },
+    { "label": "Call or form tracked", "note": "Counted if it lasts" },
+    { "label": "Phone answered", "note": "Where most money leaks" },
+    { "label": "Client signed", "note": "What the budget must pay for" }
+  ],
+  "leak": 3,
+  "takeaway": "A missed call is a paid click that went to another firm."
+}

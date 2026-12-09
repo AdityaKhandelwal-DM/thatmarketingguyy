@@ -1,0 +1,17 @@
+{
+  "type": "steps",
+  "eyebrow": "Setup order",
+  "title": "Google Ads for law firms in 7 steps",
+  "highlight": "7 steps",
+  "platforms": ["google-ads"],
+  "steps": [
+    { "title": "One practice area", "detail": "Search campaign only." },
+    { "title": "Serve area only", "detail": "People physically there." },
+    { "title": "Exact and phrase match", "detail": "Plus a negative list." },
+    { "title": "Say who you help", "detail": "Within your bar's rules." },
+    { "title": "Page per area", "detail": "Number on top, short form." },
+    { "title": "Track real calls", "detail": "Set a minimum call length." },
+    { "title": "Cap the budget", "detail": "Ads run when someone answers." }
+  ],
+  "takeaway": "Add a second practice area only after the first works."
+}

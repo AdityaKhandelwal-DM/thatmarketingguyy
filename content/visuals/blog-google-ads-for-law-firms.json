@@ -1,0 +1,13 @@
+{
+  "type": "banner",
+  "eyebrow": "Google Ads guide",
+  "title": "Google Ads for law firms",
+  "highlight": "law firms",
+  "platforms": ["google-ads"],
+  "side": {
+    "kind": "stat",
+    "label": "Cost of one unchecked campaign",
+    "value": "₹3,043",
+    "note": "per conversion (~$36). Broad keywords, no negatives. An education client, my costliest mistake."
+  }
+}
