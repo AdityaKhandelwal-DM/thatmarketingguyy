@@ -1,0 +1,14 @@
+{
+  "type": "steps",
+  "eyebrow": "Set-up order",
+  "title": "Facebook ads for B2B in four moves",
+  "highlight": "four moves",
+  "platforms": ["meta"],
+  "steps": [
+    { "title": "Define a qualified lead", "detail": "Role, size, problem, timing" },
+    { "title": "Pick one offer", "detail": "Audit, resource or call; name the role" },
+    { "title": "Build and test the form", "detail": "Five questions at most" },
+    { "title": "Mark and judge", "detail": "Qualified or not, weekly" }
+  ],
+  "takeaway": "Change one thing at a time, after 2 to 4 weeks."
+}

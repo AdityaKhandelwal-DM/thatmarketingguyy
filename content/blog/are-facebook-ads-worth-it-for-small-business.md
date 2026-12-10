@@ -71,4 +71,4 @@ Facebook ads are worth it for a business with a clear offer, a known customer va
 
 If your business is visual and you're weighing Instagram too, I've covered [how much Instagram ads cost and whether they're worth it](/blog/instagram-ads-cost).
 
-If you want to see how I've handled campaigns like yours, look at the [results](/results). If you want to talk through whether ads make sense for your business, [get in touch](/contact). I'll tell you if I think they don't.
+If you sell to other businesses rather than consumers, the setup changes, and I cover it in [Facebook ads for B2B](/blog/facebook-ads-for-b2b). If you want to see how I've handled campaigns like yours, look at the [results](/results). If you want to talk through whether ads make sense for your business, [get in touch](/contact). I'll tell you if I think they don't.
