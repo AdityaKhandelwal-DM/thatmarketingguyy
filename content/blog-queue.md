@@ -59,7 +59,7 @@ H2/H3 in the searcher's wording.
 | 49 | done 2026-12-07 | Meta | Facebook Lead Ads: How to Get Leads That Actually Answer the Phone | facebook lead ads (880) · guide | [brief](blog-briefs/facebook-lead-ads.md) |
 | 55 | todo | Google | Google Local Services Ads: Cost, Eligibility and When to Use Them Instead of Google Ads | google local services ads (33,100) + cost (170) · guide | [brief](blog-briefs/google-local-services-ads.md) |
 | 56 | done 2026-12-10 | Meta | Facebook Ads for B2B: How to Get Qualified Leads, Not Just Cheap Ones | facebook ads for b2b (210) · guide | [brief](blog-briefs/facebook-ads-for-b2b.md) |
-| 37 | todo | Google | Google Ads for Law Firms: How Small Firms Get Cases Without Burning Budget | google ads for law firms (320) + lawyers (260) · guide | [brief](blog-briefs/google-ads-for-law-firms.md) |
+| 37 | done 2026-12-09 | Google | Google Ads for Law Firms: How Small Firms Get Cases Without Burning Budget | google ads for law firms (320) + lawyers (260) · guide | [brief](blog-briefs/google-ads-for-law-firms.md) |
 | 45 | todo | Meta | Facebook Ads for Chiropractors: New Patient Offers That Fill the Schedule | facebook ads for chiropractors (480) · guide | [brief](blog-briefs/facebook-ads-for-chiropractors.md) |
 | 40 | todo | Google | Google Ads for Real Estate: Buyer and Seller Leads for Agents, Step by Step | google ads for real estate (390) + agents (210) · guide | [brief](blog-briefs/google-ads-for-real-estate.md) |
 | 17 | todo | Meta | Meta Ads Not Spending? 8 Reasons Your Facebook Ads Aren't Delivering | not spending/delivering cluster (~190) + Search Console · post | [brief](blog-briefs/meta-ads-not-spending.md) |

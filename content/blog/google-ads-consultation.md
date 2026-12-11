@@ -129,6 +129,8 @@ A consultation is a first conversation and a quick look at the account. An audit
 
 It's a review of your tracking, search terms, campaign structure and spend. A good one ends with the three to five fixes that matter most, written down, not a long list of everything that could be better.
 
+If your firm is a law practice, my guide to [Google Ads for law firms](/blog/google-ads-for-law-firms) shows what the account should look like after that call.
+
 ## The short version
 
 A good Google Ads consultation covers your margins, your search terms, your tracking and who owns the account, and ends with a plan. Look through my [results](/results) first, including the campaigns I cut. Then [get in touch](/contact) with your business, your budget and what you've tried. I'll tell you honestly whether Google Ads makes sense for you yet.
