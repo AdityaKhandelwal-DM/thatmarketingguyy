@@ -49,7 +49,14 @@ export function AuditProvider({
 export function goToForm() {
   const el = document.getElementById("audit-form");
   if (!el) return;
-  el.scrollIntoView({ behavior: "smooth", block: "start" });
+  // The page is long: a smooth scroll from the top takes seconds on phones.
+  // Jump to one screen above the form, then glide the last screen.
+  const top = el.getBoundingClientRect().top + window.scrollY;
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (Math.abs(top - window.scrollY) > window.innerHeight * 1.5) {
+    window.scrollTo({ top: top - window.innerHeight * 0.8, behavior: "instant" as ScrollBehavior });
+  }
+  el.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
   window.setTimeout(() => el.querySelector<HTMLElement>("button, input")?.focus({ preventScroll: true }), 450);
 }
 
@@ -169,9 +176,15 @@ const BUDGETS = [
   "Over AED 30,000 a month",
 ];
 
+/** UAE numbers typed the local way get the country code, so the WhatsApp link works. */
 function normalisePhone(p: string) {
-  const d = p.replace(/\D/g, "");
-  return !p.trim().startsWith("+") && /^0\d{8,9}$/.test(d) ? `+971 ${d.slice(1)}` : p.trim();
+  const t = p.trim();
+  const d = t.replace(/\D/g, "");
+  if (t.startsWith("+")) return t;
+  if (d.startsWith("00")) return `+${d.slice(2)}`;
+  if (/^0\d{8,9}$/.test(d)) return `+971 ${d.slice(1)}`;
+  if (/^5\d{8}$/.test(d)) return `+971 ${d}`;
+  return t;
 }
 
 const input =
@@ -287,7 +300,7 @@ export function AuditForm() {
     }
     // A UAE number typed the local way (050..., 04...) gets the country code,
     // so the WhatsApp link Aditya receives opens straight away.
-    if (!phone.trim().startsWith("+") && /^0\d{8,9}$/.test(digits)) setPhone(`+971 ${digits.slice(1)}`);
+    setPhone(normalisePhone(phone));
     trackLead({ email, phone: normalisePhone(phone) });
     window.open(whatsappUrl(message()), "_blank", "noopener");
     setSent(true);
@@ -423,13 +436,14 @@ export function AuditForm() {
 
 const WA_TEXT = "Hi Aditya, I saw your ad and I'd like to talk about my ads.";
 
-export function WhatsAppButton({ id, className, children }: { id: string; className?: string; children?: React.ReactNode }) {
+export function WhatsAppButton({ id, className, children, tabIndex }: { id: string; className?: string; children?: React.ReactNode; tabIndex?: number }) {
   return (
     <a
       href={whatsappUrl(WA_TEXT)}
       target="_blank"
       rel="noopener noreferrer"
       data-cta={id}
+      tabIndex={tabIndex}
       onClick={() => trackWhatsAppClick()}
       className={className}
     >
@@ -498,6 +512,7 @@ export function StickyBar() {
       </button>
       <WhatsAppButton
         id="sticky-whatsapp"
+        tabIndex={show ? 0 : -1}
         className="flex-none w-[52px] h-[52px] rounded-btn border-2 border-primary text-primary flex items-center justify-center"
       >
         <WhatsAppLogo className="w-6 h-6" />

@@ -63,7 +63,7 @@ export const VARIANTS: Record<string, Variant> = {
 };
 
 export function variantFor(s: string | string[] | undefined): Variant {
-  const key = Array.isArray(s) ? s[0] : s;
+  const key = (Array.isArray(s) ? s[0] : s)?.toLowerCase();
   return (key && VARIANTS[key]) || VARIANTS.audit;
 }
 

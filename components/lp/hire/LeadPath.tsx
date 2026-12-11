@@ -552,8 +552,8 @@ function IgFeed({ biz }: { biz: Biz }) {
         <p className="mt-2 text-white/80 text-[11px]">{biz.label} · Dubai</p>
       </div>
       <div className="px-3 py-2.5 flex items-center justify-between bg-[#0095f6]/10 border-b border-[#efefef]">
-        <span className="text-[12.5px] font-semibold text-[#0095f6]">Get quote</span>
-        <ChevronRight className="w-4 h-4 text-[#0095f6]" />
+        <span className="text-[12.5px] font-semibold text-[#00376b]">Get quote</span>
+        <ChevronRight className="w-4 h-4 text-[#00376b]" />
       </div>
       <div className="px-3 pt-2 flex flex-col gap-1.5">
         <span className="h-2 w-4/5 rounded bg-[#efefef]" />
