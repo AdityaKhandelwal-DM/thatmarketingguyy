@@ -1,0 +1,16 @@
+{
+  "type": "checklist",
+  "eyebrow": "Lead form",
+  "title": "A B2B form that filters",
+  "highlight": "filters",
+  "platforms": ["meta"],
+  "items": [
+    { "title": "Higher-intent form type", "detail": "A review step before submit" },
+    { "title": "Work email", "detail": "Filters out students and hobbyists" },
+    { "title": "Role", "detail": "Multiple choice, easy to sort" },
+    { "title": "Company size", "detail": "In bands, not typed" },
+    { "title": "The problem", "detail": "3 or 4 choices" },
+    { "title": "Timing", "detail": "This month, next quarter, just looking" }
+  ],
+  "takeaway": "Five questions is the ceiling. Add a clear thank-you screen."
+}
