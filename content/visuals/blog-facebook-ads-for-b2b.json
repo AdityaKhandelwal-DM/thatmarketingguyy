@@ -3,6 +3,13 @@
   "eyebrow": "Meta ads",
   "title": "Facebook Ads for B2B: Qualified Leads",
   "highlight": "Qualified Leads",
-  "platforms": ["meta"],
-  "side": { "kind": "stat", "value": "₹34", "label": "per lead (~$0.41)", "note": "Career institute: 2,766 leads from video-first lead ads" }
+  "platforms": [
+    "meta"
+  ],
+  "side": {
+    "kind": "stat",
+    "value": "₹34",
+    "label": "per lead (~$0.41)",
+    "note": "Career institute (B2C education): 2,766 leads from video-first lead ads"
+  }
 }

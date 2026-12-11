@@ -1,15 +1,15 @@
 {
   "type": "flow",
-  "eyebrow": "Hypothetical example",
+  "eyebrow": "B2B lead path",
   "title": "From ad to closed B2B deal",
   "highlight": "closed B2B deal",
   "platforms": ["meta"],
   "steps": [
     { "label": "Ad seen", "note": "Names role and size" },
-    { "label": "Form filled", "value": "Cost per lead", "note": "What the form cost" },
-    { "label": "Qualified", "value": "Cost per qualified lead", "note": "Marked weekly" },
+    { "label": "Form filled", "note": "Gives cost per lead" },
+    { "label": "Qualified", "note": "Cost per qualified lead, marked weekly" },
     { "label": "Meeting held", "note": "Reply within a day" },
-    { "label": "Customer", "value": "Cost per customer", "note": "Judge after 2-4 weeks" }
+    { "label": "Customer", "note": "Cost per customer, judged after 2-4 weeks" }
   ],
   "leak": 2,
   "takeaway": "Cost per lead is only the first stage."

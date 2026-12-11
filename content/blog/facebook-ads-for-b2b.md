@@ -1,7 +1,7 @@
 ---
 title: "Facebook Ads for B2B: How to Get Qualified Leads, Not Just Cheap Ones"
 metaTitle: "Facebook Ads for B2B: Qualified Leads, Step by Step"
-description: Do Facebook ads work for B2B? A step-by-step guide to offers, targeting, lead forms with qualifying questions and CRM follow-up, with real lead-cost numbers.
+description: Do Facebook ads work for B2B? A step-by-step guide to offers, targeting, lead forms with qualifying questions and CRM follow-up, with real lead costs.
 date: 2026-12-10
 type: guide
 keyword: facebook ads for b2b
@@ -95,13 +95,13 @@ Here is a hypothetical example. These are made-up numbers to show the maths, not
 - Campaign A: 100 leads at $20 each, which is $2,000. After sales review, 10 are qualified. Cost per qualified lead: $200.
 - Campaign B: 40 leads at $45 each, which is $1,800. After review, 16 are qualified. Cost per qualified lead: $112.50.
 
-Campaign A looks cheaper on the dashboard and costs nearly twice as much per real prospect. Then take it one step further. If one qualified lead in four becomes a customer worth $6,000 (also made up), Campaign B's cost per customer is $450, against $800 for Campaign A.
+Campaign A looks cheaper on the dashboard and costs nearly twice as much per real prospect. Then take it one step further. If one qualified lead in four becomes a customer worth $6,000 (also made up), Campaign B's cost per customer is $450, against $800 for Campaign A. What sets the price of a lead in the first place is covered in my post on [how much Facebook ads cost](/blog/facebook-ads-cost).
 
 ![Hypothetical example: 100 cheap leads cost $200 per qualified lead, while 40 filtered leads cost $112.50.](b2b-qualified-cost-compare)
 
 ### Tell Meta what a good lead looks like
 
-Meta optimises for the result you ask for. If your campaign asks for form fills, it finds people who fill in forms. I've seen what a wrong objective costs: a venue I took over paid ₹21,691 (about $260) per lead on a sales objective, and ₹45 (about $0.54) per lead once it was rebuilt as an instant-form lead campaign, with the same audience and creative. That one is about getting the objective right.
+Meta optimises for the result you ask for. If your campaign asks for form fills, it finds people who fill in forms. I've seen what a wrong objective costs: a venue whose account I audited paid ₹21,691 (about $260) per lead on a sales objective, and ₹45 (about $0.54) per lead once it was rebuilt as an instant-form lead campaign, with the same audience and creative. That one is about getting the objective right.
 
 The next step for B2B is feeding back what happens after the form. Meta's Conversions API can send a later stage from your CRM, such as "qualified" or "meeting booked," so the system learns from those leads instead of from raw form fills. It needs a CRM or a developer to set up, and the details change, so follow the current instructions in the [Meta Business Help Centre](https://www.facebook.com/business/help). If you can't set it up yet, the weekly qualified-or-not column still gives you the number that matters.
 
@@ -160,4 +160,4 @@ Not reliably. Use the ad's first line to name the role and company size, keep ta
 
 ## The short version
 
-Choose an offer that names the buyer, build a form that asks five questions or fewer, and count cost per qualified lead, not cost per lead. If you'd rather hand this over, I [run Facebook ads for businesses like yours](/facebook-ads-expert). {{metaLeads}} leads have come through Meta forms in the accounts I've managed, and the [results](/results) show the failures as well as the wins. When you're ready, you can [get in touch](/contact).
+Choose an offer that names the buyer, build a form that asks five questions or fewer, and count cost per qualified lead, not cost per lead. {{metaLeads}} leads have come through Meta forms in the accounts I've managed, and the [results](/results) show the failures as well as the wins. If you'd rather hand this over, I [run Facebook ads for businesses like yours](/facebook-ads-expert), and you can [get in touch](/contact) when you're ready.
