@@ -1,0 +1,14 @@
+{
+  "type": "flow",
+  "eyebrow": "Hypothetical example",
+  "title": "The most a lead can cost you",
+  "highlight": "most a lead",
+  "platforms": ["google-ads"],
+  "steps": [
+    { "label": "Average job", "value": "$500", "note": "Hypothetical" },
+    { "label": "Spend to win it", "value": "20%", "note": "$100 per booked job" },
+    { "label": "Leads that book", "value": "1 in 3", "note": "After you answer and quote" },
+    { "label": "Max per lead", "value": "~$33", "note": "$100 ÷ 3" }
+  ],
+  "takeaway": "Use your own job value and close rate, then compare with the lead price Google shows."
+}

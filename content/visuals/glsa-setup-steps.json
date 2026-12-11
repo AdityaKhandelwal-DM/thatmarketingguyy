@@ -1,0 +1,16 @@
+{
+  "type": "steps",
+  "eyebrow": "Setup order",
+  "title": "Local Services Ads in 6 steps",
+  "highlight": "6 steps",
+  "platforms": ["google-ads"],
+  "steps": [
+    { "title": "Check your category is open", "detail": "Your trade, your city, your country." },
+    { "title": "Gather your documents", "detail": "Licences, insurance, ID." },
+    { "title": "Build your profile", "detail": "Name, phone, hours, areas, jobs." },
+    { "title": "Pass verification", "detail": "The longest step. Keep details matching." },
+    { "title": "Set jobs, areas and budget", "detail": "Start with the work you want most." },
+    { "title": "Review your lead log weekly", "detail": "Ring leads, mark jobs, dispute spam." }
+  ],
+  "takeaway": "Judge it on cost per booked job, not cost per lead."
+}

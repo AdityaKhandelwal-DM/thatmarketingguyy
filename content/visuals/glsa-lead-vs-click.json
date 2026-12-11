@@ -1,0 +1,19 @@
+{
+  "type": "compare",
+  "eyebrow": "Two Google products",
+  "title": "Pay per lead vs pay per click",
+  "highlight": "per lead",
+  "platforms": ["google-ads"],
+  "left": {
+    "name": "Local Services Ads",
+    "rows": [["You pay for", "A lead"], ["Your control", "Budget, hours, areas"], ["Ranking leans on", "Reviews, speed, distance"], ["Who can run it", "Chosen trades and countries"]],
+    "verdict": "Little to tweak, so answering fast matters most"
+  },
+  "right": {
+    "name": "Google Ads Search",
+    "rows": [["You pay for", "A click"], ["Your control", "Keywords, copy, areas"], ["Ranking leans on", "Bids, quality, relevance"], ["Who can run it", "Almost any business"]],
+    "verdict": "More control, and a search terms report to learn from",
+    "good": true
+  },
+  "takeaway": "Open to your trade? Test both. If not, Search does the job."
+}
