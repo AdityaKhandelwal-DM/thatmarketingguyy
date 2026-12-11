@@ -126,7 +126,7 @@ add sections and FAQ for the bigger keyword, set `updated:`; never change the UR
 | /blog/medical-practice-google-ads | google ads for dentists | 480 | done 2026-11-20 |
 | /blog/clinic-facebook-ads | facebook ads for dentists | 320 | done 2026-11-20 |
 | /blog/facebook-ads-agency-or-freelancer-cost | facebook ads agency | 2,900 | done 2026-11-20 |
-| /blog/google-ads-cost-per-day | google ads pricing + how much does google ads cost (add an H2 + FAQ) | 5,400 + 1,900 | todo |
+| /blog/google-ads-cost-per-day | google ads pricing + how much does google ads cost (add an H2 + FAQ) | 5,400 + 1,900 | done 2026-12-11 |
 | /blog/facebook-ads-cost | how much does it cost to advertise on facebook (H2) + facebook ads cpm | 4,400 + 140 | todo |
 | /blog/facebook-ads-agency-or-freelancer-cost | facebook advertising agency + meta ads agency + facebook ads services | 2,900 + 880 + 320 | todo |
 | /blog/google-ads-expert-vs-agency | google ads specialist + google ads freelancer | 1,000 + 320 | todo |
