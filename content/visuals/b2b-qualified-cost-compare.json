@@ -1,0 +1,10 @@
+{
+  "type": "compare",
+  "eyebrow": "Hypothetical example",
+  "title": "Cheap leads vs qualified leads",
+  "highlight": "qualified leads",
+  "platforms": ["meta"],
+  "left": { "name": "Campaign A: volume form", "rows": [["Leads at $20", "100"], ["Qualified", "10"], ["Per qualified lead", "$200"], ["Per customer (1 in 4)", "$800"]], "verdict": "Cheapest on the dashboard" },
+  "right": { "name": "Campaign B: filtered form", "rows": [["Leads at $45", "40"], ["Qualified", "16"], ["Per qualified lead", "$112.50"], ["Per customer (1 in 4)", "$450"]], "verdict": "Cheaper per real prospect", "good": true },
+  "takeaway": "Made-up numbers to show the maths, not results."
+}
