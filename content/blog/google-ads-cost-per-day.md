@@ -1,6 +1,6 @@
 ---
 title: Google Ads Cost: How Much Should You Spend Per Day?
-metaTitle: "Google Ads Pricing 2026: How Much Does Google Ads Cost?"
+metaTitle: "Google Ads Cost & Pricing 2026: Per Click, Day, Month"
 description: Google Ads pricing explained: how much Google Ads cost per click, per day and per month for a small business, and if $10 or $20 a day is enough.
 date: 2026-11-01
 updated: 2026-12-11
