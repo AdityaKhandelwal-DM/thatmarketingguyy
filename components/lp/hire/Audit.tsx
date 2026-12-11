@@ -157,10 +157,8 @@ const BUSINESSES = [
   "Interior design & fit-out",
   "Business setup & PRO",
   "Home services",
-  "Real estate",
   "Clinic or healthcare",
   "Restaurant or café",
-  "E-commerce",
   "Something else",
 ];
 const BUDGETS = [

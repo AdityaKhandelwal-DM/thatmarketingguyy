@@ -218,7 +218,7 @@ export default async function HirePage({
               <h2 className="text-[clamp(24px,3vw,36px)] font-bold leading-[1.15]">You work with me, not an account manager.</h2>
               <p className="mt-5 text-[16px] md:text-[17px] leading-[1.75] text-text-secondary">
                 I&apos;m Aditya Khandelwal. For five years I&apos;ve run Meta and Google Ads for small businesses:{" "}
-                {stats.accounts} ad accounts so far, across clinics, restaurants, retail, education and online stores.
+                {stats.accounts} ad accounts so far, across clinics, restaurants, retail, hospitality and education.
                 I&apos;ve also run Google Ads for clients in Canada and the UK.
               </p>
               <p className="mt-4 text-[16px] md:text-[17px] leading-[1.75] text-text-secondary">

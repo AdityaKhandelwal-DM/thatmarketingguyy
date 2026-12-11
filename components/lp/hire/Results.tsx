@@ -37,22 +37,6 @@ const TABS = [
       },
     ],
   },
-  {
-    id: "sales",
-    label: "Online sales",
-    cases: [
-      {
-        name: "Textile exporter going direct",
-        did: "Full-funnel Meta: prospecting, catalogue retargeting, constant creative tests.",
-        m: [["Return on ad spend", "8.2×"], ["Revenue", "₹98L"], ["Ad spend", "₹12L"]],
-      },
-      {
-        name: "Hand block-print label",
-        did: "Catalogue ads and lookalikes built from their own buyer data.",
-        m: [["Return on ad spend", "5.4×"], ["Revenue", "₹27L"], ["Ad spend", "₹5L"]],
-      },
-    ],
-  },
 ];
 
 export default function Results() {
