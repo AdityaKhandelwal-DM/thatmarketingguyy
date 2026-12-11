@@ -44,7 +44,7 @@ const next = [
   },
   {
     t: "You decide",
-    b: "If you want me to run it, you get a flat monthly fee in writing. The ad account stays in your name and your budget is paid straight to Google or Meta.",
+    b: "If you want me to run it, the fee is from AED 2,500 a month, flat and in writing. The ad account stays in your name and your budget is paid straight to Google or Meta.",
   },
 ];
 
@@ -70,6 +70,10 @@ const faqs = [
   {
     q: "What does the free audit actually include?",
     a: "A review of your Meta or Google Ads account: tracking, campaign structure, targeting, search terms or creative, landing pages and how leads are followed up. If you aren't running ads yet, I look at what your competitors are running instead. We go through it together on a 15-minute call.",
+  },
+  {
+    q: "What do you charge?",
+    a: "From AED 2,500 a month, as a flat fee, not a percentage of your ad spend, so it doesn't grow when your budget does. The exact figure depends on how many platforms and campaigns you need, and you get it in writing after the audit. Your ad budget is separate and paid directly to Google or Meta.",
   },
   {
     q: "How much should I budget for ads?",
@@ -292,6 +296,17 @@ export default async function HirePage({
                   </li>
                 ))}
               </ul>
+              <div className="mt-8 pt-6 border-t border-border max-w-[440px]">
+                <p className="text-[15px] text-text-secondary">If you hire me after the audit</p>
+                <p className="mt-1 flex items-baseline gap-2 flex-wrap">
+                  <span className="text-[15px] text-text-secondary">from</span>
+                  <span className="tabular-nums text-[34px] font-bold text-text-primary leading-none">AED 2,500</span>
+                  <span className="text-[15px] text-text-secondary">/ month</span>
+                </p>
+                <p className="mt-3 text-[14px] leading-[1.6] text-text-secondary">
+                  Flat fee, not a percentage of ad spend. Your ad budget is paid directly to Google or Meta.
+                </p>
+              </div>
             </div>
             <div className="bg-white rounded-card border border-border shadow-[0_24px_60px_-20px_rgba(3,109,154,.25)] p-6 md:p-9">
               <AuditForm />
