@@ -79,7 +79,10 @@ export default function Footer() {
 
         <div className="border-t border-white/10 pt-5 flex flex-col sm:flex-row sm:justify-between gap-1.5 text-[12px] sm:text-[13px] text-white/50">
           <span>© {new Date().getFullYear()} thatmarketingguy · Aditya Khandelwal · Jaipur</span>
-          <span>www.thatmarketingguyy.com</span>
+          <span className="flex gap-4">
+            <Link href="/privacy" className="hover:text-white transition-colors duration-[250ms]">Privacy policy</Link>
+            <span>www.thatmarketingguyy.com</span>
+          </span>
         </div>
       </div>
     </footer>
