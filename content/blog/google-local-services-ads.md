@@ -10,7 +10,7 @@ image: blog-google-local-services-ads
 
 Google Local Services Ads look like the answer every local business wants: you pay for a lead, not a click, and you appear with a badge that says Google has checked you out. Then you try to work out what a lead will cost, whether you qualify and whether they beat regular Google Ads, and the answers turn out to depend on your country, your trade and your city.
 
-I'll be straight about my position. I run Google Search and Performance Max campaigns for local businesses from India, and Local Services Ads aren't offered here, so I have never run them for a client. What I can give you is the decision rule I'd use to compare them with Search, the arithmetic for judging a lead price, and the checks to run in your own account. Anything about how Google's product works, confirm in Google's [Ads Help Centre](https://support.google.com/google-ads/), because it changes.
+I'll be straight about my position. I run Google Search and Performance Max campaigns for local businesses from India, and Local Services Ads aren't offered here, so I have never run them for a client. What I can give you is the decision rule I'd use to compare them with Search, the arithmetic for judging a lead price, and the checks to run in your own account. Anything about how Google's product works, confirm in Google's [Local Services Help Centre](https://support.google.com/localservices), because it changes.
 
 ## What are Google Local Services Ads?
 
@@ -59,7 +59,7 @@ Change the three inputs to your own. Your close rate matters as much as the lead
 
 ## Who qualifies for Local Services Ads?
 
-Eligibility has three layers: Google offers the programme in your country, your trade is one of the categories it covers there, and your business passes verification. I won't list countries or categories as fact, because the lists grow and change. Google's [Ads Help Centre](https://support.google.com/google-ads/) is the page to check.
+Eligibility has three layers: Google offers the programme in your country, your trade is one of the categories it covers there, and your business passes verification. I won't list countries or categories as fact, because the lists grow and change. Google's [Local Services Help Centre](https://support.google.com/localservices) is the page to check.
 
 What I can say in general:
 
@@ -92,7 +92,7 @@ Set up Local Services Ads in this order: check your category is open, gather you
 
 ### Step 1: Check your category and city are open
 
-Start on Google's [Ads Help Centre](https://support.google.com/google-ads/) and search for Local Services Ads in your country. If your trade or area isn't listed, stop and use Search ads instead.
+Start on Google's [Local Services Help Centre](https://support.google.com/localservices) and check the categories for your country. If your trade or area isn't listed, stop and use Search ads instead.
 
 ### Step 2: Gather your documents
 
@@ -116,7 +116,7 @@ Ring the leads yourself, mark which became jobs, and dispute the ones that were 
 
 ## Running both: how I'd split the budget
 
-If Local Services Ads are open to you, I'd run both for a few months and let the numbers decide. Here is a hypothetical split for a plumber with **$1,500 a month** to spend. It's a worked example, not a client.
+If Local Services Ads are open to you, I'd run both for a few months and let the numbers decide. Here is a hypothetical split for a plumber with **$1,500 a month** to spend. It's a worked example, not a client. (For the Search side of a trade like this, see my guide to [Google Ads for plumbers and home services](/blog/google-ads-for-plumbers).)
 
 - **$900 to Local Services Ads**, for the emergency jobs people book on trust.
 - **$600 to Search ads**, for the specific services LSA doesn't cover well, such as boiler installs or a full bathroom, where the ad can explain the offer.
@@ -135,7 +135,7 @@ My Local Services knowledge is borrowed, but I do know what a good call-led setu
 
 On my [results page](/results), a hotel's Performance Max plus Search campaign, tuned for calls and "get directions", produced 1,170 actions at ₹9.87 (about $0.12) each, with a 47.9% conversion rate. A three-store dry fruit retailer got 4,050 store actions at ₹25.62 (about $0.31) each from per-store Search and Performance Max.
 
-What carries over is the habit: pay for the action that matters and measure it by location. Overall I've handled {{googleAccounts}} Google ad accounts and {{googleSpend}} (about {{googleSpendUsd}}) of Google spend, and none of it was on Local Services Ads, so treat my numbers as proof of method, not a promise about LSA prices.
+What carries over is the habit: pay for the action that matters and measure it by location. My guide to [Google Ads for local business](/blog/google-ads-for-local-business) walks through that setup for calls, directions and store visits. Overall I've handled {{googleAccounts}} Google ad accounts and {{googleSpend}} (about {{googleSpendUsd}}) of Google spend, and none of it was on Local Services Ads, so treat my numbers as proof of method, not a promise about LSA prices.
 
 ![A local service counter: the kind of business where a call or a visit, not a click, is the result you pay for.](store_front)
 
@@ -171,4 +171,4 @@ Yes. They are separate products, so you can run both. Track calls from each sepa
 
 Work out the most a lead can cost you from your job value and close rate. Check that your trade and city are open for Local Services Ads, test with a small budget, ring every lead, and compare against Search on cost per booked job. If they aren't offered where you are, Search ads do the same job with more control.
 
-If you'd rather hand the Search side to someone, you can [hire a Google Ads expert](/google-ads-expert). My [results page](/results) shows the campaigns above.
+My [results page](/results) shows the campaigns above. If you'd rather hand the Search side to someone, you can [hire a Google Ads expert](/google-ads-expert) and [get in touch](/contact).
