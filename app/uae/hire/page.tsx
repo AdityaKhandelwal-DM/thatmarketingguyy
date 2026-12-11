@@ -1,8 +1,11 @@
 import Image from "next/image";
-import { Check, Minus, Plus } from "lucide-react";
+import { Check, Plus } from "lucide-react";
 import Mark from "@/components/lp/Mark";
 import AdsTag from "@/components/lp/AdsTag";
 import Results from "@/components/lp/hire/Results";
+import LeadPath from "@/components/lp/hire/LeadPath";
+import BudgetPath from "@/components/lp/hire/BudgetPath";
+import { FitCheck, FormProgress, SectionCta } from "@/components/lp/hire/Engage";
 import {
   AuditButton,
   AuditForm,
@@ -103,6 +106,7 @@ export default async function HirePage({
     <AuditProvider variant={v.key} checks={checks}>
       <div className="[&_:is(a,button,summary):focus-visible]:outline [&_:is(a,button,summary):focus-visible]:outline-2 [&_:is(a,button,summary):focus-visible]:outline-offset-2 [&_:is(a,button,summary):focus-visible]:outline-primary">
       <AdsTag />
+      <FormProgress />
 
       <header className="border-b border-border bg-white">
         <div className="max-w-site mx-auto px-4 sm:px-6 lg:px-10 h-[64px] flex items-center justify-between">
@@ -170,28 +174,51 @@ export default async function HirePage({
           </div>
         </section>
 
-        {/* What happens next: a real sequence, so it's numbered */}
+        {/* The journey: from an ad to an enquiry on WhatsApp, as the screens a customer sees */}
         <section className="py-14 md:py-20">
           <div className="max-w-site mx-auto px-4 sm:px-6 lg:px-10">
-            <h2 className="text-[clamp(26px,3.4vw,40px)] font-bold leading-[1.12] max-w-[640px]">
-              What happens after you request the audit
+            <h2 className="text-[clamp(26px,3.4vw,40px)] font-bold leading-[1.12] max-w-[720px]">
+              How an ad turns into an enquiry on your WhatsApp
             </h2>
-            <ol className="mt-10 grid md:grid-cols-3 gap-8 md:gap-10">
-              {next.map((n, i) => (
-                <li key={n.t}>
-                  <span className="w-10 h-10 rounded-full bg-primary text-white font-bold flex items-center justify-center tabular-nums">
-                    {i + 1}
-                  </span>
-                  <h3 className="mt-4 text-[19px] font-bold text-text-primary">{n.t}</h3>
-                  <p className="mt-2 text-[15px] leading-[1.7] text-text-secondary">{n.b}</p>
-                </li>
-              ))}
-            </ol>
+            <p className="mt-4 text-[16px] leading-[1.7] text-text-secondary max-w-[640px]">
+              Pick your business and follow a customer from the ad to your phone. Every step is a place where
+              budget can leak, and each one is something I set up and check.
+            </p>
+            <div className="mt-8">
+              <LeadPath platform={v.platform} />
+            </div>
+            <SectionCta
+              id="path-audit"
+              line="The audit walks through these same steps in your account and shows which ones are leaking."
+              label="Check my account"
+              next="What your budget turns into"
+            />
+          </div>
+        </section>
+
+        {/* The same journey in numbers, with the visitor's own figures */}
+        <section className="py-14 md:py-20 bg-bg-light border-y border-border">
+          <div className="max-w-site mx-auto px-4 sm:px-6 lg:px-10">
+            <h2 className="text-[clamp(26px,3.4vw,40px)] font-bold leading-[1.12] max-w-[720px]">
+              What your budget turns into
+            </h2>
+            <p className="mt-4 text-[16px] leading-[1.7] text-text-secondary max-w-[640px]">
+              The same path, in numbers. Move the sliders to your figures and watch where enquiries are won or lost.
+            </p>
+            <div className="mt-8">
+              <BudgetPath />
+            </div>
+            <SectionCta
+              id="budget-audit"
+              line="Not sure of your cost per click or how many visitors enquire? Those are the first two numbers the audit finds."
+              label="Find my numbers"
+              next="Results from accounts I run"
+            />
           </div>
         </section>
 
         {/* Proof */}
-        <section className="py-14 md:py-20 bg-bg-light border-y border-border">
+        <section className="py-14 md:py-20">
           <div className="max-w-site mx-auto px-4 sm:px-6 lg:px-10">
             <h2 className="text-[clamp(26px,3.4vw,40px)] font-bold leading-[1.12] max-w-[700px]">
               Results from accounts I run
@@ -203,6 +230,12 @@ export default async function HirePage({
             <div className="mt-8">
               <Results />
             </div>
+            <SectionCta
+              id="results-audit"
+              line="On the call I'll tell you which of these setups suits your business, and what it would need in the UAE."
+              label="Get the free audit"
+              next="Who runs your account"
+            />
           </div>
         </section>
 
@@ -233,31 +266,39 @@ export default async function HirePage({
           </div>
         </section>
 
-        {/* Fit check: qualifies leads before they reach the form */}
-        <section className="pb-14 md:pb-20">
-          <div className="max-w-site mx-auto px-4 sm:px-6 lg:px-10 grid md:grid-cols-2 gap-4">
-            <div className="rounded-card border-2 border-primary/30 p-6 md:p-8">
-              <h2 className="text-[20px] font-bold">This is a good fit if</h2>
-              <ul className="mt-5 flex flex-col gap-3">
-                {fit.yes.map((t) => (
-                  <li key={t} className="flex gap-3 text-[15px] leading-[1.6] text-text-secondary">
-                    <Check className="w-5 h-5 text-primary flex-none mt-0.5" strokeWidth={2.5} />
-                    {t}
-                  </li>
-                ))}
-              </ul>
+        {/* Fit check: something to tick, with an answer */}
+        <section className="py-14 md:py-20 bg-bg-light border-y border-border">
+          <div className="max-w-site mx-auto px-4 sm:px-6 lg:px-10">
+            <h2 className="text-[clamp(26px,3.4vw,40px)] font-bold leading-[1.12] max-w-[720px]">Is this a fit for your business?</h2>
+            <div className="mt-8">
+              <FitCheck yes={fit.yes} no={fit.no} />
             </div>
-            <div className="rounded-card border border-border p-6 md:p-8">
-              <h2 className="text-[20px] font-bold">It&apos;s not a fit if</h2>
-              <ul className="mt-5 flex flex-col gap-3">
-                {fit.no.map((t) => (
-                  <li key={t} className="flex gap-3 text-[15px] leading-[1.6] text-text-secondary">
-                    <Minus className="w-5 h-5 text-text-muted flex-none mt-0.5" strokeWidth={2.5} />
-                    {t}
-                  </li>
-                ))}
-              </ul>
-            </div>
+          </div>
+        </section>
+
+        {/* What happens next: a real sequence, so it's numbered */}
+        <section className="py-14 md:py-20">
+          <div className="max-w-site mx-auto px-4 sm:px-6 lg:px-10">
+            <h2 className="text-[clamp(26px,3.4vw,40px)] font-bold leading-[1.12] max-w-[640px]">
+              What happens after you request the audit
+            </h2>
+            <ol className="mt-10 grid md:grid-cols-3 gap-8 md:gap-10">
+              {next.map((n, i) => (
+                <li key={n.t}>
+                  <span className="w-10 h-10 rounded-full bg-primary text-white font-bold flex items-center justify-center tabular-nums">
+                    {i + 1}
+                  </span>
+                  <h3 className="mt-4 text-[19px] font-bold text-text-primary">{n.t}</h3>
+                  <p className="mt-2 text-[15px] leading-[1.7] text-text-secondary">{n.b}</p>
+                </li>
+              ))}
+            </ol>
+            <SectionCta
+              id="next-audit"
+              line="Step 1 is four quick answers. Your health check answers from the top of the page go with them."
+              label="Start step 1"
+              next="Questions people ask"
+            />
           </div>
         </section>
 
