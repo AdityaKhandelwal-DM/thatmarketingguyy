@@ -1,0 +1,13 @@
+{
+  "type": "banner",
+  "eyebrow": "Google Ads guide",
+  "title": "Google Local Services Ads: Worth It?",
+  "highlight": "Worth It?",
+  "platforms": ["google-ads"],
+  "side": {
+    "kind": "stat",
+    "label": "Hotel calls and directions, regular Google Ads",
+    "value": "1,170",
+    "note": "₹9.87 (~$0.12) each. Indian campaign, not Local Services Ads."
+  }
+}

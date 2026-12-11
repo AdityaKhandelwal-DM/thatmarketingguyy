@@ -50,7 +50,7 @@ One local example from my own work, with the client's name withheld: a local sto
 
 Local service ads are a separate Google ad format for local businesses, where you typically pay per lead rather than per click. Regular Google Ads, which I mostly run, are search ads that you pay for per click.
 
-Local service ads are only offered in certain countries and business categories, and Google's rules for them change, so check what is available for your trade and city before planning around them. If they are open to you, they can be worth testing alongside search ads. If you are unsure, I'll tell you what applies to your market.
+Local service ads are only offered in certain countries and business categories, and Google's rules for them change, so check what is available for your trade and city before planning around them. If they are open to you, they can be worth testing alongside search ads. If you are unsure, I'll tell you what applies to your market. For the full answer on cost, eligibility and when to pick which, read [Google Local Services Ads: cost, eligibility and when to use them](/blog/google-local-services-ads).
 
 ## What does this look like in my results?
 
