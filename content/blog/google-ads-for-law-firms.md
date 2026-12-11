@@ -103,7 +103,7 @@ Then check three things about intake:
 
 Local Services Ads are a separate Google product from Search ads. In some countries and practice areas, they show above Search results, charge per lead instead of per click, and need your firm to pass Google's verification. Availability changes by country and by practice area.
 
-I won't quote fees or tell you which countries are open, because both change. Check Google's [Ads Help Centre](https://support.google.com/google-ads/) for your country and practice area. If they are available, treat them as a second source of enquiries next to Search, not a replacement. They give you less control over keywords and wording.
+I won't quote fees or tell you which countries are open, because both change. Check Google's [Local Services Help Centre](https://support.google.com/localservices) for your country and practice area. If they are available, treat them as a second source of enquiries next to Search, not a replacement. They give you less control over keywords and wording.
 
 I haven't run Local Services Ads for a client, so I won't tell you they beat Search. Judge both on the same measure: cost per signed case.
 
@@ -179,4 +179,4 @@ Ideally yes. A page that matches the ad converts better than a homepage, and it 
 
 Start with one practice area, use exact and phrase match, keep a negative list, track calls that last, and judge the account by cost per signed case. Fix intake before you raise the budget.
 
-My [results page](/results) shows what I've run and what I cut, and the ₹3,043 mistake is on it. Across {{accounts}} ad accounts and {{spend}} (about {{spendUsd}}) of spend, the pattern repeats: tight structure first, then scale. If you would rather hand this over, that is what I do as a [Google Ads expert](/google-ads-expert), and my guide to a [Google Ads consultation](/blog/google-ads-consultation) shows what a first call should cover.
+My [results page](/results) shows what I've run and what I cut, and the ₹3,043 mistake is on it. Across {{accounts}} ad accounts and {{spend}} (about {{spendUsd}}) of spend, the pattern repeats: tight structure first, then scale. My guide to a [Google Ads consultation](/blog/google-ads-consultation) shows what a first call should cover, and if you would rather hand this over, that is what I do as a [Google Ads expert](/google-ads-expert): [get in touch](/contact).
