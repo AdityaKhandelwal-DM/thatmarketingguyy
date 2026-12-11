@@ -73,7 +73,7 @@ export default function Results() {
               {c.m.map(([k, v], i) => (
                 <div key={k} className="flex flex-col-reverse justify-end">
                   <dt className="text-[12px] text-text-secondary mt-1.5 leading-snug">{k}</dt>
-                  <dd className={cn("tabular-nums font-bold leading-none", i === 0 ? "text-[26px] text-primary" : "text-[19px] text-text-primary")}>
+                  <dd className={cn("tabular-nums font-bold leading-none", i === 0 ? "text-[22px] min-[360px]:text-[26px] text-primary" : "text-[17px] min-[360px]:text-[19px] text-text-primary")}>
                     {v}
                   </dd>
                 </div>
