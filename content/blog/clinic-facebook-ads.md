@@ -75,3 +75,5 @@ I should be honest about one thing. My clinic results are from India, where clic
 Start with my [results page](/results), including the campaigns I had to shut down. If you want to [hire a Facebook ads expert](/facebook-ads-expert), tell me about your clinic, the treatments you most want to book, and what you've tried so far through the [contact page](/contact). I'll tell you honestly whether Facebook ads make sense for you yet.
 
 If you're still deciding who to hire, read [how to hire a Facebook ads expert](/blog/how-to-hire-a-facebook-ads-expert) first.
+
+Running a chiropractic clinic? There's a separate step-by-step guide on [Facebook ads for chiropractors](/blog/facebook-ads-for-chiropractors), covering new-patient offers and Meta's health ad rules.

@@ -1,0 +1,17 @@
+{
+  "type": "steps",
+  "eyebrow": "Set-up order",
+  "title": "Chiropractor ads in seven steps",
+  "highlight": "seven steps",
+  "platforms": ["meta"],
+  "steps": [
+    { "title": "Pick the objective", "detail": "Enquiry or booking, not clicks" },
+    { "title": "Set a tight radius", "detail": "Drive time, checked against patient postcodes" },
+    { "title": "Build the offer", "detail": "A clear new-patient first visit" },
+    { "title": "Show the real clinic", "detail": "Your room, your chiropractor" },
+    { "title": "Write safe copy", "detail": "Service, not the viewer's body" },
+    { "title": "Keep the form short", "detail": "Name, phone, one question" },
+    { "title": "Track who returns", "detail": "Booked, showed up, rebooked" }
+  ],
+  "takeaway": "Judge it on returning patients, not enquiries."
+}

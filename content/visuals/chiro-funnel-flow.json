@@ -1,0 +1,31 @@
+{
+  "type": "flow",
+  "eyebrow": "Hypothetical example, not a client",
+  "title": "From ad to returning patient",
+  "highlight": "returning patient",
+  "platforms": [
+    "meta"
+  ],
+  "steps": [
+    {
+      "label": "Ad seen",
+      "note": "Local radius"
+    },
+    {
+      "label": "Enquiry",
+      "note": "Cost per enquiry"
+    },
+    {
+      "label": "Booked and showed",
+      "value": "1 in 2",
+      "note": "Call back within the hour"
+    },
+    {
+      "label": "Care plan",
+      "value": "1 in 3",
+      "note": "Worth $900 each (example)"
+    }
+  ],
+  "leak": 2,
+  "takeaway": "Example: each new patient is worth about $300, so $150 per enquiry is break-even."
+}
