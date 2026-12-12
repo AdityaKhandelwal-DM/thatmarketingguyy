@@ -1,0 +1,16 @@
+{
+  "type": "flow",
+  "eyebrow": "Hypothetical example, not a client",
+  "title": "From ad to returning patient",
+  "highlight": "returning patient",
+  "platforms": ["meta"],
+  "steps": [
+    { "label": "Ad seen", "note": "Local radius" },
+    { "label": "Enquiry", "note": "Cost per enquiry" },
+    { "label": "Booked", "value": "1 in 2", "note": "If called within the hour" },
+    { "label": "Showed up", "note": "Reminder helps" },
+    { "label": "Care plan", "value": "1 in 3", "note": "Worth $900 each (example)" }
+  ],
+  "leak": 2,
+  "takeaway": "Example: each new patient is worth about $300, so cap what you pay per enquiry."
+}

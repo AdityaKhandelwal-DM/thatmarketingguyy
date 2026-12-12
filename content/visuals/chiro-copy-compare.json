@@ -1,0 +1,19 @@
+{
+  "type": "compare",
+  "eyebrow": "Meta's personal attributes rule",
+  "title": "Ad copy that gets rejected vs approved",
+  "highlight": "rejected vs approved",
+  "platforms": ["meta"],
+  "left": {
+    "name": "Risky",
+    "rows": [["Opens with", "\"Is back pain ruining your life?\""], ["Talks about", "The viewer's body"], ["Promises", "A fix"]],
+    "verdict": "Implies you know their condition."
+  },
+  "right": {
+    "name": "Safer",
+    "rows": [["Opens with", "\"New patient appointments in [Suburb]\""], ["Talks about", "The clinic and the booking"], ["Promises", "A clear first visit"]],
+    "verdict": "Describes the service, not the person.",
+    "good": true
+  },
+  "takeaway": "Check Meta's current policy and your local rules before launch."
+}
