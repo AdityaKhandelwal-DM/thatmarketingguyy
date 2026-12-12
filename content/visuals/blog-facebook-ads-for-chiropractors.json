@@ -3,6 +3,13 @@
   "eyebrow": "Meta ads",
   "title": "Facebook Ads for Chiropractors",
   "highlight": "Chiropractors",
-  "platforms": ["meta"],
-  "side": { "kind": "stat", "value": "+78%", "label": "more walk-ins, 5.0x ROAS", "note": "Skin clinic, Jaipur: Meta lead ads over 90 days" }
+  "platforms": [
+    "meta"
+  ],
+  "side": {
+    "kind": "stat",
+    "value": "+78%",
+    "label": "more walk-ins, 5.0x ROAS",
+    "note": "Skin clinic, Jaipur: Meta + Google, 90 days"
+  }
 }

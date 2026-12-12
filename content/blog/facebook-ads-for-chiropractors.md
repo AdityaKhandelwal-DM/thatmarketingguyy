@@ -64,7 +64,7 @@ This is where health ads get rejected. Meta's rule on personal attributes means 
 
 ![Risky copy talks about the viewer's body. Safe copy talks about the service and how to book.](chiro-copy-compare)
 
-Meta's policies change, so read the current wording in the [Meta Business Help Centre](https://www.facebook.com/business/help) before you submit. I could not open the exact policy page from where I work, so I'm linking the help centre and not guessing at a deep link. If an ad is rejected, I fix the wording rather than appeal.
+Meta's policies change, so read the current wording of its [personal attributes policy](https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/) before you submit. If an ad is rejected, I fix the wording rather than appeal.
 
 ### 6. Keep the form or booking flow short
 
