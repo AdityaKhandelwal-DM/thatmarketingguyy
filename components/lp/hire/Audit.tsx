@@ -189,15 +189,35 @@ const BUDGETS = [
   "Over AED 30,000 a month",
 ];
 
-/** UAE numbers typed the local way get the country code, so the WhatsApp link works. */
-function normalisePhone(p: string) {
+/** Country codes for the WhatsApp number. UAE first; the rest are where enquiries come from. */
+const CODES = [
+  { c: "+971", n: "UAE" },
+  { c: "+966", n: "Saudi Arabia" },
+  { c: "+974", n: "Qatar" },
+  { c: "+968", n: "Oman" },
+  { c: "+965", n: "Kuwait" },
+  { c: "+973", n: "Bahrain" },
+  { c: "+44", n: "UK" },
+  { c: "+1", n: "USA / Canada" },
+  { c: "+61", n: "Australia" },
+  { c: "+65", n: "Singapore" },
+  { c: "+91", n: "India" },
+];
+
+/**
+ * Full international number from the picked code and what was typed. A number
+ * typed with its own + or 00 wins; otherwise a local leading 0 is dropped and
+ * the picked code added, so the WhatsApp link opens straight away.
+ */
+function fullPhone(code: string, p: string) {
   const t = p.trim();
   const d = t.replace(/\D/g, "");
-  if (t.startsWith("+")) return t;
+  if (!d) return "";
+  if (t.startsWith("+")) return `+${d}`;
   if (d.startsWith("00")) return `+${d.slice(2)}`;
-  if (/^0\d{8,9}$/.test(d)) return `+971 ${d.slice(1)}`;
-  if (/^5\d{8}$/.test(d)) return `+971 ${d}`;
-  return t;
+  const local = d.replace(/^0+/, "");
+  if (local.startsWith(code.slice(1)) && local.length > 10) return `+${local}`;
+  return `${code} ${local}`;
 }
 
 const input =
@@ -256,8 +276,10 @@ export function AuditForm() {
   const [budget, setBudget] = useState("");
   const [name, setName] = useState("");
   const [company, setCompany] = useState("");
+  const [code, setCode] = useState("+971");
   const [phone, setPhone] = useState("");
   const [email, setEmail] = useState("");
+  const [note, setNote] = useState("");
   const [error, setError] = useState("");
   const [errorField, setErrorField] = useState("");
   const [sent, setSent] = useState(false);
@@ -283,11 +305,12 @@ export function AuditForm() {
     const lines = [
       `Name: ${name.trim()}`,
       company.trim() && `Business: ${company.trim()}`,
-      `WhatsApp/phone: ${normalisePhone(phone)}`,
-      email.trim() && `Email: ${email.trim()}`,
+      `WhatsApp/phone: ${fullPhone(code, phone)}`,
+      `Email: ${email.trim()}`,
       `Platform: ${platform}`,
       `Business type: ${business}`,
       `Monthly ad budget: ${budget}`,
+      note.trim() && `\nMessage: ${note.trim()}`,
       answered.length > 0 &&
         `\nHealth check:\n${answered.map((c) => `${answers[c.id] === "yes" ? "Yes" : "No"}: ${c.q}`).join("\n")}`,
       `\n(Page: /uae/hire?s=${variant}${getGclid() ? `, gclid ${getGclid()}` : ""})`,
@@ -297,13 +320,13 @@ export function AuditForm() {
 
   const submit = (e: React.FormEvent) => {
     e.preventDefault();
-    const digits = phone.replace(/\D/g, "");
+    const digits = phone.replace(/\D/g, "").replace(/^0+/, "");
     const [field, problem] = !name.trim()
       ? ["af-name", "Add your name so I know who I'm talking to."]
-      : digits.length < 8
-        ? ["af-phone", "Add a WhatsApp number with the country code, for example +971 50 123 4567."]
-        : email.trim() && !/^\S+@\S+\.\S+$/.test(email.trim())
-          ? ["af-email", "That email address looks incomplete. Fix it or leave it empty."]
+      : digits.length < 7
+        ? ["af-phone", "Add your WhatsApp number, for example 50 123 4567."]
+        : !/^\S+@\S+\.\S+$/.test(email.trim())
+          ? ["af-email", "Add your email so the written audit has somewhere to go."]
           : ["", ""];
     setError(problem);
     setErrorField(field);
@@ -311,10 +334,7 @@ export function AuditForm() {
       document.getElementById(field)?.focus();
       return;
     }
-    // A UAE number typed the local way (050..., 04...) gets the country code,
-    // so the WhatsApp link Aditya receives opens straight away.
-    setPhone(normalisePhone(phone));
-    trackLead({ email, phone: normalisePhone(phone) });
+    trackLead({ email, phone: fullPhone(code, phone) });
     window.open(whatsappUrl(message()), "_blank", "noopener");
     setSent(true);
   };
@@ -404,22 +424,49 @@ export function AuditForm() {
             </div>
             <div>
               <label htmlFor="af-phone" className={label}>WhatsApp number</label>
-              <input
-                id="af-phone" aria-invalid={errorField === "af-phone" || undefined} aria-describedby={errorField === "af-phone" ? "af-error" : undefined}
-                type="tel"
-                inputMode="tel"
-                autoComplete="tel"
-                value={phone}
-                onChange={(e) => setPhone(e.target.value)}
-                placeholder="+971 50 123 4567"
-                className={input}
-              />
+              <div className="flex gap-2">
+                <label htmlFor="af-code" className="sr-only">Country code</label>
+                <select
+                  id="af-code"
+                  value={code}
+                  onChange={(e) => setCode(e.target.value)}
+                  autoComplete="tel-country-code"
+                  className={cn(input, "w-[104px] flex-none px-2.5")}
+                >
+                  {CODES.map((o) => (
+                    <option key={o.c} value={o.c}>
+                      {o.c} {o.n}
+                    </option>
+                  ))}
+                </select>
+                <input
+                  id="af-phone" aria-invalid={errorField === "af-phone" || undefined} aria-describedby={errorField === "af-phone" ? "af-error" : undefined}
+                  type="tel"
+                  inputMode="tel"
+                  autoComplete="tel-national"
+                  value={phone}
+                  onChange={(e) => setPhone(e.target.value)}
+                  placeholder="50 123 4567"
+                  className={cn(input, "min-w-0")}
+                />
+              </div>
             </div>
             <div>
-              <label htmlFor="af-email" className={label}>
-                Email <span className="font-normal text-text-secondary">(optional)</span>
-              </label>
+              <label htmlFor="af-email" className={label}>Email</label>
               <input id="af-email" aria-invalid={errorField === "af-email" || undefined} aria-describedby={errorField === "af-email" ? "af-error" : undefined} type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@business.ae" className={input} />
+            </div>
+            <div className="sm:col-span-2">
+              <label htmlFor="af-note" className={label}>
+                What should I look at first? <span className="font-normal text-text-secondary">(optional)</span>
+              </label>
+              <textarea
+                id="af-note"
+                rows={3}
+                value={note}
+                onChange={(e) => setNote(e.target.value)}
+                placeholder="For example: lots of clicks but few calls, or leads stopped after a change."
+                className={cn(input, "h-auto py-3 resize-y leading-relaxed")}
+              />
             </div>
           </div>
 
