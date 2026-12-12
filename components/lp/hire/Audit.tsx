@@ -47,7 +47,9 @@ export function AuditProvider({
 }
 
 export function goToForm() {
-  const el = document.getElementById("audit-form");
+  const section = document.getElementById("audit-form");
+  // Stacked layout (phones, tablets): aim at the form card itself, not the section heading.
+  const el = window.innerWidth < 1024 ? document.getElementById("audit-card") ?? section : section;
   if (!el) return;
   // The page is long: a smooth scroll from the top takes seconds on phones.
   // Jump to one screen above the form, then glide the last screen.
@@ -57,6 +59,17 @@ export function goToForm() {
     window.scrollTo({ top: top - window.innerHeight * 0.8, behavior: "instant" as ScrollBehavior });
   }
   el.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+  // One glow around the form card, so it's obvious where to start.
+  const card = document.getElementById("audit-card");
+  if (card && !reduce && card.animate) {
+    card.animate(
+      [
+        { boxShadow: "0 0 0 4px #FDEA6F, 0 0 0 4px rgba(255,255,255,.75)" },
+        { boxShadow: "0 0 0 4px #FDEA6F, 0 0 0 24px rgba(255,255,255,0)" },
+      ],
+      { duration: 1100, delay: 450, iterations: 2, easing: "ease-out" }
+    );
+  }
   window.setTimeout(() => el.querySelector<HTMLElement>("button, input")?.focus({ preventScroll: true }), 450);
 }
 

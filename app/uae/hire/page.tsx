@@ -321,36 +321,45 @@ export default async function HirePage({
         </section>
 
         {/* The form */}
-        <section id="audit-form" className="py-14 md:py-20 scroll-mt-4">
-          <div className="max-w-site mx-auto px-4 sm:px-6 lg:px-10 grid lg:grid-cols-[0.85fr_1.15fr] gap-10 lg:gap-14 items-start">
-            <div>
-              <h2 className="text-[clamp(28px,3.6vw,44px)] font-bold leading-[1.1]">Request your free audit</h2>
-              <p className="mt-5 text-[16px] md:text-[17px] leading-[1.7] text-text-secondary max-w-[440px]">
+        <section id="audit-form" className="py-14 md:py-20 scroll-mt-4 bg-primary text-white">
+          <div className="max-w-site mx-auto px-4 sm:px-6 lg:px-10 grid lg:grid-cols-[0.85fr_1.15fr] lg:grid-rows-[auto_1fr] gap-x-14 gap-y-8 items-start">
+            {/* On phones the card comes straight after the heading; checklist and price follow it */}
+            <div className="lg:col-start-1 lg:row-start-1">
+              <h2 className="text-[clamp(28px,3.6vw,44px)] font-bold leading-[1.1] text-white">Request your free audit</h2>
+              <p className="mt-5 text-[16px] md:text-[17px] leading-[1.7] text-white/90 max-w-[440px]">
                 Four quick steps. Your answers, including the health check above, arrive with the request, so the
                 call starts with your account instead of introductions.
               </p>
-              <ul className="mt-7 flex flex-col gap-3">
+            </div>
+            <div id="audit-card" className="lg:col-start-2 lg:row-start-1 lg:row-span-2 scroll-mt-4 bg-white text-text-primary rounded-card ring-4 ring-secondary shadow-[0_30px_80px_-20px_rgba(15,23,42,.55)] overflow-hidden">
+              <div className="bg-secondary px-6 md:px-9 py-4">
+                <p className="text-[18px] font-bold text-text-primary">Your free audit request</p>
+                <p className="mt-0.5 text-[14px] text-text-primary/80">Fill this in and it reaches me on WhatsApp with your answers.</p>
+              </div>
+              <div className="p-6 md:p-9">
+                <AuditForm />
+              </div>
+            </div>
+            <div className="lg:col-start-1 lg:row-start-2">
+              <ul className="lg:mt-0 flex flex-col gap-3">
                 {["Tracking and conversion setup", "Wasted spend: search terms, placements, audiences", "Ads and landing pages", "How fast leads are followed up"].map((t) => (
-                  <li key={t} className="flex gap-3 text-[15px] text-text-primary">
-                    <Check className="w-5 h-5 text-primary flex-none mt-0.5" strokeWidth={2.5} />
+                  <li key={t} className="flex gap-3 text-[15px] text-white">
+                    <Check className="w-5 h-5 text-secondary flex-none mt-0.5" strokeWidth={2.5} />
                     {t}
                   </li>
                 ))}
               </ul>
-              <div className="mt-8 pt-6 border-t border-border max-w-[440px]">
-                <p className="text-[15px] text-text-secondary">If you hire me after the audit</p>
+              <div className="mt-8 pt-6 border-t border-white/25 max-w-[440px]">
+                <p className="text-[15px] text-white/90">If you hire me after the audit</p>
                 <p className="mt-1 flex items-baseline gap-2 flex-wrap">
-                  <span className="text-[15px] text-text-secondary">from</span>
-                  <span className="tabular-nums text-[34px] font-bold text-text-primary leading-none">AED 2,500</span>
-                  <span className="text-[15px] text-text-secondary">/ month</span>
+                  <span className="text-[15px] text-white/90">from</span>
+                  <span className="tabular-nums text-[34px] font-bold text-white leading-none">AED 2,500</span>
+                  <span className="text-[15px] text-white/90">/ month</span>
                 </p>
-                <p className="mt-3 text-[14px] leading-[1.6] text-text-secondary">
+                <p className="mt-3 text-[14px] leading-[1.6] text-white/90">
                   Flat fee, not a percentage of ad spend. Your ad budget is paid directly to Google or Meta.
                 </p>
               </div>
-            </div>
-            <div className="bg-white rounded-card border border-border shadow-[0_24px_60px_-20px_rgba(3,109,154,.25)] p-6 md:p-9">
-              <AuditForm />
             </div>
           </div>
         </section>
