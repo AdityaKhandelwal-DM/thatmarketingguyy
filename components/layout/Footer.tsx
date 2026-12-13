@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { CONTACT_EMAIL, mailtoUrl, whatsappUrl } from "@/lib/contact";
+import DesignRushBadge from "@/components/ui/DesignRushBadge";
 
 export default function Footer() {
   return (
@@ -17,6 +18,9 @@ export default function Footer() {
           <a href={mailtoUrl("Enquiry from thatmarketingguyy.com")} className="text-[13px] text-white/80 hover:text-white transition-colors duration-[250ms] break-all">
             {CONTACT_EMAIL}
           </a>
+          <div className="mt-5">
+            <DesignRushBadge />
+          </div>
         </div>
 
         {/* Links grid — 3 cols on mobile, 3 cols on desktop */}

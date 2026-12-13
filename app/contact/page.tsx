@@ -15,7 +15,7 @@ import { Mail, Clock, ShieldCheck } from "lucide-react";
 
 const faqsContact = [
   { q: "How do I get in touch about my ads?",
-    a: "Fill in the form on this page and press send. It opens WhatsApp with your details already written, so you only have to hit send. Prefer email? Write to info.adityakhandelwal@gmail.com. Including your current monthly spend and what you're optimising for saves a round trip." },
+    a: "Fill in the form on this page and press send. It opens WhatsApp with your details already written, so you only have to hit send. Prefer email? Write to admin@thatmarketingguyy.com. Including your current monthly spend and what you're optimising for saves a round trip." },
   { q: "How fast do you reply?",
     a: "Personally, and at human speed. There's no team inbox and no autoresponder. That's the honest trade-off of dealing with one person rather than an agency. If something's urgent, say so in your message." },
   { q: "What happens after I send a message?",
