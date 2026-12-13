@@ -80,7 +80,7 @@ You pay Meta directly from your own ad account, so you can see every dollar spen
 ## What pushes Facebook ads cost up
 
 - **A weak offer.** Ads can't fix a product nobody wants at that price.
-- **Slow follow-up.** If leads aren't called back quickly, your cost per customer climbs even when the cost per lead looks fine.
+- **Slow follow-up.** If leads aren't called back quickly, your cost per customer climbs even when the cost per lead looks fine. My guide to [Facebook ads for real estate](/blog/facebook-ads-for-real-estate) works through what that does to the cost of each booked viewing.
 - **Tired creative.** When people see the same ad too often, results fall. I refresh ads when they fatigue.
 - **Wrong goal.** Optimising for clicks when you want enquiries gets you clicks. For enquiries, [instant-form lead ads](/blog/facebook-lead-ads) are usually the cheaper route.
 
