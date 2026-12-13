@@ -43,6 +43,10 @@ const personLd = {
     "https://www.instagram.com/that.marketingguyy/",
     "https://www.youtube.com/@thatmarketinguy",
     "https://www.linkedin.com/in/aditya-khandelwal-performance-marketer/",
+    "https://www.upwork.com/freelancers/~0138bae49ebd5c0484",
+    "https://www.fiverr.com/adityakads",
+    "https://clutch.co/profile/marketing-guy-1",
+    "https://www.designrush.com/agency/profile/that-marketing-guyy",
   ],
   address: { "@type": "PostalAddress", addressLocality: "Jaipur", addressCountry: "IN" },
 };
