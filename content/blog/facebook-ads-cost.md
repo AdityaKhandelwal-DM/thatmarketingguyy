@@ -3,7 +3,7 @@ title: Facebook Ads Cost: What I've Seen Across {{accounts}} Ad Accounts
 metaTitle: "Facebook Ads Cost in 2026: Real Numbers From {{accounts}} Accounts"
 description: Facebook ads cost and price explained, with real cost-per-lead numbers from {{accounts}} accounts I've managed, and whether $10 or $50 a day is a good budget.
 date: 2026-10-31
-updated: 2026-11-20
+updated: 2026-12-13
 keyword: facebook ads cost
 image: blog-facebook-ads-cost
 ---
@@ -11,6 +11,16 @@ image: blog-facebook-ads-cost
 Facebook ads cost whatever you tell Meta to spend, plus whatever you pay someone to run them. The real question is what you get back for each dollar. I'm Aditya, a solo Meta Ads and Google Ads consultant working remotely from India, and I've managed {{accounts}} ad accounts. Here is what I can say about Facebook ads cost and price, using only numbers I can show you.
 
 One thing up front. My numbers come from Indian campaigns, where clicks and leads are far cheaper than in the US, UK, UAE, Australia or Singapore. Use them to see how the maths works, not as a price list for your market.
+
+## How much does it cost to advertise on Facebook?
+
+There's no price list. Advertising on Facebook costs whatever budget you set, and Meta's auction decides what that budget buys. Meta charges no setup fee, there's no contract, and you can pause at any time. The full cost has three parts:
+
+1. **Ad spend.** Paid to Meta from your own ad account. You set a daily or lifetime budget for each campaign, and most campaigns are billed on impressions, whatever result they're optimising for.
+2. **Management.** If someone runs the account for you, their fee is separate and goes to them, not to Meta.
+3. **Creative and follow-up.** Photos, videos, a lead form or landing page, and someone to call the leads back. These cost time or money even when you do them yourself.
+
+So the useful question isn't what Facebook charges, it's what each lead or sale costs you once all three are added up. That depends on your market, your offer and your goal, which is why the rest of this post works from real campaigns rather than averages.
 
 ## What my own accounts show
 
@@ -27,13 +37,13 @@ Same platform, very different costs: a wedding enquiry is worth far more than a 
 
 ## How much do Facebook ads cost per 1,000 impressions?
 
-Meta charges in an auction, so the cost per 1,000 impressions (CPM) moves with your audience, your country, the season and how good your ad is. Holiday months and competitive audiences cost more.
+Meta charges in an auction, so your Facebook ads CPM (the cost per 1,000 impressions) moves with your audience, your country, the season and how good your ad is. Holiday months and competitive audiences cost more.
 
 For a sense of how low it can go in a cheap market: a new café I ran local awareness ads for paid ₹1.61 per 1,000 impressions and reached 2.1L (210,000) people on ₹336 (about $4) of spend. That's an Indian price for a reach campaign. In the US, UK or Australia, expect it to be many times higher, and remember that reach is the cheapest thing Meta sells. Leads and sales cost more.
 
 ## How much do Facebook ads cost per month for a small business?
 
-Whatever you set. Your monthly cost is your daily budget times about 30, plus any management fee. Most small businesses I'd advise start with a test between $300 and $1,500 a month in ad spend, sized by what a lead is worth to them, then scale what works. That range is a starting point, not a quote.
+Whatever you set. Your monthly cost is your daily budget times about 30, plus any management fee. Most small businesses I'd advise start with a test between $300 and $1,500 a month in ad spend, sized by what a lead is worth to them, then scale what works. That range is a starting point, not a quote. If you're weighing Google too, here's [the Google Ads version of this breakdown](/blog/google-ads-cost-per-day).
 
 ## How much should I spend a day on Facebook ads?
 
@@ -49,7 +59,7 @@ It's fine for a small, focused test, and not enough for much else. $10 a day is 
 
 At that level, run one offer, one audience and a few ads. Judge it on cost per lead or sale, not on likes or reach. Spreading $10 a day across five campaigns teaches you nothing.
 
-For a high-ticket product, $10 a day may bring only a few leads a month. That tells you the budget is too low for your market, not that ads failed.
+For a high-ticket product, $10 a day may bring only a few leads a month. That tells you the budget is too low for your market, not that ads failed. Whether ads are [worth it for a small business at all](/blog/are-facebook-ads-worth-it-for-small-business) depends on what a customer is worth to you.
 
 ## Is $50 a day good for Meta ads?
 
@@ -72,7 +82,7 @@ You pay Meta directly from your own ad account, so you can see every dollar spen
 - **A weak offer.** Ads can't fix a product nobody wants at that price.
 - **Slow follow-up.** If leads aren't called back quickly, your cost per customer climbs even when the cost per lead looks fine.
 - **Tired creative.** When people see the same ad too often, results fall. I refresh ads when they fatigue.
-- **Wrong goal.** Optimising for clicks when you want enquiries gets you clicks.
+- **Wrong goal.** Optimising for clicks when you want enquiries gets you clicks. For enquiries, [instant-form lead ads](/blog/facebook-lead-ads) are usually the cheaper route.
 
 One example from my results page: a hair transplant clinic's conversation ads cost ₹33 per chat (about $0.39), down from ₹93 (about $1.11) before. Same budget logic, better creative and targeting.
 
@@ -84,11 +94,19 @@ Boosting is quicker but gives you fewer goals and controls. For leads or sales, 
 
 ### Do Facebook ads cost the same on Instagram?
 
-Both run through Meta Ads Manager and the same auction, so costs are in the same range. Placement, format and audience change the price more than the app does.
+Both run through Meta Ads Manager and the same auction, so costs are in the same range. Placement, format and audience change the price more than the app does. I break Instagram down separately in [Instagram ads pricing](/blog/instagram-ads-cost).
 
 ### Why are my Facebook ads so expensive?
 
 Usually the audience is narrow, the ad is tired, or the campaign is optimising for something rare. See [why Facebook ads stop working](/blog/why-are-my-facebook-ads-not-working) for the checks I run.
+
+### What is a good CPM for Facebook ads?
+
+There isn't one number. Facebook ads CPM changes with country, audience, season and how good the ad is, so compare it with your cost per lead, not with someone else's average. A cheap CPM that brings no enquiries is worse than an expensive one that brings customers. The lowest I've recorded was ₹1.61 (about $0.02) for local reach in India, which is not a benchmark for the US, UK or Australia.
+
+### Is there a minimum budget to advertise on Facebook?
+
+Meta sets a small minimum daily budget that varies by currency and campaign type, so the platform's minimum is rarely the real limit. The practical minimum is a budget that buys enough results to judge within a few weeks. For most small businesses, that means a test of at least $10 a day.
 
 ## The short version
 

@@ -3,12 +3,12 @@ title: Google Ads Expert vs Agency: Which Should a Small Business Hire?
 metaTitle: Google Ads Expert vs Agency: Which Should You Hire?
 description: Google ads expert or google ads agency? How to choose for a small business: cost, account ownership, who does the work, and when each one fits.
 date: 2026-10-04
-updated: 2026-11-20
+updated: 2026-12-13
 keyword: google ads expert
 image: blog-google-ads-expert-vs-agency
 ---
 
-If you're searching for a Google Ads expert, you've probably noticed that most results are agencies, and the "expert" listings are marketplaces. So which one should a small business hire? I'm Aditya, a solo Google Ads and Meta Ads consultant. I'm biased, so I'll try to be fair about when an agency is the better choice.
+If you're searching for a Google Ads expert or a Google Ads specialist, you've probably noticed that most results are agencies, and the "expert" listings are marketplaces. So which one should a small business hire? I'm Aditya, a solo Google Ads and Meta Ads consultant. I'm biased, so I'll try to be fair about when an agency is the better choice.
 
 I've managed {{accounts}} ad accounts and {{spend}} (~{{spendUsd}}) of spend, with {{googleSpend}} (about {{googleSpendUsd}}) of that on Google. Here is how I'd decide if I were the owner.
 
@@ -21,6 +21,29 @@ The difference is who touches your account. With a freelancer, the person you ta
 That isn't always bad. A good agency has process and cover for holidays. But ask one question before signing: who will actually log into my account each week?
 
 For a small business spending a few hundred to a few thousand dollars a month, a specialist usually makes more sense. Agency minimums and overheads are built for larger accounts.
+
+## What does a Google Ads specialist actually do?
+
+A Google Ads specialist is one person who sets up and runs your campaigns, usually as a freelancer or an independent consultant. "Specialist", "expert" and "freelancer" mostly describe the same job. The work that matters each week is:
+
+1. **Search terms.** Reading what people actually typed, and adding negative keywords so you stop paying for the wrong searches.
+2. **Tracking.** Making sure calls, forms and bookings are counted, so the bidding learns from real enquiries.
+3. **Bids and budgets.** Moving money towards the keywords, areas and hours that produce enquiries.
+4. **Ads and landing pages.** Testing new ad text, and telling you when the page is what's losing the lead.
+5. **Reporting.** Cost per enquiry or sale, in writing, on a fixed schedule.
+
+For a dry fruit retailer with several stores, that weekly work meant per-store Search and Performance Max campaigns with store-visit tracking: 4,050 store actions at ₹25.62 (about $0.30) each. Indian prices, so yours will be higher; the point is that the campaigns were judged on store actions, not clicks.
+
+## Hiring a Google Ads freelancer: what to check first
+
+Freelance marketplaces are full of Google Ads profiles, and the reviews rarely tell you much about results. Before you hire a Google Ads freelancer, check four things:
+
+- **Real numbers, including failures.** Ask for cost per lead or sale from past campaigns, and for one that went wrong and what they changed.
+- **Who logs in.** Some freelancers pass the work on to someone else. Ask who will make the changes each week.
+- **Account ownership.** The account should be created under your business, with the freelancer added as a user.
+- **Cover.** Ask what happens if they're ill or away for two weeks.
+
+I also wrote [a fuller checklist for hiring a Google Ads consultant](/blog/how-to-hire-a-google-ads-consultant).
 
 ## Google Ads expert or agency: what actually differs?
 
@@ -38,7 +61,7 @@ Neither model is automatically better. Match it to your budget and what you need
 
 Google Ads is worth paying for when people already search for what you sell and you can turn a click into money. A dentist, plumber or clinic gets searched for by people ready to book. That's the strongest case for Google.
 
-It's weaker when nobody searches for your product yet, or when your margins can't absorb the cost of a click. Work out what a customer is worth to you first.
+It's weaker when nobody searches for your product yet, or when your margins can't absorb the cost of a click. Work out what a customer is worth to you first. My post on [Google Ads cost per day](/blog/google-ads-cost-per-day) walks through that sum.
 
 On my [results page](/results) you can see what Google campaigns looked like in India: one physio clinic's YouTube campaign returned 18.6× at ₹4.47 (about $0.05) per conversion, and a hotel got 1,170 actions at ₹9.87 (about $0.12) each. Those clicks cost far less than in the US, UK or UAE, so expect a higher cost per action in your market. The structure carries over, the prices don't.
 
@@ -71,6 +94,20 @@ It's worth it when the fee is clearly smaller than the waste it removes or the p
 
 You should, whichever route you pick. The Google Ads account must sit under your business, with your expert or agency given access. Never accept a setup where they own it and "lend" it to you. If you part ways, you want your campaigns, conversion data and search history.
 
+## Frequently asked questions
+
+### Is a Google Ads specialist the same as a Google Ads expert?
+
+Mostly, yes. Both usually mean one person who runs your campaigns rather than an agency team. The title matters less than proof: ask for real results and find out who will work on your account each week.
+
+### How much does a Google Ads freelancer cost?
+
+It depends on the market and the workload. Most charge a flat monthly retainer, a percentage of ad spend, or a mix, and a US or UK freelancer usually costs several times more than an India-based one for similar work. Keep the fee clearly smaller than your ad budget.
+
+### Do I need a Google-certified specialist?
+
+A Google Ads certification shows someone passed Google's free exams. It doesn't show they've made money for a business like yours, so treat it as a minimum and ask for results.
+
 ## Working with a remote expert across time zones
 
 I'm based in India and work remotely with owners overseas. So far I've run Google Ads for a business in Ontario, Canada and for a film production company in the UK, both through a third party. I'm now taking on direct clients in the US, UK, UAE, Australia and Singapore.
@@ -79,7 +116,7 @@ In practice, day-to-day runs over WhatsApp and email, you get a written report o
 
 ## How I'd choose
 
-Ask each candidate three things: who will work on my account, who owns it, and what will the report show? An honest answer to those three will tell you most of what you need.
+Ask each candidate three things: who will work on my account, who owns it, and what will the report show? An honest answer to those three will tell you most of what you need. A good [first consultation call](/blog/google-ads-consultation) should answer all three before you pay anything.
 
 If you want to [hire a Google Ads expert](/google-ads-expert) who works on your account personally, start by looking at the [results](/results), including the campaigns that failed. Then [get in touch](/contact) with your business, your budget and what you've tried. I'll tell you honestly whether Google Ads makes sense for you yet, and if an agency would suit you better, I'll say so.
 
