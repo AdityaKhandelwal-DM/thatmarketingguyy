@@ -16,11 +16,11 @@ One honest note first: I haven't published a real estate case study on my [resul
 
 Yes, they can, because buyers and sellers are on Facebook and Instagram every day and a good listing or valuation offer is easy to show in a feed. But "work" means site visits and valuations booked, not form fills.
 
-Facebook ads for real estate agents usually fail at the follow-up, not the ad. My own results page lists a nightlife venue lead campaign at ₹2,264 per lead (about $27), and the cause was that form leads were never being called back. I rebuilt it around conversations. A lead nobody calls costs you the same as a lead nobody wanted.
+Facebook ads for real estate agents usually fail at the follow-up, not the ad. My own results page lists a nightlife venue lead campaign at ₹2,264 per lead (about $27), and the cause was that form leads were never being called back. I rebuilt it around conversations. A lead nobody calls costs you the same as a lead nobody wanted. It's one of the first things I check when [Facebook ads aren't working](/blog/why-are-my-facebook-ads-not-working).
 
 ## Which lead form setup turns leads into site visits?
 
-Use an instant form with a few real questions, not the shortest form possible. The short form gets the most leads and the worst ones.
+Use an instant form with a few real questions, not the shortest form possible. The short form gets the most leads and the worst ones. I explain the trade-off in my guide to [higher-intent lead forms](/blog/facebook-lead-ads).
 
 Here is what I'd put in it:
 
@@ -35,7 +35,7 @@ I'd also send each lead to you by WhatsApp or email the moment it arrives, becau
 
 ## How much do real estate leads cost on Facebook?
 
-I can't give you a real number for real estate from my own accounts, and I'd be wary of anyone who quotes one without knowing your city and price point. A lead for a rental apartment and a lead for a luxury home are different things.
+I can't give you a real number for real estate from my own accounts, and I'd be wary of anyone who quotes one without knowing your city and price point. A lead for a rental apartment and a lead for a luxury home are different things. For how I'd size a first test, see [what Facebook ads cost in practice](/blog/facebook-ads-cost).
 
 What I can give you is how lead cost behaves across my accounts. These are from India, where costs are lower than in the US, UK, UAE, Australia or Singapore, so don't expect them in your market:
 

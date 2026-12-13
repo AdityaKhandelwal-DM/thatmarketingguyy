@@ -16,7 +16,7 @@ I need to be plain about one thing. I haven't run ads for a chiropractor, and th
 
 ## Do Facebook ads work for chiropractors?
 
-Yes, for a local clinic with a clear new-patient offer and someone who answers the phone quickly. They work badly when the ad tries to diagnose the viewer, when the radius is too wide, or when enquiries sit for a day before anyone replies. Facebook and Instagram ads reach people who are not searching yet, so the offer has to make a first visit feel easy.
+Yes, for a local clinic with a clear new-patient offer and someone who answers the phone quickly. They work badly when the ad tries to diagnose the viewer, when the radius is too wide, or when enquiries sit for a day before anyone replies. Facebook and Instagram ads reach people who are not searching yet, so the offer has to make a first visit feel easy. For people who are already searching, [Google Ads for medical practices](/blog/medical-practice-google-ads) is the other half.
 
 ## What's different about advertising a chiropractic clinic
 
@@ -70,7 +70,7 @@ Meta's policies change, so read the current wording of its [personal attributes 
 
 For a lead form, ask for name, phone number and one filtering question, such as the preferred day or the area they want to be seen for. Don't ask for medical history in an ad form. It adds friction, and collecting health details through an ad is a privacy risk you don't need. Take it on the phone or in the clinic's own intake form.
 
-Then put a promise on the form's last screen: "We'll call you within the hour." Mean it.
+Then put a promise on the form's last screen: "We'll call you within the hour." Mean it. My [Facebook lead ads playbook](/blog/facebook-lead-ads) has more on forms that get answered.
 
 ### 7. Track what happens after the enquiry
 
@@ -97,7 +97,7 @@ I can't give you a chiropractic benchmark, because I don't have one I can stand 
 
 Both are Indian campaigns. Costs are far higher in your market, and a chiropractic clinic is a different business from either of these. The structure carries over: one offer, a local audience, a fast reply and a count of who actually booked.
 
-Across {{metaAccounts}} Meta ad accounts, the pattern I see most is that campaigns fail after the enquiry, not before it. For a clinic, that means a missed call, a slow reply or a front desk that is too busy at 10 am.
+Across {{metaAccounts}} Meta ad accounts, the pattern I see most is that campaigns fail after the enquiry, not before it. It's the same leak I trace in [where Facebook ad campaigns break](/blog/why-are-my-facebook-ads-not-working). For a clinic, that means a missed call, a slow reply or a front desk that is too busy at 10 am.
 
 ### Work back from the care plan
 
@@ -109,7 +109,7 @@ If the maths only works at a cost per enquiry you will never reach, change the o
 
 ### How much should you spend?
 
-Start small enough that a wasted month hurts a little and doesn't sink you. Run the campaign for at least two to four weeks before you judge it, then ask three things: how many enquiries booked, how many showed up, and how many came back. Increase the budget only when those numbers hold.
+Start small enough that a wasted month hurts a little and doesn't sink you. Run the campaign for at least two to four weeks before you judge it, then ask three things: how many enquiries booked, how many showed up, and how many came back. Increase the budget only when those numbers hold. If you're still deciding whether to spend at all, read [are Facebook ads worth it for a small business](/blog/are-facebook-ads-worth-it-for-small-business).
 
 ## Mistakes I see most
 

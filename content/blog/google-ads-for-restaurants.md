@@ -27,7 +27,7 @@ For a local food business, I usually start with two things:
 1. **Search ads on local intent.** Keywords like "restaurant near me", cuisine plus area, or "private dining" plus city. These catch people who are ready to choose.
 2. **Google Business Profile and map-led ads.** These put your outlet on Maps, with the call button and directions one tap away. This matters for restaurant Google Maps ads, because most diners decide on the phone, close to the venue.
 
-If you have several outlets, I run them separately, so you can see which location gets the calls.
+If you have several outlets, I run them separately, so you can see which location gets the calls. It's the same [per-location setup I use for local shops](/blog/google-ads-for-local-business).
 
 ## What I count as a result
 
@@ -63,7 +63,7 @@ Whether you hire me, an agency or someone in-house, restaurant Google Ads manage
 - Ads updated for seasons, events and set menus, not left running all year
 - A written report on a fixed schedule showing cost per call, direction tap or booking
 
-If your report only shows clicks and impressions, ask for the cost per action. If nobody can give it to you, that's your answer.
+If your report only shows clicks and impressions, ask for the cost per action. If nobody can give it to you, that's your answer. A [proper Google Ads consultation](/blog/google-ads-consultation) should get to that number on the first call.
 
 ## Should I use Google or Meta for my restaurant?
 

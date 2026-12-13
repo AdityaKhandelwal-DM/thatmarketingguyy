@@ -14,7 +14,7 @@ That gap between a lead and a conversation is what this guide is about. I run Me
 
 ## Do Facebook lead ads work for a small business?
 
-Yes, for businesses that sell through a conversation: a booking, a quote, a consultation, a viewing, a table. Facebook lead ads, also called instant form ads, keep people inside Facebook or Instagram, so they convert more easily than a website visit. They work badly when nobody follows up quickly, because the person filled the form on impulse and moves on within hours.
+Yes, for businesses that sell through a conversation: a booking, a quote, a consultation, a viewing, a table. Clinics are a good example, and I cover their forms in [lead ads for dentists and clinics](/blog/clinic-facebook-ads). Facebook lead ads, also called instant form ads, keep people inside Facebook or Instagram, so they convert more easily than a website visit. They work badly when nobody follows up quickly, because the person filled the form on impulse and moves on within hours.
 
 ## What's different about lead ads
 
@@ -47,7 +47,7 @@ Meta offers different instant form types. The names change, so check the options
 - **A short, "more volume" form** asks for little. Lead cost is lower, and more of the leads are people who tapped on impulse.
 - **A "higher intent" form** adds a review step before submitting. You get fewer leads at a higher cost, and the people who submit have confirmed their details.
 
-For a high-ticket service, where each call costs your time, I start with the higher-intent form. For a restaurant table or a low-cost enquiry, the short form is usually fine.
+For a high-ticket service, where each call costs your time, I start with the higher-intent form; B2B is the extreme case, covered in [lead forms for B2B buyers](/blog/facebook-ads-for-b2b). For a restaurant table or a low-cost enquiry, the short form is usually fine, as in my [restaurant reservation ads on Facebook](/blog/facebook-ads-for-restaurants).
 
 ### 5. Add questions that filter, not just collect
 
@@ -67,7 +67,7 @@ Leads left sitting in Meta's Leads Center get found next week. Connect the form 
 
 ### 7. Call back fast, and keep a log
 
-This is the step that decides everything. Call or message as soon as the lead arrives, ideally within minutes. Then write down what happened to each lead: no answer, not interested, quote sent, booked. That log is the only way to know your real cost per booking.
+This is the step that decides everything. Call or message as soon as the lead arrives, ideally within minutes. Then write down what happened to each lead: no answer, not interested, quote sent, booked. That log is the only way to know your real cost per booking. In my [Facebook ads guide for chiropractors](/blog/facebook-ads-for-chiropractors), the form even promises a call within the hour.
 
 I also test every new form myself. Before any budget goes in, I fill the form on a phone, as a customer would, and check three things: that the lead arrives in the right place, that the notification reaches the right person, and that the thank-you screen says what happens next. It takes five minutes and has caught broken connections before they cost anything.
 

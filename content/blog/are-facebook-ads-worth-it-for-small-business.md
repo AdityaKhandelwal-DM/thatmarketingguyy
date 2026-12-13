@@ -14,7 +14,7 @@ Here is how I'd decide, before you spend a dollar or hire anyone.
 
 It's worth it when one customer is worth clearly more than what it costs to win them, and you can track that cost. If either of those is missing, it usually isn't.
 
-Facebook ads (Meta ads, which also run on Instagram) suit businesses that people don't search for every day: clinics, restaurants, venues, D2C brands, local services. You put your offer in front of the right people, and some of them act.
+Facebook ads (Meta ads, which also run on Instagram) suit businesses that people don't search for every day: clinics, restaurants, venues, D2C brands, local services. You put your offer in front of the right people, and some of them act. If people already search for what you sell, read [whether to start with Facebook or Google ads](/blog/facebook-ads-vs-google-ads-for-local-business) first.
 
 They are a poor fit when:
 
@@ -25,7 +25,7 @@ They are a poor fit when:
 
 ## Are Facebook ads effective?
 
-They can be very effective, but the platform is only one part. The offer, the creative, the landing page and your follow-up decide most of the result.
+They can be very effective, but the platform is only one part. The offer, the creative, the landing page and your follow-up decide most of the result. When one of those breaks, I go through [the nine checks I run when Facebook ads aren't working](/blog/why-are-my-facebook-ads-not-working).
 
 Here is what's on my [results page](/results). Across {{accounts}} ad accounts I've managed {{spend}} of ad spend (about {{spendUsd}}), which produced {{leads}} leads and conversions. My best ROAS is 8.2× for a textile D2C brand.
 
@@ -35,7 +35,7 @@ A few individual campaigns, each one campaign and not a whole account:
 - **Family entertainment centre:** conversations at ₹18 each, reaching 37.8L people.
 - **Skin clinic, Jaipur:** 78% more walk-ins at 5.0× ROAS over 90 days, on ₹8L+ of spend.
 
-I should be straight about one thing. These are Indian campaigns, where clicks and leads cost far less than in the US, UK, UAE, Australia or Singapore. They show the method works. They don't tell you your cost per lead.
+I should be straight about one thing. These are Indian campaigns, where clicks and leads cost far less than in the US, UK, UAE, Australia or Singapore. They show the method works. They don't tell you your cost per lead. For three small businesses outside India that published their own numbers, see these [Facebook ads case studies for small business](/blog/facebook-ads-for-small-business).
 
 ![A good weekly report shows cost per lead or sale, not just reach and clicks.](work_dashboard)
 
@@ -55,7 +55,7 @@ Also watch what happens after the click. A cheap lead that never answers the pho
 
 ## When should you hire someone instead of doing it yourself?
 
-When your monthly ad spend is big enough that a few percent of waste costs more than the fee, or when you simply don't have the hours. Below that, learn the basics and keep the budget.
+When your monthly ad spend is big enough that a few percent of waste costs more than the fee, or when you simply don't have the hours. Below that, learn the basics and keep the budget. If you're pricing help, here's [what a Facebook ads agency or freelancer costs](/blog/facebook-ads-agency-or-freelancer-cost).
 
 If you do hire, ask for three things in writing:
 

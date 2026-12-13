@@ -14,7 +14,7 @@ I've managed {{accounts}} ad accounts and {{spend}} (about {{spendUsd}}) of ad s
 
 ## What does Google Ads cost in the first place?
 
-You pay Google when someone clicks your ad, and each click is priced in an auction. A plumber in a big US city and a café in a small town will pay very different amounts for the same click.
+You pay Google when someone clicks your ad, and each click is priced in an auction. A plumber in a big US city and a café in a small town will pay very different amounts for the same click. Some home-service and legal businesses can also use [Google Local Services Ads](/blog/google-local-services-ads), which charge per lead instead of per click.
 
 On top of that, if you hire help, there's a management fee. I wrote about how those fees work in my guide on [how to hire a Google Ads consultant](/blog/how-to-hire-a-google-ads-consultant). Your daily budget is the part that actually reaches customers.
 
@@ -32,7 +32,7 @@ Your Google bill is the clicks you received, plus any tax that applies where you
 
 ## How much does Google Ads cost per click?
 
-You pay per click on most Search campaigns, and the price is set in an auction every time someone searches. There's no list price. The same click can cost cents in one industry and tens of dollars in another, such as legal or insurance.
+You pay per click on most Search campaigns, and the price is set in an auction every time someone searches. There's no list price. The same click can cost cents in one industry and tens of dollars in another, such as legal or insurance. My guide to [running Google Ads for a law firm](/blog/google-ads-for-law-firms) shows how a small firm keeps those clicks under control.
 
 The quickest honest estimate is free: open Google's Keyword Planner, enter the searches your customers use, set your country, and read the "top of page bid" range. That range is what advertisers are paying to show at the top right now. It won't be exact, but it's your market, not someone else's average.
 
@@ -50,7 +50,7 @@ Here is a hypothetical example, not a quote. If a click cost $2 and one in ten v
 
 ## Is $20 a day good for Google Ads?
 
-$20 a day, roughly $600 a month, is a more useful test for most local businesses. You get more clicks, so you learn faster which searches bring enquiries and which waste money.
+$20 a day, roughly $600 a month, is a more useful test for most [local businesses running Google Ads](/blog/google-ads-for-local-business). You get more clicks, so you learn faster which searches bring enquiries and which waste money.
 
 But "good" depends on what an enquiry is worth to you. If a new customer is worth $500 to your business, paying $40 for an enquiry may be fine. If a customer is worth $50, it won't be.
 
@@ -78,7 +78,7 @@ These come from Indian accounts, where clicks are far cheaper than in the US, UK
 
 The most expensive mistake in my portfolio was a Google call campaign for an education client. I spent ₹4.79L (about $5.7K) for 157 conversions, which is ₹3,043 (about $36) each. I'd used Max Clicks bidding on broad course keywords with no negative keyword list.
 
-The budget wasn't the problem. The setup was. A bigger budget would only have lost money faster. I publish this on my results page because you should see the failures, not just the wins.
+The budget wasn't the problem. The setup was. A bigger budget would only have lost money faster. I publish this on my results page because you should see the failures, not just the wins. For the other side, these [Google Ads case studies from three small brands](/blog/google-ads-for-small-business) show what happens when the budget is matched to a setup that works.
 
 ## Frequently asked questions
 
@@ -108,7 +108,7 @@ No. Each country runs its own auctions, so the same search can cost several time
 
 ## How I'd start if you hired me
 
-I work remotely and I'm in India, so the time-zone gap is real. You get a written report on a fixed schedule, and I reply on WhatsApp or email within working hours. The ad account stays in your name, so you can see every dollar of spend.
+I work remotely and I'm in India, so the time-zone gap is real. You get a written report on a fixed schedule, and I reply on WhatsApp or email within working hours. The ad account stays in your name, so you can see every dollar of spend. Before any of this, we'd have [a Google Ads consultation about your margins and tracking](/blog/google-ads-consultation).
 
 1. Pick one service and one area.
 2. Set a modest daily budget you can sustain for a few weeks.

@@ -16,7 +16,7 @@ A Facebook ads specialist plans, builds and runs your paid campaigns on Facebook
 
 A good one also tells you when ads are the wrong tool. If your phone is never answered or your website takes eight seconds to load, no campaign fixes that. I wrote about those problems in [why your Facebook ads are not working](/blog/why-are-my-facebook-ads-not-working).
 
-If you search "Facebook ads expert near me", you'll see local agencies. For most ad accounts, location doesn't matter. I work with owners in the US, UK, UAE, Australia and Singapore remotely, and day-to-day runs over WhatsApp and email. What matters is whether the person has run accounts like yours.
+If you search "Facebook ads expert near me", you'll see local agencies. For most ad accounts, location doesn't matter. I work with owners in the US, UK, UAE, Australia and Singapore remotely, and day-to-day runs over WhatsApp and email. What matters is whether the person has run accounts like yours. I explain how that works day to day in [hiring a Facebook ads expert from India](/blog/hire-facebook-ads-expert-india).
 
 ## What should a Facebook ads expert show me before I hire them?
 
@@ -30,7 +30,7 @@ Also ask them to describe an account they'd turn down, and why. Someone who says
 
 ## Who should own my ad account?
 
-You should. The ad account and the Business Manager must sit under your business, with the expert added as a partner or admin. If an agency creates the account under their own Business Manager, they can lock you out of your own campaign history, pixel data and audiences if you part ways.
+You should. The ad account and the Business Manager must sit under your business, with the expert added as a partner or admin. If an agency creates the account under their own Business Manager, they can lock you out of your own campaign history, pixel data and audiences if you part ways. If you're already stuck there, read [Facebook ads agency not delivering results? What to do next](/blog/facebook-ads-agency-not-delivering-results).
 
 This is the single most important question for an overseas owner, because it's harder to chase someone across time zones. I always work inside the client's own account, so you can see every rupee or dollar of spend and revoke my access any time.
 
@@ -42,9 +42,9 @@ Expect a testing period first, results second. A sensible rhythm looks like this
 2. **Weeks 3-6:** Meta finishes learning, I cut weak ads and test new ones.
 3. **Weeks 7-12:** the cost per lead or sale settles and I scale what works.
 
-Anyone who promises a fixed number of leads or a guaranteed return in week one is guessing. The numbers depend on your offer, your market and your budget, and a good expert says so.
+Anyone who promises a fixed number of leads or a guaranteed return in week one is guessing. The numbers depend on your offer, your market and your budget, and a good expert says so. To sense-check a budget before you hire, see my [Facebook ads cost breakdown](/blog/facebook-ads-cost).
 
-What I can point to are results on the site: a skin clinic owner in Jaipur saw 78% more walk-ins. That was one clinic's result, not a promise for your business.
+What I can point to are results on the site: a skin clinic owner in Jaipur saw 78% more walk-ins. That was one clinic's result, not a promise for your business. I explain [the clinic setup behind that 78%](/blog/clinic-facebook-ads) in a separate post.
 
 ## 10 questions to ask before you pay anyone
 
@@ -59,7 +59,7 @@ What I can point to are results on the site: a skin clinic owner in Jaipur saw 7
 9. What's the notice period if I want to stop?
 10. Can I speak to a past client?
 
-Write their answers down and compare. The honest answers are usually specific and a bit unglamorous.
+Write their answers down and compare. The honest answers are usually specific and a bit unglamorous. For question 5, my guide to [Facebook ads agency and freelancer fees](/blog/facebook-ads-agency-or-freelancer-cost) shows what's normal.
 
 ## Hiring across time zones
 

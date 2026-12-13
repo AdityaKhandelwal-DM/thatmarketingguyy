@@ -54,7 +54,7 @@ On my [results page](/results) I list a mistake I'd rather you hear from me. An 
 
 ### Is the account in your name?
 
-The account should belong to you, with the consultant added as a user. If an agency created it under their own manager account and won't hand it over, that's a problem. If you're unsure, ask who the owner is before the call ends.
+The account should belong to you, with the consultant added as a user. If an agency created it under their own manager account and won't hand it over, that's a problem. If you're unsure, ask who the owner is before the call ends. It's one of the questions in my comparison of [a Google Ads expert and an agency](/blog/google-ads-expert-vs-agency).
 
 ## How do I find a reliable Google Ads consultant for a small business?
 
@@ -62,7 +62,7 @@ Look for four signals. A reliable consultant shows real numbers including failur
 
 For the full checklist, read [how to hire a Google Ads consultant](/blog/how-to-hire-a-google-ads-consultant). If you want to [hire a Google Ads expert](/google-ads-expert) who works on your account personally, that page explains how I work.
 
-A word of caution on proof. My numbers come from Indian campaigns, where clicks cost far less than in the US, UK or Australia. For example, a hotel campaign (Performance Max plus Search, tuned for calls and directions) got 1,170 actions at ₹9.87 (about $0.12) each, with a 47.9% conversion rate. Don't expect those costs abroad. Expect the method to carry over, not the price.
+A word of caution on proof. My numbers come from Indian campaigns, where clicks cost far less than in the US, UK or Australia. For example, a hotel campaign (Performance Max plus Search, tuned for calls and directions) got 1,170 actions at ₹9.87 (about $0.12) each, with a 47.9% conversion rate. Don't expect those costs abroad. Expect the method to carry over, not the price. The full setup is in my [hotel Google Ads guide](/blog/google-ads-for-hotels).
 
 ## How much does it cost to hire a Google Ads consultant?
 
@@ -129,7 +129,7 @@ A consultation is a first conversation and a quick look at the account. An audit
 
 It's a review of your tracking, search terms, campaign structure and spend. A good one ends with the three to five fixes that matter most, written down, not a long list of everything that could be better.
 
-If your firm is a law practice, my guide to [Google Ads for law firms](/blog/google-ads-for-law-firms) shows what the account should look like after that call.
+If your firm is a law practice, my guide to [Google Ads for law firms](/blog/google-ads-for-law-firms) shows what the account should look like after that call. For a shop or service counter, read [Google Ads for local business, step by step](/blog/google-ads-for-local-business).
 
 ## The short version
 

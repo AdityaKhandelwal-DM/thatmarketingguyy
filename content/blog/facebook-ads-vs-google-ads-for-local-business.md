@@ -24,8 +24,8 @@ For most local service businesses with urgent needs, Google is the better first 
 
 Here is the rule of thumb I use:
 
-- **Choose Google first:** clinics, dentists, plumbers, locksmiths, repair services, anything with clear buying intent.
-- **Choose Meta first:** restaurants, event venues, resorts, D2C products, gyms, anything people choose on impulse or on looks.
+- **Choose Google first:** clinics, dentists, plumbers, locksmiths, repair services, anything with clear buying intent. I walk through the [Google Ads setup for local businesses](/blog/google-ads-for-local-business) step by step.
+- **Choose Meta first:** restaurants, event venues, resorts, D2C products, gyms, anything people choose on impulse or on looks. My [Facebook ads playbook for restaurants](/blog/facebook-ads-for-restaurants) shows what that looks like.
 - **Use both:** once the first one pays back and you have budget left over.
 
 Across my accounts, I've run {{metaAccounts}} Meta accounts ({{metaSpend}}, {{metaLeads}} form leads) and {{googleAccounts}} Google accounts ({{googleSpend}}, {{googleConversions}} conversions such as calls, direction requests and form fills). I'm comfortable on both, so I'm not pushing you toward the one I like.
@@ -52,7 +52,7 @@ These aren't a head-to-head test, since the businesses differ. They show that ea
 
 Yes, and I've done it. A Google call campaign for an education client spent ₹4.79L (about $5,700) for 157 conversions. I used Max Clicks bidding on broad keywords with no negative keyword list. I also had a nightlife venue's Google Smart campaign get 16,326 clicks and one conversion.
 
-Both are published on my results page under the campaigns I killed. Platform choice matters, but setup matters as much. A good platform with a loose setup still burns money.
+Both are published on my results page under the campaigns I killed. Platform choice matters, but setup matters as much. A good platform with a loose setup still burns money. Those are the leaks a [Google Ads consultation should catch](/blog/google-ads-consultation) before any budget goes up.
 
 ![Work out what a customer is worth before you pick a platform.](ind_business_desk)
 
@@ -62,7 +62,7 @@ I'd rather not quote a magic number, because it depends on your market and what 
 
 A simple test: pick one platform, one offer and one clear action, such as a call or booking form. Give it a fixed period, track the result, and decide after that.
 
-For a hypothetical example: if a new customer is worth $300 to you and one in five enquiries buys, you can afford to pay up to about $60 per enquiry before breaking even. Work that out before you choose.
+For a hypothetical example: if a new customer is worth $300 to you and one in five enquiries buys, you can afford to pay up to about $60 per enquiry before breaking even. Work that out before you choose, then compare [Facebook ad costs](/blog/facebook-ads-cost) with [Google Ads daily budgets](/blog/google-ads-cost-per-day) for your market.
 
 ## Working with an expert across time zones
 

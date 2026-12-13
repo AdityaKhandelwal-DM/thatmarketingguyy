@@ -46,7 +46,7 @@ Clicks are supporting detail, never the headline. If calls and form fills aren't
 
 ## What is a normal cost per lead for my business?
 
-It depends on your industry, your country and what counts as a lead, so be wary of anyone who quotes you a flat number before seeing your account. A plumber's call in New York and a café's enquiry in Dubai are very different things.
+It depends on your industry, your country and what counts as a lead, so be wary of anyone who quotes you a flat number before seeing your account. A plumber's call in New York and a café's enquiry in Dubai are very different things. For two worked examples, see [what a call is worth to a home services business](/blog/google-ads-for-plumbers) and [what a new dental patient really costs](/blog/medical-practice-google-ads).
 
 What I can give you is real data from my own accounts, in India, where clicks cost far less than in the US, UK or UAE. Expect higher costs in your market. The structure carries over, the prices don't.
 
@@ -54,7 +54,7 @@ What I can give you is real data from my own accounts, in India, where clicks co
 - A hotel's campaign got 1,170 actions at ₹9.87 (about $0.12) each.
 - A physio clinic's YouTube campaign cost ₹4.47 (about $0.05) per conversion and returned 18.6×.
 
-The better approach is to work out your own number. As a hypothetical example: if a new customer is worth $400 to you and one in five enquiries becomes a customer, then you can afford to pay up to $80 for an enquiry before you lose money. Your figures will differ, but the sum is the same.
+The better approach is to work out your own number. As a hypothetical example: if a new customer is worth $400 to you and one in five enquiries becomes a customer, then you can afford to pay up to $80 for an enquiry before you lose money. Your figures will differ, but the sum is the same. I use it to set a [daily Google Ads budget](/blog/google-ads-cost-per-day) too.
 
 ![Ask any consultant what they stopped, not just what worked.](ind_businessman_office)
 

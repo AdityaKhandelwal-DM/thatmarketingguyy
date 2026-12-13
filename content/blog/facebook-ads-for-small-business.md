@@ -11,7 +11,7 @@ updated: 2026-12-01
 
 Facebook ads for small business are easier to judge when you can see what a real shop, a real designer and a real agency did with them. Here are three: a barbershop chain in Poland, a garden designer in Ireland and an estate agency in France. Each one published its own results on Meta's success-story pages, and I've added my read on why it worked and what you could copy.
 
-One warning before the numbers. These are self-reported, written up by Meta from figures the businesses supplied. Read them for the method, not as a promise for your account.
+One warning before the numbers. These are self-reported, written up by Meta from figures the businesses supplied. Read them for the method, not as a promise for your account. I did the same for Google with [three small brands that grew on Google Ads](/blog/google-ads-for-small-business).
 
 ## How to read a Facebook ads case study
 
@@ -55,7 +55,7 @@ The published story lists Facebook ads and boosted posts, Ads Manager, the Meta 
 
 ### The results
 
-Meta reports 86% of online-store traffic coming through Facebook and Instagram, and 80% of customer referrals attributed to Facebook. In the first two weeks of lockdown, revenue was 4x that of September to December 2019 with Facebook ads. One campaign returned 27x on ad spend, and the average was 2.5–14x. The business reached 1.9 million people in 2021, and 37.5% of online-store sales came via Facebook and Instagram.
+Meta reports 86% of online-store traffic coming through Facebook and Instagram, and 80% of customer referrals attributed to Facebook. In the first two weeks of lockdown, revenue was 4x that of September to December 2019 with Facebook ads. One campaign returned 27x on ad spend, and the average was 2.5–14x. The business reached 1.9 million people in 2021, and 37.5% of online-store sales came via Facebook and Instagram. If Instagram is where your customers are, see [Instagram ad costs for small businesses](/blog/instagram-ads-cost).
 
 ## ORPI Douai: ads kept running through a closure
 
@@ -94,7 +94,7 @@ My caution: these businesses also had years of work behind the numbers. Meta's p
 
 ## Starting small: what a first month could look like
 
-None of the three businesses started with a big budget, and you don't need one to learn whether Facebook ads work for you. Here's a hypothetical first month for a small local business, not a client:
+None of the three businesses started with a big budget, and you don't need one to learn whether Facebook ads work for you. I give my straight answer on [whether Facebook ads are worth it for a small business](/blog/are-facebook-ads-worth-it-for-small-business) in a separate post. Here's a hypothetical first month for a small local business, not a client:
 
 - **Week 1:** one campaign, one offer, one result to pay for (messages or a short lead form). A modest daily budget you could lose without pain, for example $15 to $20 a day in the US or UK.
 - **Week 2:** read the comments and messages, not just the numbers. Are the people asking the right questions? Fix the offer or the form before touching targeting.
@@ -109,7 +109,7 @@ My closest comparison to the barbershop is a hair transplant clinic: an appointm
 
 ![Hair transplant clinic: cost per chat fell from ₹93 to ₹33 when the campaign was tuned for intent instead of volume, on ₹92K of spend.](fb-sb-clicks-vs-conversations)
 
-A second, closer to the barbershop's habit of making the first step easy: a rooftop lounge was running generic traffic campaigns. We replaced them with instant-form reservation ads, and they brought 382 table leads at ₹38 (about $0.46) each. The lesson is the same as Warsztat's Messenger bookings: ask for the action that fills a seat, not a click to a website.
+A second, closer to the barbershop's habit of making the first step easy: a rooftop lounge was running generic traffic campaigns. We replaced them with instant-form reservation ads, and they brought 382 table leads at ₹38 (about $0.46) each. The lesson is the same as Warsztat's Messenger bookings: ask for the action that fills a seat, not a click to a website. My [step-by-step guide to Facebook lead ads](/blog/facebook-lead-ads) covers the form setup.
 
 Both are Indian campaigns, so costs in the US, UK or Australia will be higher. The method carries over: judge it by the cost of a real conversation, not by reach. My [results page](/results) lists the rest, including campaigns that went badly.
 

@@ -78,7 +78,7 @@ The two sit side by side in most trades businesses, but they want different ads.
 
 Emergency searchers want a person, now. Lead with the phone: a call button, a number in the ad text and the hours you answer. Google's [call ads](https://support.google.com/google-ads/answer/6341403) are built for this: the ad's main action is ringing your number. Keep the landing page to one thing, the number. If you offer 24-hour cover, say so. If you don't, don't pretend.
 
-I'd run emergency campaigns only in the hours someone will pick up. A call ad that rings out is worse than no ad, because the customer then rings your competitor and you have paid for the click that sent them.
+I'd run emergency campaigns only in the hours someone will pick up. A call ad that rings out is worse than no ad, because the customer then rings your competitor and you have paid for the click that sent them. Small law firms lose cases the same way, which is why intake gets its own section in my [Google Ads guide for law firms](/blog/google-ads-for-law-firms).
 
 ### Planned work
 
@@ -96,7 +96,7 @@ I won't quote fees or eligibility, because both vary by country, by trade and ov
 - If they are, treat them as a second source of calls, not a replacement for Search. They don't give you the same control over keywords and wording.
 - Judge both on the same measure: cost per real call you answer, and cost per job won.
 
-I haven't run Local Services Ads for a client, so I won't tell you they beat Search. Test, compare cost per booked job, then decide.
+I haven't run Local Services Ads for a client, so I won't tell you they beat Search. Test, compare cost per booked job, then decide. My [Local Services Ads guide](/blog/google-local-services-ads) covers cost, eligibility and setup in more detail.
 
 ## What should a lead cost a home services business?
 
@@ -121,7 +121,7 @@ A home services account can fail the same way. "Plumber" attracts people looking
 
 Before I switch on any call-led campaign, I ring the number myself during the hours the ads will run, from a mobile, and note what happens. Does it ring through? Who answers and what do they say? Is the voicemail clear about when to expect a call back?
 
-It sounds basic, and it is the check that most often changes the plan. If nobody answers at 7 pm, the ad schedule ends at 5 pm, or a call-answering service goes in before a dollar is spent.
+It sounds basic, and it is the check that most often changes the plan. It's also one of the first things I ask about in a [Google Ads consultation for a service business](/blog/google-ads-consultation). If nobody answers at 7 pm, the ad schedule ends at 5 pm, or a call-answering service goes in before a dollar is spent.
 
 ## Mistakes I see most
 

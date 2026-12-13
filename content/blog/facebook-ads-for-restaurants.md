@@ -14,7 +14,7 @@ I'm Aditya, a solo Meta Ads and Google Ads consultant working remotely from Indi
 
 ## Do Facebook ads work for restaurants?
 
-Yes, when the ad asks for one clear action from people close to the venue: book a table, message you or come in this weekend. They work badly when the goal is vague, like "get more followers", or when the offer is the same all year. Facebook and Instagram ads run through Meta, so one campaign can reach both.
+Yes, when the ad asks for one clear action from people close to the venue: book a table, message you or come in this weekend. They work badly when the goal is vague, like "get more followers", or when the offer is the same all year. Facebook and Instagram ads run through Meta, so one campaign can reach both. My post on [what Instagram ads cost for a small business](/blog/instagram-ads-cost) explains when the Instagram side is worth it.
 
 They also don't replace being easy to find on Google. If someone is already hungry and searching, my post on [Google Ads for restaurants](/blog/google-ads-for-restaurants) covers that side.
 
@@ -30,7 +30,7 @@ A restaurant isn't an online shop, and three things change how I build the campa
 
 ### 1. Pick one goal per campaign
 
-Decide what a good week looks like. If it's empty tables on weeknights, that is a reservations campaign. If a new outlet just opened, it is local awareness. If you sell party hall slots, it is enquiries. One goal, one campaign.
+Decide what a good week looks like. If it's empty tables on weeknights, that is a reservations campaign. If a new outlet just opened, it is local awareness. If you sell party hall slots, it is enquiries. One goal, one campaign. Venues that sell dates have their own guide: [Facebook ads for events and venues](/blog/facebook-ads-for-events).
 
 Use Ads Manager for this, not the "Boost post" button. Boosting is fine for a quick reminder, but it gives you fewer goals and less control over who sees the ad.
 
@@ -67,7 +67,7 @@ Count reservations, enquiries and chats, not likes. If your booking system can't
 
 ### 7. Set a budget and a schedule
 
-Work backwards. Say a table of four spends about $80 (a hypothetical figure, use your own average bill). If you want 20 extra covered tables a month and expect roughly one in four enquiries to turn up, you need about 80 enquiries. Divide your monthly budget by 80 and you know the most you can pay per enquiry. If the maths doesn't work, change the offer before you raise the budget.
+Work backwards. Say a table of four spends about $80 (a hypothetical figure, use your own average bill). If you want 20 extra covered tables a month and expect roughly one in four enquiries to turn up, you need about 80 enquiries. Divide your monthly budget by 80 and you know the most you can pay per enquiry. For enquiries, an instant form usually works best, and my guide to [Facebook lead ads for local businesses](/blog/facebook-lead-ads) shows the setup. If the maths doesn't work, change the offer before you raise the budget.
 
 Show ads in the hours before people decide, not at 3 a.m. For dinner, that is mostly the afternoon and early evening.
 

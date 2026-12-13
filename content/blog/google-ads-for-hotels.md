@@ -10,13 +10,13 @@ image: blog-google-ads-for-hotels
 
 If you run an independent hotel, the booking that hurts most is the one a travel site takes from a guest who searched your own name, and Google Ads for hotels, set up around direct bookings, calls and direction requests rather than clicks, is one of the few ways to win that guest back. The guest types your hotel's name, sees a travel site above your website, books there, and you pay commission on someone who was already looking for you.
 
-This guide walks through the setup I use, step by step, so you can run it yourself or judge whoever you hire. The proof comes from a hotel campaign I ran from India for a single property, not a hotel chain's whole search programme, so my costs are Indian costs. Expect the method to carry over, not the prices.
+This guide walks through the setup I use, step by step, so you can run it yourself or judge whoever you hire. The proof comes from a hotel campaign I ran from India for a single property, not a hotel chain's whole search programme, so my costs are Indian costs. Expect the method to carry over, not the prices. If you'd rather have someone look at your account first, here's [what a Google Ads consultation should cover](/blog/google-ads-consultation).
 
 ## Do Google Ads work for hotels?
 
 Yes, for two kinds of search. The first is people typing your hotel's name, where a small campaign keeps the booking with you instead of a travel site. The second is people searching close to where you are, such as "hotel near [landmark]" or "guesthouse in [neighbourhood]", where they're ready to choose.
 
-They work less well if your plan is to outbid big travel sites on broad searches like "hotels in [city]". Those sites have far bigger budgets and you'll usually lose that fight. Pick the searches where being the hotel itself is an advantage.
+They work less well if your plan is to outbid big travel sites on broad searches like "hotels in [city]". Those sites have far bigger budgets and you'll usually lose that fight. Pick the searches where being the hotel itself is an advantage. It's the same near-me logic I use in [Google Ads for local shops and service counters](/blog/google-ads-for-local-business).
 
 ## What's different about hotels
 
@@ -106,7 +106,7 @@ On my [results page](/results) there's a hotel (Google) where the problem was th
 
 I want to be honest about what that number is. Those are mostly calls and direction requests, not confirmed bookings, and they're Indian costs, where a click costs a fraction of what it does in the US, UK, UAE, Australia or Singapore. I'm not promising a cost like that in your market. What I'm showing is what to measure.
 
-I've also run a Meta campaign for a boutique retreat that had just opened with no booking pipeline. Instant booking forms with tight location and interest targeting brought 142 leads at ₹25 (about $0.30) each on ₹3.5K (about $42), with a 3.61% click-through rate. That was Meta, not Google, but it's a useful reminder that a new property can build early enquiries on both.
+I've also run a Meta campaign for a boutique retreat that had just opened with no booking pipeline. Instant booking forms with tight location and interest targeting brought 142 leads at ₹25 (about $0.30) each on ₹3.5K (about $42), with a 3.61% click-through rate. That was Meta, not Google, but it's a useful reminder that a new property can build early enquiries on both. I weigh the two in [Facebook vs Google ads for local businesses](/blog/facebook-ads-vs-google-ads-for-local-business).
 
 ## Is it cheaper for guests to book directly?
 

@@ -20,13 +20,13 @@ I keep clinic ads about the service, the doctor and the booking, not the problem
 
 ## The setup behind the 78%
 
-I can only give you what's on the record: Meta lead ads for the enquiry, and the Google map listing worked at the same time so that people who searched for the clinic found it ready to book. The ads started the interest. The listing caught the people who then looked the clinic up.
+I can only give you what's on the record: Meta lead ads for the enquiry, and the Google map listing worked at the same time so that people who searched for the clinic found it ready to book. The ads started the interest. The listing caught the people who then looked the clinic up. For the search side of a practice, see [Google Ads for dentists and medical practices](/blog/medical-practice-google-ads).
 
 The principles I'd apply to any clinic:
 
 1. **One treatment per campaign.** Not "our clinic", but one service with one clear offer, such as a consultation.
 2. **A real person in the creative.** The doctor or the team, not a stock photo.
-3. **A lead form, not a website visit.** Fewer steps means more enquiries.
+3. **A lead form, not a website visit.** Fewer steps means more enquiries. My [Facebook lead ads guide](/blog/facebook-lead-ads) covers how to set those forms up.
 4. **A fast callback.** The leads are only worth something if someone answers.
 5. **A listing that backs up the ad.** Hours, reviews and a booking button, all up to date.
 
@@ -38,7 +38,7 @@ A clinic's lead form should ask for the minimum: name, phone number, and the tre
 
 I'd add one question that filters, such as the treatment or preferred day, and nothing about medical history. Collecting health details in an ad form is a privacy risk you don't need, and it's better handled on the phone. Check your local rules on health data, as they differ between countries.
 
-Then set a rule in the clinic: someone calls within an hour in opening hours. This is where most clinic campaigns quietly fail. In my own results, a nightlife venue was paying ₹2,264 (about $27) per lead because the form leads were never being called back. I restructured it to a conversation objective. The ad wasn't the problem, the follow-up was.
+Then set a rule in the clinic: someone calls within an hour in opening hours. This is where most clinic campaigns quietly fail. In my own results, a nightlife venue was paying ₹2,264 (about $27) per lead because the form leads were never being called back. I restructured it to a conversation objective. The ad wasn't the problem, the follow-up was. It's one of the checks in my list of [reasons Facebook ads stop working](/blog/why-are-my-facebook-ads-not-working).
 
 ![Fewer, better enquiries beat a pile of cheap ones.](ind_doctor_patient)
 
@@ -68,7 +68,7 @@ You might be wondering how this works when I'm in India and your clinic is in Du
 
 Your ad account stays yours. I work through partner access on your Meta Business Manager, so your ads, audiences and data stay in your account if we stop working together.
 
-I should be honest about one thing. My clinic results are from India, where clicks and enquiries cost far less than in the US or UK. Expect higher costs in your market. The structure carries over, the prices don't, and I won't promise you my Jaipur numbers.
+I should be honest about one thing. My clinic results are from India, where clicks and enquiries cost far less than in the US or UK. Expect higher costs in your market. The structure carries over, the prices don't, and I won't promise you my Jaipur numbers. My post on [how Facebook ads are priced](/blog/facebook-ads-cost) shows how to size a first budget for your market.
 
 ## Want to see if it fits your clinic?
 
