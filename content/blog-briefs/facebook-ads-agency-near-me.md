@@ -37,7 +37,7 @@
 ## Proof points
 
 - {{accounts}} accounts, {{spend}} (~{{spendUsd}}), {{leads}} leads and conversions; best ROAS 8.2×.
-- Career institute: 3,068 leads at ₹35 (~$0.42).
+- Career institute: {{eduLeads}} leads at {{eduCpl}} (~{{eduCplUsd}}).
 - Rooftop lounge: 382 reservation leads at ₹38 (~$0.45).
 
 ## Internal links

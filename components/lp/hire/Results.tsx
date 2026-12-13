@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { cn } from "@/lib/utils";
+import { stats } from "@/lib/stats";
 
 /* Numbers copied from /results (app/results/page.tsx). Keep them in sync. */
 const TABS = [
@@ -12,7 +13,7 @@ const TABS = [
       {
         name: "Career institute",
         did: "Video lead ads, creative rotated across courses every intake.",
-        m: [["Leads", "3,068"], ["Cost per lead", "₹35"], ["Ad spend", "₹1.07L"]],
+        m: [["Leads", stats.eduLeads], ["Cost per lead", stats.eduCpl], ["Ad spend", stats.eduSpend]],
       },
       {
         name: "Farm stay and event venue",

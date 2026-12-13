@@ -24,7 +24,7 @@ If you search "Facebook ads expert near me", you'll see local agencies. For most
 
 They should show you real results with real numbers, including the ones that didn't work. Ask for case studies with spend, cost per result and the time period. Be wary of screenshots with no dates and "300% growth" claims with no spend attached.
 
-On my [results page](/results) I publish portfolio totals: {{accounts}} ad accounts, {{spend}} (~{{spendUsd}}) spend managed, and {{leads}} leads and conversions. One education client, for example, got 3,068 leads at ₹35 (~$0.42) each. I also publish campaigns I've had to stop.
+On my [results page](/results) I publish portfolio totals: {{accounts}} ad accounts, {{spend}} (~{{spendUsd}}) spend managed, and {{leads}} leads and conversions. One education client, for example, got {{eduLeads}} leads at {{eduCpl}} (~{{eduCplUsd}}) each. I also publish campaigns I've had to stop.
 
 Also ask them to describe an account they'd turn down, and why. Someone who says yes to everything is selling, not diagnosing.
 

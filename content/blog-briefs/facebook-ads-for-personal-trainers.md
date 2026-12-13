@@ -11,7 +11,7 @@
 | Primary keyword | facebook ads for personal trainers |
 | Secondary keywords | facebook ads for gyms (90) · facebook ads for fitness studios · instagram ads for personal trainers · fitness facebook ads |
 | Gate 1, demand | Google Keyword Planner, 21 Nov 2026, US+UK+AU+SG+UAE combined avg. monthly searches: "facebook ads for personal trainers" **210**, "facebook ads for gyms" 90 (cluster ~300). |
-| Gate 5, new information | Aditya hasn't run a gym or trainer and says so; he uses his video-first lead campaigns (career institute 3,068 leads at ₹35; farm stay 1,442 leads at ₹45 with creator-led video) and his clinic campaigns under Meta's health rules. |
+| Gate 5, new information | Aditya hasn't run a gym or trainer and says so; he uses his video-first lead campaigns (career institute {{eduLeads}} leads at {{eduCpl}}; farm stay 1,442 leads at ₹45 with creator-led video) and his clinic campaigns under Meta's health rules. |
 
 ## What's different about this industry (gate 7 — use as the 'What's different' section)
 
@@ -25,7 +25,7 @@ Follow the standard `guide` outline in `content/blog-briefs/README.md`.
 
 ## Proof and sources (only these figures)
 
-- Transferable: career institute video-first lead ads, 3,068 leads at ₹35 (~$0.42).
+- Transferable: career institute video-first lead ads, {{eduLeads}} leads at {{eduCpl}} (~{{eduCplUsd}}).
 - Transferable: farm stay creator-led video lead ads, 1,442 leads at ₹45 (~$0.54).
 - Transferable: skin clinic 78% more walk-ins, 5.0x ROAS (homepage) — health-category ads done within the rules.
 - Say plainly: no gym or trainer on /results.

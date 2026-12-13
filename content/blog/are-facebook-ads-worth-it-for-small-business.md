@@ -43,7 +43,7 @@ Here is what's on my [results page](/results). Across {{accounts}} ad accounts I
 
 A few individual campaigns, each one campaign and not a whole account:
 
-- **Career institute:** 3,068 leads at ₹35 each, on ₹1.07L of spend.
+- **Career institute:** {{eduLeads}} leads at {{eduCpl}} each, on {{eduSpend}} of spend.
 - **Family entertainment centre:** conversations at ₹18 each, reaching 37.8L people.
 - **Skin clinic, Jaipur:** 78% more walk-ins at 5.0× ROAS over 90 days, on ₹8L+ of spend.
 

@@ -25,7 +25,7 @@ Follow the standard `guide` outline in `content/blog-briefs/README.md`.
 
 ## Proof and sources (only these figures)
 
-- Career institute: video-first lead ads with creative per course: 3,068 leads at ₹35 (~$0.42).
+- Career institute: video-first lead ads with creative per course: {{eduLeads}} leads at {{eduCpl}} (~{{eduCplUsd}}).
 - Boutique retreat: instant-form booking ads: 142 leads at ₹25 (~$0.30), CTR 3.61%.
 - Rooftop lounge: reservation instant forms: 382 leads at ₹38; restaurant party bookings: 301 leads at ₹77; wedding resort: 562 leads at ₹138.
 - Failures (/results cuts): venue on a Sales objective at ₹21,691 per lead → rebuilt as instant form at ₹45; nightlife venue at ₹2,264 per lead because form leads were never called back.

@@ -45,7 +45,7 @@ That last point is worth saying plainly, because it's where overseas buyers get 
 
 ## What proof can you check?
 
-The numbers on my [results page](/results) are the ones I use. I've managed {{accounts}} ad accounts and {{spend}} (about {{spendUsd}}) in ad spend, with {{leads}} leads and conversions across them. For Meta alone it's {{metaSpend}} (about {{metaSpendUsd}}). One hair-transplant clinic's cost per chat fell from ₹93 to ₹33 (about $1.11 to $0.39), and a career institute got 3,068 leads at ₹35 (about $0.42) each. The clinic side is written up in [how I run Facebook ads for clinics](/blog/clinic-facebook-ads). Two of my longer engagements are from before 2023 and come from my own records, which the page says.
+The numbers on my [results page](/results) are the ones I use. I've managed {{accounts}} ad accounts and {{spend}} (about {{spendUsd}}) in ad spend, with {{leads}} leads and conversions across them. For Meta alone it's {{metaSpend}} (about {{metaSpendUsd}}). One hair-transplant clinic's cost per chat fell from ₹93 to ₹33 (about $1.11 to $0.39), and a career institute got {{eduLeads}} leads at {{eduCpl}} (about {{eduCplUsd}}) each. The clinic side is written up in [how I run Facebook ads for clinics](/blog/clinic-facebook-ads). Two of my longer engagements are from before 2023 and come from my own records, which the page says.
 
 Two of my Google Ads projects have been for overseas clients, one in Ontario and one in the UK, and both came through a third party. I'm now looking for clients directly. I'd rather say that than pretend I have a long list of US logos. For the Google side of this decision, see [hiring a Google Ads specialist or an agency](/blog/google-ads-expert-vs-agency).
 

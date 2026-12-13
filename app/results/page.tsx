@@ -133,10 +133,10 @@ const cases = [
     struggle: "Admission enquiries flat, cost per lead climbing every intake.",
     action: "Video-first lead ads with creative rotation across MBA + hospitality courses.",
     metrics: [
-      { k: "Leads", v: "3,068", highlight: true },
-      { k: "Cost / lead", v: "₹35", highlight: true },
-      { k: "Reach", v: "17.3L" },
-      { k: "Spend", v: "₹1.07L" },
+      { k: "Leads", v: stats.eduLeads, highlight: true },
+      { k: "Cost / lead", v: stats.eduCpl, highlight: true },
+      { k: "Reach", v: stats.eduReach },
+      { k: "Spend", v: stats.eduSpend },
     ],
   },
   {

@@ -21,7 +21,7 @@ A good fit is a business with a real offer that's willing to look at what happen
 
 These are single campaigns from accounts I ran. They ran in India, where Meta's auction is much cheaper than in the US, UK or UAE, so look at the before-and-after and the method rather than the rupee amounts.
 
-### Education: 3,068 admission leads at ₹35 (~$0.42) each
+### Education: {{eduLeads}} admission leads at {{eduCpl}} (~{{eduCplUsd}}) each
 
 A career institute's enquiries were flat and cost per lead was rising every intake. I moved them to video-first lead ads on broad targeting and rotated creative across two course lines. What this shows: strong creative plus room for Meta to learn beats narrow interest targeting.
 

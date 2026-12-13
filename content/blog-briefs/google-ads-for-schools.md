@@ -27,7 +27,7 @@ Follow the standard `guide` outline in `content/blog-briefs/README.md`.
 ## Proof and sources (only these figures)
 
 - Education client, Google call campaign: ₹4.79L (~$5,700) spent for 157 conversions at ₹3,043 (~$36) each. Max Clicks bidding on broad course keywords with no negative list. (/results 'cuts')
-- Transferable, Meta: career institute 3,068 leads at ₹35 with course-specific creative (show the contrast, label as Meta).
+- Transferable, Meta: career institute {{eduLeads}} leads at {{eduCpl}} with course-specific creative (show the contrast, label as Meta).
 - Indian figures: always add the ~$ equivalent and say costs differ in the reader's market.
 
 ## FAQ (real questions; answer each in 1–3 standalone sentences)

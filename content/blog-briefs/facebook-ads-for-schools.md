@@ -6,7 +6,7 @@
 | Platform | Meta |
 | URL slug | `/blog/facebook-ads-for-schools` |
 | Meta title | Facebook Ads for Schools: Get More Admission Enquiries |
-| Meta description | Facebook ads for schools and colleges that bring admission enquiries parents follow up on. The setup behind 3,068 leads at ₹35, and what to avoid. |
+| Meta description | Facebook ads for schools and colleges that bring admission enquiries parents follow up on. The setup behind {{eduLeads}} leads at {{eduCpl}}, and what to avoid. |
 | Search volume | Keyword Planner (20 Nov 2026, US+UK+AU+SG+UAE avg. monthly searches): "facebook ads for schools" **260** |
 | H1 | Facebook Ads for Schools and Colleges: How to Fill Admissions |
 | Primary keyword | facebook ads for schools |
@@ -15,7 +15,7 @@
 | Reader | Private schools, colleges, coaching and training institutes in the US, UK, UAE, Australia, Singapore (UAE private schools especially). |
 | Gate 1, demand | **ATP (20 Nov):** "facebook ads for schools" **210/mo** US; "facebook ads for school admission", "facebook ads for private schools", "how to run facebook ads for school", "facebook ads agency for schools". (Seen earlier on 18 Nov in the "facebook ads agency" report too.) |
 | Gate 4, proof | Career institute on /results (Meta). |
-| Gate 5, new information | Real admissions campaign: video-first lead ads with creative rotated per course, 3,068 leads at ₹35, and how intakes change the plan, versus the generic tips in current results. |
+| Gate 5, new information | Real admissions campaign: video-first lead ads with creative rotated per course, {{eduLeads}} leads at {{eduCpl}}, and how intakes change the plan, versus the generic tips in current results. |
 | Featured-snippet target | "How do you run Facebook ads for school admissions?" 5-step numbered list. |
 | Length | ~1,000 words |
 
@@ -39,7 +39,7 @@
 
 ## Proof points (only these)
 
-- Career institute (Meta): admission enquiries flat and cost per lead climbing every intake → video-first lead ads with creative rotation across MBA and hospitality courses: 3,068 leads at ₹35 (~$0.42), 17.3L (1.73M) reach, ₹1.07L (~$1,282) spend.
+- Career institute (Meta): admission enquiries flat and cost per lead climbing every intake → video-first lead ads with creative rotation across MBA and hospitality courses: {{eduLeads}} leads at {{eduCpl}} (~{{eduCplUsd}}), {{eduReach}} ({{eduReachM}}) reach, {{eduSpend}} (~{{eduSpendUsd}}) spend.
 - Indian prices caveat.
 
 ## Internal links

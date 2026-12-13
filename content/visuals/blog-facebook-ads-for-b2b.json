@@ -8,8 +8,8 @@
   ],
   "side": {
     "kind": "stat",
-    "value": "₹35",
-    "label": "per lead (~$0.42)",
-    "note": "Career institute (B2C education): 3,068 leads from video-first lead ads"
+    "value": "{{eduCpl}}",
+    "label": "per lead (~{{eduCplUsd}})",
+    "note": "Career institute (B2C education): {{eduLeads}} leads from video-first lead ads"
   }
 }
