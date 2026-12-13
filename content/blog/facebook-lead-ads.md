@@ -14,7 +14,7 @@ That gap between a lead and a conversation is what this guide is about. I run Me
 
 ## Do Facebook lead ads work for a small business?
 
-Yes, for businesses that sell through a conversation: a booking, a quote, a consultation, a viewing, a table. Clinics are a good example, and I cover their forms in [lead ads for dentists and clinics](/blog/clinic-facebook-ads). Facebook lead ads, also called instant form ads, keep people inside Facebook or Instagram, so they convert more easily than a website visit. They work badly when nobody follows up quickly, because the person filled the form on impulse and moves on within hours.
+Yes, for businesses that sell through a conversation: a booking, a quote, a consultation, a viewing, a table. Clinics are a good example, and I cover their forms in [lead ads for dentists and clinics](/blog/clinic-facebook-ads). Facebook lead ads, also called instant form ads, keep people inside Facebook or Instagram, so they convert more easily than a website visit. They work badly when nobody follows up quickly, because the person filled the form on impulse and moves on within hours. If you're still deciding whether to advertise on Facebook at all, start with [whether Facebook ads are worth it for your business](/blog/are-facebook-ads-worth-it-for-small-business).
 
 ## What's different about lead ads
 
