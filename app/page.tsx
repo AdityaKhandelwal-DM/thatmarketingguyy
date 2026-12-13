@@ -128,8 +128,8 @@ const work: { tag: string; big: string; label: string; detail: string; chips: st
   },
   {
     tag: "Education · Admissions",
-    big: "2,766",
-    label: "Admission leads at ₹34 each",
+    big: "3,068",
+    label: "Admission leads at ₹35 each",
     detail: "Enquiries were flat and cost per lead climbed every intake. Video-first lead ads with creative rotation across courses.",
     chips: ["Lead ads", "Video creative", "Testing"],
   },

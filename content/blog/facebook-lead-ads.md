@@ -89,7 +89,7 @@ These are examples to adapt, not real client ads.
 
 Judge a lead campaign by cost per lead, then by how many of those leads you reached and how many bought. These are my own Indian campaigns, shown to illustrate what different set-ups produced. They are not what you will pay abroad.
 
-- **Career institute:** video-first lead ads with creative made per course. 2,766 leads at ₹34 (about $0.40) each, on ₹93K (about $1,100) of spend.
+- **Career institute:** video-first lead ads with creative made per course. 3,068 leads at ₹35 (about $0.42) each, on ₹1.07L (about $1,300) of spend.
 - **Boutique retreat:** instant-form booking ads with tight location and interest layers. 142 leads at ₹25 (about $0.30) each, with a 3.61% click-through rate.
 - **Rooftop lounge:** instant-form reservation ads. 382 leads at ₹38 (about $0.45) each.
 - **Restaurant party bookings:** instant-form enquiries built per outlet. 301 leads at ₹77 (about $0.92) each.

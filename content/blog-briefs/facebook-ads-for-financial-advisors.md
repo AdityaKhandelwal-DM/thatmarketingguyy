@@ -25,7 +25,7 @@ Standard `guide` outline. Must include `## Do Facebook ads work for financial ad
 
 ## Proof and sources (only these figures)
 
-- Career institute (/results): broad targeting + video creative, 2,766 leads at ₹34 (~$0.41) — transferable lesson for restricted targeting; label.
+- Career institute (/results): broad targeting + video creative, 3,068 leads at ₹35 (~$0.42) — transferable lesson for restricted targeting; label.
 - Hair clinic (/results): ₹93 → ₹33 per chat by tuning creative for intent — lesson on quality over volume.
 - Say plainly: no financial services account on /results.
 - Official: Meta special ad categories help https://www.facebook.com/business/help/298000447747885 ; Meta Advertising Standards https://transparency.meta.com/policies/ad-standards/

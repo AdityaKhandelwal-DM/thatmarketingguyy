@@ -12,7 +12,7 @@ const TABS = [
       {
         name: "Career institute",
         did: "Video lead ads, creative rotated across courses every intake.",
-        m: [["Leads", "2,766"], ["Cost per lead", "₹34"], ["Ad spend", "₹93K"]],
+        m: [["Leads", "3,068"], ["Cost per lead", "₹35"], ["Ad spend", "₹1.07L"]],
       },
       {
         name: "Farm stay and event venue",

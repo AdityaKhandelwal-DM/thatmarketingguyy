@@ -28,7 +28,7 @@ Across the {{accounts}} accounts I've managed, total ad spend is {{spend}} (abou
 
 Here are some Facebook and Instagram campaigns from it. Each is one campaign, not a whole account:
 
-- **Career institute:** 2,766 leads at ₹34 each (about $0.40), on ₹93K of spend.
+- **Career institute:** 3,068 leads at ₹35 each (about $0.42), on ₹1.07L of spend.
 - **Rooftop lounge:** 382 leads at ₹38 each (about $0.45), on ₹15K of spend.
 - **Farm stay:** 1,442 leads at ₹45 each (about $0.54).
 - **Wedding resort:** 562 leads at ₹138 each (about $1.64), on ₹78K of spend.

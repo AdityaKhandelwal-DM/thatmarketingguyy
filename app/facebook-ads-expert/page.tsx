@@ -122,7 +122,7 @@ export default function FacebookAdsExpertPage() {
         { title: "Restaurants, cafés and lounges", desc: "Table reservations, party bookings and local awareness, run through instant forms and WhatsApp ads." },
         { title: "D2C and ecommerce brands", desc: "Catalogue ads, lookalikes and ROAS recovery for online brands, from home textiles to block-print labels." },
         { title: "Hotels, resorts and farm stays", desc: "Booking and wedding enquiries, with off-season offers so weekdays don't sit empty." },
-        { title: "Education and training", desc: "Admission leads for institutes: 2,766 leads at ₹34 (about $0.41) each for one career institute." },
+        { title: "Education and training", desc: "Admission leads for institutes: 3,068 leads at ₹35 (about $0.42) each for one career institute." },
         { title: "Real estate and local services", desc: "Lead forms for property and service businesses that need qualified calls, not just clicks." },
       ]}
       services={services}
@@ -131,9 +131,9 @@ export default function FacebookAdsExpertPage() {
           name: "Career institute: admission leads",
           what: "Video-first lead ads with creative rotation across two course lines.",
           metrics: [
-            { k: "Leads", v: "2,766", highlight: true },
-            { k: "Cost / lead", v: "₹34", sub: "≈ $0.41", highlight: true },
-            { k: "Spend", v: "₹93K", sub: "≈ $1.1K" },
+            { k: "Leads", v: "3,068", highlight: true },
+            { k: "Cost / lead", v: "₹35", sub: "≈ $0.42", highlight: true },
+            { k: "Spend", v: "₹1.07L", sub: "≈ $1.3K" },
           ],
         },
         {

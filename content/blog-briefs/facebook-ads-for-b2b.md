@@ -25,7 +25,7 @@ Follow the standard `guide` outline. Must include `## Do Facebook ads work for B
 
 ## Proof and sources (only these figures)
 
-- Career institute (/results): video-first lead ads, 2,766 leads at ₹34 (~$0.41) — transferable lesson on creative doing the targeting; label as B2C education.
+- Career institute (/results): video-first lead ads, 3,068 leads at ₹35 (~$0.42) — transferable lesson on creative doing the targeting; label as B2C education.
 - Venue objective fix (from /blog/why-are-my-facebook-ads-not-working): cost per lead ₹21,691 → ₹45 after switching objective — lesson: ask Meta for the right result.
 - Say plainly: most of Aditya's accounts are B2C and local; B2B numbers vary widely.
 - Official: Meta lead ads help — link https://www.facebook.com/business/ads/lead-ads (check it loads; otherwise Meta Business Help Centre).

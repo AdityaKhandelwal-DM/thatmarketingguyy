@@ -34,7 +34,7 @@ Follow the standard `guide` outline in `content/blog-briefs/README.md`.
 ## Proof and sources (only these figures)
 
 - Own Google failure: Education call campaign ₹4.79L (~$5,743) for 157 conversions at ₹3,043 (~$36) each; Max Clicks bidding on broad course keywords with no negative list.
-- Contrast (own, Meta, transferable): Career institute, video-first lead ads across MBA + hospitality courses: 2,766 leads at ₹34 (~$0.41), 16.4L reach, ₹93K spend. Label it as Meta, link the Meta schools guide.
+- Contrast (own, Meta, transferable): Career institute, video-first lead ads across MBA + hospitality courses: 3,068 leads at ₹35 (~$0.42), 17.3L reach, ₹1.07L spend. Label it as Meta, link the Meta schools guide.
 - Indian costs; say they differ abroad.
 - Indian figures: always add the ~$ equivalent and say costs differ in the reader's market.
 

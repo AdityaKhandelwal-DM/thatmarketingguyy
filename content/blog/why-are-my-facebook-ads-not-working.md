@@ -74,7 +74,7 @@ Owners usually skip this step and go straight to changing the audience. That's l
 
 **What I check:** stacked interests ("yoga AND organic food AND 30 to 45 AND…"), tiny locations and overlapping ad sets competing for the same people.
 
-**From my accounts:** my best lead campaign, 2,766 leads at ₹34 (~$0.41) each for a career institute, ran on broad targeting with strong video creative. The algorithm is better at finding your buyer than an interest stack is, as long as the creative tells it who the ad is for.
+**From my accounts:** my best lead campaign, 3,068 leads at ₹35 (~$0.42) each for a career institute, ran on broad targeting with strong video creative. The algorithm is better at finding your buyer than an interest stack is, as long as the creative tells it who the ad is for.
 
 ### 6. Results are being judged in the wrong window
 

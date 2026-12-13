@@ -55,7 +55,7 @@ That's why the calculator puts cost per customer in the big box. It's the number
 - **Lead to qualified:** the ad is attracting the wrong people, often because the offer is too broad or too cheap to filter anyone out.
 - **Qualified to customer:** follow-up. Leads go cold by the hour. In one nightlife venue account, the bigger problem than a high cost per lead was that nobody called the forms back; moving to WhatsApp conversation ads put enquiries where staff already replied.
 
-When it works, it works at scale. For a career institute, video lead ads produced 2,766 leads at ₹34 (about $0.41) each, on broad targeting with strong creative. It's on my [results page](/results).
+When it works, it works at scale. For a career institute, video lead ads produced 3,068 leads at ₹35 (about $0.42) each, on broad targeting with strong creative. It's on my [results page](/results).
 
 ## Common lead generation mistakes
 
@@ -118,7 +118,7 @@ Even a weekly manual upload changes what the algorithms optimise for.
 
 ## How I use this in client accounts
 
-Lead quality complaints usually turn out to be follow-up problems. In one nightlife venue account the cost per lead was high, but the bigger problem was that nobody called the forms back. Moving to WhatsApp conversation ads put enquiries where staff already replied. When the funnel works, it scales: a career institute's video lead ads produced 2,766 leads at ₹34 (about $0.41) each. Both are on my [results page](/results).
+Lead quality complaints usually turn out to be follow-up problems. In one nightlife venue account the cost per lead was high, but the bigger problem was that nobody called the forms back. Moving to WhatsApp conversation ads put enquiries where staff already replied. When the funnel works, it scales: a career institute's video lead ads produced 3,068 leads at ₹35 (about $0.42) each. Both are on my [results page](/results).
 
 ## Frequently asked questions
 

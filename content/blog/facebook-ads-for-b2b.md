@@ -43,7 +43,7 @@ Good B2B offers share one trait: they cost the buyer little and show them you kn
 
 Write the role and the company size into the first two lines of the ad. It reads as exclusion, and that's the point. The wrong person scrolls past for free, and the right person stops.
 
-My best lead campaign shows why creative can do the targeting. It was a career institute in Jaipur, B2C education and not B2B, but the lesson transfers. It ran video-first lead ads on broad targeting, with creative made for each course, and produced 2,766 leads at ₹34 (about $0.41) each. The video told people who it was for, and Meta found them. In B2B, the same job falls to your first line and your first three seconds.
+My best lead campaign shows why creative can do the targeting. It was a career institute in Jaipur, B2C education and not B2B, but the lesson transfers. It ran video-first lead ads on broad targeting, with creative made for each course, and produced 3,068 leads at ₹35 (about $0.42) each. The video told people who it was for, and Meta found them. In B2B, the same job falls to your first line and your first three seconds.
 
 ## Lead forms that filter (higher intent, qualifying questions)
 
