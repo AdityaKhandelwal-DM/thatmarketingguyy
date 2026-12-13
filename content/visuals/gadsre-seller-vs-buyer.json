@@ -1,0 +1,19 @@
+{
+  "type": "compare",
+  "eyebrow": "Two searchers",
+  "title": "Seller campaign vs buyer campaign",
+  "highlight": "Seller",
+  "platforms": ["google-ads"],
+  "left": {
+    "name": "Seller campaign",
+    "rows": [["Searches", "Home valuation, sell my house"], ["Offer", "Free appraisal"], ["Page", "Short valuation form"], ["Worth to you", "A listing"]],
+    "verdict": "Fewer leads, each worth far more",
+    "good": true
+  },
+  "right": {
+    "name": "Buyer campaign",
+    "rows": [["Searches", "Property type + area"], ["Offer", "Viewing or listing alerts"], ["Page", "Listings for that area"], ["Worth to you", "A sale, later"]],
+    "verdict": "More leads, slower to pay"
+  },
+  "takeaway": "Start with sellers. Add buyers once appointments are tracked."
+}

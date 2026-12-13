@@ -61,6 +61,8 @@ These are examples to adapt, not real client ads:
 
 Seller ads usually bring fewer leads than buyer ads, but each seller is worth far more to an agent.
 
+Sellers also search Google for a valuation, and those searches suit a different setup. I cover it in [Google Ads for real estate](/blog/google-ads-for-real-estate).
+
 ## Frequently asked questions
 
 ### Do Facebook ads work for realtors?
