@@ -3,12 +3,15 @@ import { HUB, TOOLS } from "@/lib/tools";
 import { MetaLogo, GoogleAdsLogo } from "@/components/ui/BrandLogos";
 import { ToolCard, ToolsShell, faqLd, hubListLd, loadToolContent } from "@/components/tools/ToolsLayout";
 
+// Setting openGraph here replaces the root layout's, so the share image is repeated.
+const OG_IMAGE = { url: "/images/og-card.png", width: 1200, height: 630 };
+
 export const metadata: Metadata = {
   title: { absolute: HUB.metaTitle },
   description: HUB.description,
   alternates: { canonical: HUB.path },
-  openGraph: { title: HUB.metaTitle, description: HUB.description, url: HUB.path, type: "website" },
-  twitter: { card: "summary_large_image", title: HUB.metaTitle, description: HUB.description },
+  openGraph: { title: HUB.metaTitle, description: HUB.description, url: HUB.path, type: "website", images: [OG_IMAGE] },
+  twitter: { card: "summary_large_image", title: HUB.metaTitle, description: HUB.description, images: [OG_IMAGE.url] },
 };
 
 const GROUPS = ["Profit & ROAS", "Ad metrics", "Google Ads & tracking", "Social & local"] as const;

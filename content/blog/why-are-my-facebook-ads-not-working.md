@@ -58,7 +58,7 @@ Owners usually skip this step and go straight to changing the audience. That's l
 
 **What I check:** the ad and the landing page together. Is there a reason to act this week: a price, a slot, a package, a first-visit offer? People don't respond to logos.
 
-**From my accounts:** a D2C skincare serum launch sat at 0.11× ROAS. The targeting was fine. The offer wasn't, so I paused it at ₹4.7K (~$56) and we rebuilt the funnel before spending more. Stopping early is part of the job.
+**From my accounts:** a D2C skincare serum launch sat at 0.11× ROAS. The targeting was fine. The offer wasn't, so I paused it at ₹4.7K (~$56) and we rebuilt the funnel before spending more. Stopping early is part of the job. For a clinic, a concrete offer looks like the ones in my guide to [new-patient offers for chiropractors](/blog/facebook-ads-for-chiropractors).
 
 ### 4. The creative is tired and nobody noticed
 
@@ -66,7 +66,7 @@ Owners usually skip this step and go straight to changing the audience. That's l
 
 **What I check:** the Frequency column for the last 7 and 30 days, against cost per result over the same window. When frequency climbs past about 3 and results fall, the same people are seeing the same ad again and again.
 
-**From my accounts:** for a farmhouse event venue I run one scaled WhatsApp campaign and refresh the creative the moment it fatigues. It holds at ₹6.36 (~$0.08) per conversation because it never gets the chance to go stale.
+**From my accounts:** for a farmhouse event venue (more in my [playbook for event and ticket ads](/blog/facebook-ads-for-events)) I run one scaled WhatsApp campaign and refresh the creative the moment it fatigues. It holds at ₹6.36 (~$0.08) per conversation because it never gets the chance to go stale.
 
 ### 5. The audience is too narrow for Meta to learn
 
@@ -96,7 +96,7 @@ Owners usually skip this step and go straight to changing the audience. That's l
 
 **What it looks like:** a reasonable cost per lead in Ads Manager and a sales team that says "the leads are rubbish".
 
-**What I check:** how long it takes for a lead to get a reply, who receives the notification, and how many leads were never contacted at all. Leads go cold by the hour.
+**What I check:** how long it takes for a lead to get a reply, who receives the notification, and how many leads were never contacted at all. Leads go cold by the hour. If you sell to other businesses, the filter belongs in the form itself, which I cover in [how to qualify B2B leads on Facebook](/blog/facebook-ads-for-b2b).
 
 **From my accounts:** a nightlife venue was paying ₹2,264 (~$27) per lead, which is poor, but the deeper problem was that nobody called the forms back. We moved to conversation ads so enquiries landed in the WhatsApp inbox where staff already replied. For a family entertainment centre, always-on WhatsApp ads now run at ₹18 (~$0.22) per conversation for the same reason.
 

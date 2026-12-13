@@ -66,7 +66,7 @@ For a hypothetical example: if a new customer is worth $300 to you and one in fi
 
 ## Working with an expert across time zones
 
-I'm based in India and work remotely with owners overseas. Day-to-day runs over WhatsApp and email, reporting comes on a set schedule, and urgent changes are flagged straight away. Ad accounts don't need a call every day, so the time gap matters less than people expect.
+I'm based in India and work remotely with owners overseas. Day-to-day runs over WhatsApp and email, reporting comes on a set schedule, and urgent changes are flagged straight away. Ad accounts don't need a call every day, so the time gap matters less than people expect. I explain how reports, access and call windows work in [hiring a Facebook ads expert in India](/blog/hire-facebook-ads-expert-india).
 
 You own the ad account and I'm given access. If we part ways, your campaigns and conversion data stay with you.
 

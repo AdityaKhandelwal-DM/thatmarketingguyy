@@ -5,6 +5,9 @@ import { HUB, TOOLS, getTool, toolPath } from "@/lib/tools";
 import { ToolWidget } from "@/components/tools/calculators";
 import { PlatformMarks, ToolCard, ToolsShell, faqLd, loadToolContent, toolAppLd } from "@/components/tools/ToolsLayout";
 
+// Setting openGraph here replaces the root layout's, so the share image is repeated.
+const OG_IMAGE = { url: "/images/og-card.png", width: 1200, height: 630 };
+
 export const dynamicParams = false;
 export function generateStaticParams() {
   return TOOLS.map((t) => ({ slug: t.slug }));
@@ -17,8 +20,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: { absolute: t.metaTitle },
     description: t.description,
     alternates: { canonical: toolPath(t.slug) },
-    openGraph: { title: t.metaTitle, description: t.description, url: toolPath(t.slug), type: "website" },
-    twitter: { card: "summary_large_image", title: t.metaTitle, description: t.description },
+    openGraph: { title: t.metaTitle, description: t.description, url: toolPath(t.slug), type: "website", images: [OG_IMAGE] },
+    twitter: { card: "summary_large_image", title: t.metaTitle, description: t.description, images: [OG_IMAGE.url] },
   };
 }
 

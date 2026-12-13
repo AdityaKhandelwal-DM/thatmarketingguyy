@@ -63,7 +63,7 @@ If you do hire, ask for three things in writing:
 2. A report on a fixed schedule showing cost per lead or sale.
 3. Plain answers about what changed and why.
 
-Working remotely from India isn't a barrier here. I run things over email and WhatsApp across time zones, you keep full account ownership, and you get written reports. If you want to know more, see what it means to [hire a Facebook ads expert](/facebook-ads-expert).
+[Working remotely from India](/blog/hire-facebook-ads-expert-india) isn't a barrier here. I run things over email and WhatsApp across time zones, you keep full account ownership, and you get written reports. If you want to know more, see what it means to [hire a Facebook ads expert](/facebook-ads-expert).
 
 ## My honest answer
 

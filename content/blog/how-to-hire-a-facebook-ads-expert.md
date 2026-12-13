@@ -2,6 +2,7 @@
 title: How to Hire a Facebook Ads Expert: 10 Questions to Ask Before You Pay Anyone
 description: How to hire a Facebook ads expert without wasting money: what they do, what to ask, who owns the account, and what to expect in 90 days.
 date: 2026-10-01
+updated: 2026-12-13
 keyword: hire facebook ads expert
 image: blog-how-to-hire-a-facebook-ads-expert
 ---
@@ -30,7 +31,7 @@ Also ask them to describe an account they'd turn down, and why. Someone who says
 
 ## Who should own my ad account?
 
-You should. The ad account and the Business Manager must sit under your business, with the expert added as a partner or admin. If an agency creates the account under their own Business Manager, they can lock you out of your own campaign history, pixel data and audiences if you part ways. If you're already stuck there, read [Facebook ads agency not delivering results? What to do next](/blog/facebook-ads-agency-not-delivering-results).
+You should. The ad account and the business portfolio (Meta's new name for Business Manager) must sit under your business, with the expert added as a [partner](https://www.facebook.com/business/help/1717412048538897) or admin. If an agency creates the account under their own business portfolio, they can lock you out of your own campaign history, pixel data and audiences if you part ways. If you're already stuck there, read [Facebook ads agency not delivering results? What to do next](/blog/facebook-ads-agency-not-delivering-results).
 
 This is the single most important question for an overseas owner, because it's harder to chase someone across time zones. I always work inside the client's own account, so you can see every rupee or dollar of spend and revoke my access any time.
 
@@ -49,7 +50,7 @@ What I can point to are results on the site: a skin clinic owner in Jaipur saw 7
 ## 10 questions to ask before you pay anyone
 
 1. Which businesses like mine have you run ads for, and what were the numbers?
-2. Will my ad account stay in my name and Business Manager?
+2. Will my ad account stay in my name and my business portfolio?
 3. What will I get in each report, and how often?
 4. How do we communicate, and what are your working hours in my time zone?
 5. What is your fee, and is ad spend billed separately?

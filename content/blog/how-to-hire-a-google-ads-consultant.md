@@ -51,7 +51,7 @@ It depends on your industry, your country and what counts as a lead, so be wary 
 What I can give you is real data from my own accounts, in India, where clicks cost far less than in the US, UK or UAE. Expect higher costs in your market. The structure carries over, the prices don't.
 
 - A restaurant's Google Business Profile search ads got 3,857 actions at ₹2.68 (about $0.03) each.
-- A hotel's campaign got 1,170 actions at ₹9.87 (about $0.12) each.
+- A hotel's campaign got 1,170 actions at ₹9.87 (about $0.12) each. The full setup is in my guide to [running Google Ads for a hotel](/blog/google-ads-for-hotels).
 - A physio clinic's YouTube campaign cost ₹4.47 (about $0.05) per conversion and returned 18.6×.
 
 The better approach is to work out your own number. As a hypothetical example: if a new customer is worth $400 to you and one in five enquiries becomes a customer, then you can afford to pay up to $80 for an enquiry before you lose money. Your figures will differ, but the sum is the same. I use it to set a [daily Google Ads budget](/blog/google-ads-cost-per-day) too.

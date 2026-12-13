@@ -3,7 +3,7 @@ title: Google Ads Cost: How Much Should You Spend Per Day?
 metaTitle: "Google Ads Cost & Pricing 2026: Per Click, Day, Month"
 description: Google Ads pricing explained: how much Google Ads cost per click, per day and per month for a small business, and if $10 or $20 a day is enough.
 date: 2026-11-01
-updated: 2026-12-11
+updated: 2026-12-13
 keyword: google ads cost
 image: blog-google-ads-cost-per-day
 ---
@@ -71,7 +71,7 @@ Multiply the second by the third and you have a test budget. Run it for a few we
 These come from Indian accounts, where clicks are far cheaper than in the US, UK, UAE, Australia or Singapore. Don't expect these prices in your market. They show what's possible when the setup is right:
 
 - A restaurant's Google Business Profile ads: 3,857 actions at ₹2.68 (about $0.03) each, on ₹10K of spend.
-- A hotel campaign tuned for calls and directions: 1,170 actions at ₹9.87 each, on ₹12K.
+- A hotel campaign tuned for calls and directions: 1,170 actions at ₹9.87 each, on ₹12K. I break down that setup in [Google Ads for hotels](/blog/google-ads-for-hotels).
 - A dry fruit retailer's store-visit ads: 4,050 store actions at ₹25.62 each, on ₹1.04L.
 
 ## What a wrong budget costs
@@ -105,6 +105,10 @@ No. Google charges no setup fee and has no minimum budget, and you can pause at 
 ### Is Google Ads pricing the same in every country?
 
 No. Each country runs its own auctions, so the same search can cost several times more in the US, UK or Australia than in India. Check Keyword Planner with your own country selected before you set a budget.
+
+### How many clicks per day will I get from Google Ads?
+
+Divide your daily budget by your average cost per click. As a hypothetical example, $20 a day at $2 a click is about 10 clicks a day; at $5 a click it is about four. Keyword Planner's "top of page bid" range for your own searches and country gives you the cost per click to plug in before you spend anything.
 
 ## How I'd start if you hired me
 
