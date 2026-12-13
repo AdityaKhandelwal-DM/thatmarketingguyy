@@ -64,7 +64,7 @@ Eligibility has three layers: Google offers the programme in your country, your 
 What I can say in general:
 
 - **Google Guaranteed** is the badge for many home and local trades. Google checks the business, and in some cases the staff, and may offer a guarantee to customers who are unhappy with the work. Read the current terms, because the cover has limits.
-- **Google Screened** is the badge for professional services such as law, financial planning and real estate, where Google screens the business or professional instead. My guide to [Google Ads for small law firms](/blog/google-ads-for-law-firms) shows how the Search side fits next to it.
+- **Google Screened** is the badge for professional services such as law, financial planning and real estate, where Google screens the business or professional instead. My guides to [Google Ads for small law firms](/blog/google-ads-for-law-firms) and [Google Ads for real estate agents](/blog/google-ads-for-real-estate) show how the Search side fits next to it.
 - Checks usually cover licences, insurance and background checks where the law or the category requires them. Expect paperwork, and expect it to take time.
 
 If you can't get approved in your category, regular Search ads are the way in, and a strong Business Profile does the rest. I weigh the two in [Google Ads vs SEO for a small business](/blog/google-ads-vs-seo).
