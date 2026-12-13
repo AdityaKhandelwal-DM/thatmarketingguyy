@@ -10,7 +10,7 @@ image: blog-google-ads-for-local-business
 
 A local shop doesn't need a click, it needs someone to walk through the door, and Google Ads for local business works when you set it up around that. The goal is a phone call, a "get directions" tap or a store visit, not traffic to a website nobody reads on the way to your street.
 
-Three stores of one retailer taught me this the hard way. They were spending on ads and had no idea which store the ads were filling. This guide shows how I fixed that, so you can run it yourself for a shop, a salon, a showroom or a service counter, or judge whoever you hire.
+Three stores of one retailer taught me this the hard way. They were spending on ads and had no idea which store the ads were filling. This guide shows how I fixed that, so you can run it yourself for a shop, a salon, a showroom or a service counter, or judge whoever you hire. If your team goes out to the customer instead, read my guide to [Google Ads for plumbers, HVAC and home services](/blog/google-ads-for-plumbers).
 
 The proof comes from Indian campaigns, where clicks cost far less than in the US, UK, UAE, Australia or Singapore. Take the method, not the prices.
 
@@ -81,7 +81,7 @@ Work from what a customer is worth to you. Hypothetically, say a new customer sp
 
 Run Search first because it gives you control: you choose the words, you see the searches, you cut the bad ones. Performance Max can add reach across Maps, YouTube and Display once the tracking is working.
 
-Performance Max is only as good as the goal you feed it. If the only tracked action is a form nobody fills, it will chase that. Give it calls, directions or store visits, and keep a Search campaign alongside so you still see what people typed.
+Performance Max is only as good as the goal you feed it. If the only tracked action is a form nobody fills, it will chase that. Give it calls, directions or store visits, and keep a Search campaign alongside so you still see what people typed. Service-area businesses may also qualify for [Local Services Ads](/blog/google-local-services-ads), which charge per lead rather than per click.
 
 ## Ad examples you can adapt
 
@@ -99,7 +99,7 @@ On my [results page](/results) there's a dry fruit retailer with three stores. T
 
 The result was 4,050 store actions at ₹25.62 (about $0.31) each, on ₹1.04L (about $1,250) of spend and 3.7L impressions. The split by store is what made it useful: I could see which store the ads helped and move money there, instead of guessing from one blended total.
 
-A second example, from a restaurant group: Google Business Profile ads run per outlet produced 3,857 actions at ₹2.68 (about $0.03), where the problem was showing on Maps but not getting calls. It isn't a retail store, but it's the same local, map-led setup.
+A second example, from a restaurant group: Google Business Profile ads run per outlet produced 3,857 actions at ₹2.68 (about $0.03), where the problem was showing on Maps but not getting calls. It isn't a retail store, but it's the same local, map-led setup. A single property works the same way too: my [Google Ads guide for hotels](/blog/google-ads-for-hotels) tracks calls and direction requests for one hotel.
 
 These are Indian costs. In the US, UK, UAE, Australia or Singapore a click costs more, so expect a higher cost per visit. What carries over is measuring by store and by action.
 
@@ -123,7 +123,7 @@ A local account doesn't need daily fiddling, but it does need a short weekly loo
 4. **The Business Profile.** Hours, holiday closures, phone number. One wrong closing time sends a customer to a locked door.
 5. **Budget against the calendar.** Raise it a week or two before a festival or seasonal peak, lower it in the quiet weeks.
 
-Fifteen minutes a week on this does more than any new campaign type.
+Fifteen minutes a week on this does more than any new campaign type. It's also the list I go through on a first [Google Ads consultation call](/blog/google-ads-consultation) with a store owner.
 
 ## Frequently asked questions
 

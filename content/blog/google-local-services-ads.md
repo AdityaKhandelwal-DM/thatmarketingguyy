@@ -64,10 +64,10 @@ Eligibility has three layers: Google offers the programme in your country, your 
 What I can say in general:
 
 - **Google Guaranteed** is the badge for many home and local trades. Google checks the business, and in some cases the staff, and may offer a guarantee to customers who are unhappy with the work. Read the current terms, because the cover has limits.
-- **Google Screened** is the badge for professional services such as law, financial planning and real estate, where Google screens the business or professional instead.
+- **Google Screened** is the badge for professional services such as law, financial planning and real estate, where Google screens the business or professional instead. My guides to [Google Ads for small law firms](/blog/google-ads-for-law-firms) and [Google Ads for real estate agents](/blog/google-ads-for-real-estate) show how the Search side fits next to it.
 - Checks usually cover licences, insurance and background checks where the law or the category requires them. Expect paperwork, and expect it to take time.
 
-If you can't get approved in your category, regular Search ads are the way in.
+If you can't get approved in your category, regular Search ads are the way in, and a strong Business Profile does the rest. I weigh the two in [Google Ads vs SEO for a small business](/blog/google-ads-vs-seo).
 
 ## Local Services Ads vs Google Ads: which should you use?
 
@@ -82,7 +82,7 @@ Use Local Services Ads when your trade is covered, you have reviews and can answ
 | Who qualifies | Selected trades in selected countries | Almost any business |
 | Best for | Urgent, trust-driven trades | Any service, any offer, any area |
 
-The honest gap is control. With Search I read the search terms report every week, cut the wasted searches and rewrite the ad around what people typed. With Local Services Ads there is no search terms report to read the same way, so your levers are your reviews, your response time and your budget.
+The honest gap is control. With Search I read the search terms report every week, cut the wasted searches and rewrite the ad around what people typed. With Local Services Ads there is no search terms report to read the same way, so your levers are your reviews, your response time and your budget. That weekly search terms check is also the first thing I do in a [Google Ads account consultation](/blog/google-ads-consultation).
 
 ## How to set up Local Services Ads, step by step
 

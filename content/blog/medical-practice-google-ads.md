@@ -10,13 +10,13 @@ image: blog-medical-practice-google-ads
 
 If you run a dental practice or clinic, Google Ads can fill your diary with people who are already searching for a treatment. It can also burn a month of budget on clicks that never book. I'm Aditya, a solo Google Ads and Meta Ads consultant, and clinics are among the accounts I've run.
 
-This post covers what a new patient really costs and what I'd check before spending a dollar.
+This post covers what a new patient really costs and what I'd check before spending a dollar. Those checks are also where a good [Google Ads consultation for a clinic](/blog/google-ads-consultation) should start.
 
 ## Are Google Ads worth it for a clinic?
 
 Yes, for most clinics, because Google catches people at the moment they want an appointment. Someone typing "dentist near me" or a treatment name is not browsing. They have a problem and want it fixed.
 
-That intent is why I start clinics on Google rather than Meta when budget is tight. It only works if three things are in place:
+That intent is why I start clinics on Google rather than Meta when budget is tight. Once Google is working, Meta can add patients too, as in my guide to [Facebook ads for chiropractic clinics](/blog/facebook-ads-for-chiropractors). It only works if three things are in place:
 
 1. **Tracking:** calls, form fills and direction requests are counted, so you know which clicks became enquiries.
 2. **A page that books:** a clear phone number and a short form, not a long brochure.
@@ -54,9 +54,9 @@ The negative list matters more than people think. On my results page I list an e
 
 ## Google Business Profile for doctors
 
-A Google Business Profile is the free listing that shows your clinic on Maps and in the local results, and for a clinic it is worth getting right before or alongside ads. Keep your name, address, phone number and hours identical everywhere, and choose your categories carefully.
+A Google Business Profile is the free listing that shows your clinic on Maps and in the local results, and for a clinic it is worth getting right before or alongside ads. Keep your name, address, phone number and hours identical everywhere, and choose your categories carefully. If you're deciding [whether to start with ads or SEO](/blog/google-ads-vs-seo), the profile helps either way.
 
-One skin clinic client in Jaipur combined Meta lead ads with a Google Map Pack push and saw 78% more walk-ins and 5.0× ROAS over 90 days on ₹8L+ (about $9.6K) of spend. That was one Jaipur clinic using both channels, not a promise for your city.
+One skin clinic client in Jaipur combined Meta lead ads with a Google Map Pack push and saw 78% more walk-ins and 5.0× ROAS over 90 days on ₹8L+ (about $9.6K) of spend. That was one Jaipur clinic using both channels, not a promise for your city. I break down [the Meta side of that clinic campaign](/blog/clinic-facebook-ads) separately.
 
 One caution: healthcare ads and listings have their own rules, and they differ by country and treatment. Check Google's current policy for your location before launching anything, and have your ads reviewed against it.
 
@@ -70,7 +70,7 @@ Yes, especially for emergency and high-value treatment searches, as long as call
 
 ### How much should a dental practice spend on Google Ads?
 
-Work back from what a new patient is worth in the first year and how many enquiries become bookings, then test for a few weeks before scaling.
+Work back from what a new patient is worth in the first year and how many enquiries become bookings, then test for a few weeks before scaling. I explain the daily maths in [how much Google Ads costs per day](/blog/google-ads-cost-per-day).
 
 ## Working with me from India
 

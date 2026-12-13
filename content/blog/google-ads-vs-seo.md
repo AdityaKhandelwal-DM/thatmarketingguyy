@@ -20,16 +20,16 @@ Ads switch on the day the campaign is approved and switch off the day you stop p
 
 Often yes, but not on day one with a small budget. Google ads and SEO work well together because ads show you which searches actually turn into enquiries, and SEO can then build pages and a profile around those searches.
 
-If your budget is small, pick one first. Spreading a small budget across both usually gives you a weak version of each.
+If your budget is small, pick one first. Spreading a small budget across both usually gives you a weak version of each. The same goes for choosing between platforms, which I cover in [Facebook ads or Google Ads first](/blog/facebook-ads-vs-google-ads-for-local-business).
 
 ## Google Ads vs SEO: which should I spend on first?
 
-If you need enquiries within weeks, start with Google Ads. If you can wait and your market isn't crowded, start with SEO. That is my rule of thumb, and it is a judgment, not a law.
+If you need enquiries within weeks, start with Google Ads. If you can wait and your market isn't crowded, start with SEO. That is my rule of thumb, and it is a judgment, not a law. It's also the first question I settle in a [Google Ads consultation with a small business](/blog/google-ads-consultation).
 
 Ads make sense first when:
 
-- You have a clear service people already search for, like a dentist, a plumber or a restaurant.
-- You need leads soon, say to fill an empty appointment book.
+- You have a clear service people already search for, like a dentist, a [plumber or other home service](/blog/google-ads-for-plumbers), or a restaurant.
+- You need leads soon, say to fill an [empty appointment book at a clinic](/blog/medical-practice-google-ads).
 - You want to test whether a service sells before investing in content.
 
 SEO makes sense first when:

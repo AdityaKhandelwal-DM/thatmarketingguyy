@@ -8,13 +8,13 @@ keyword: facebook ads for events
 image: blog-facebook-ads-for-events
 ---
 
-An event has a date, and Facebook ads for events only make sense if you plan around it. Ads that run all year with no deadline get scrolled past. Ads that count down to a date, then stop, give people a reason to act now. This guide covers both kinds of business I see: someone selling tickets to a one-off event, and a venue that sells dates for weddings, parties and corporate bookings.
+An event has a date, and Facebook ads for events only make sense if you plan around it. Ads that run all year with no deadline get scrolled past. Ads that count down to a date, then stop, give people a reason to act now. This guide covers both kinds of business I see: someone selling tickets to a one-off event, and a venue that sells dates for weddings, parties and corporate bookings. If you run a restaurant rather than a venue, the [restaurant version of this playbook](/blog/facebook-ads-for-restaurants) covers table bookings.
 
 Some of what follows comes from my own campaigns for venues in India. Those costs are Indian costs, so I'll show a dollar figure next to the rupees, and you should expect to pay more per lead in the US, UK, UAE, Australia or Singapore.
 
 ## Do Facebook ads work for events?
 
-Yes, when the ad has one clear action and a deadline: buy a ticket, book a date or start a chat. They work badly when you boost a post and hope. Meta runs Facebook and Instagram ads together, so one campaign can reach people on both, and event audiences are usually on both.
+Yes, when the ad has one clear action and a deadline: buy a ticket, book a date or start a chat. They work badly when you boost a post and hope. Meta runs Facebook and Instagram ads together, so one campaign can reach people on both, and event audiences are usually on both. If you're wondering what the Instagram side costs on its own, see [Instagram ads cost](/blog/instagram-ads-cost).
 
 ## What's different about events and venues
 
@@ -28,7 +28,7 @@ Three things change how I build the campaign compared with an ordinary local bus
 
 ### 1. Pick the right objective
 
-For tickets, send people to the page where they can buy, and tell Meta to optimise for purchases. For a venue, the sale happens in a conversation, so ask for enquiries: an instant lead form or a WhatsApp or Messenger chat. Don't optimise a venue for clicks. Clicks are cheap and rarely turn into a booked date.
+For tickets, send people to the page where they can buy, and tell Meta to optimise for purchases. For a venue, the sale happens in a conversation, so ask for enquiries: an instant lead form or a WhatsApp or Messenger chat. I cover [setting up Facebook lead ads](/blog/facebook-lead-ads) in a separate guide. Don't optimise a venue for clicks. Clicks are cheap and rarely turn into a booked date.
 
 ### 2. Build the audience in layers
 

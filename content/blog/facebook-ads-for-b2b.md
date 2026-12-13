@@ -10,7 +10,7 @@ image: blog-facebook-ads-for-b2b
 
 Facebook ads for B2B have a reputation problem, and half of it is earned. The leads come cheap, the sales team rings them, and nobody on the other end is a buyer. A "head of operations" turns out to be a student, a competitor, or someone who wanted the free PDF.
 
-The fix is not a cleverer audience. It is a stricter offer, a form that filters, and a way of counting that follows leads to the CRM. This guide covers each step, so you can run it yourself or judge whoever you hire.
+The fix is not a cleverer audience. It is a stricter offer, a form that filters, and a way of counting that follows leads to the CRM. This guide covers each step, so you can run it yourself or judge whoever you hire. If you do hire, [compare agency and freelancer fees](/blog/facebook-ads-agency-or-freelancer-cost) first.
 
 A note on where my numbers come from. I run Meta ads from India for owners overseas, and most of my accounts are B2C and local. I haven't published a B2B case study on my [results page](/results), so I won't pretend to have one. The campaigns below are my own lead-generation campaigns in other categories, labelled as such, and the costs are Indian costs. Expect to pay more per lead in the US, UK, UAE, Australia or Singapore.
 
@@ -28,7 +28,7 @@ Three things change the setup, and each one has a practical consequence.
 - **The sales cycle is longer.** A lead on Monday may become a customer in three months. If you judge the campaign by the form fill, you will keep the cheap, useless leads and cut the slow, valuable ones.
 - **The offer is a resource, an audit, a demo or a call, not a discount.** Nobody buys payroll software because it was 20% off on a Tuesday. They trade a phone number for something that saves them time or shows them a problem.
 
-None of this means B2B is harder to advertise. It means the mistakes show up later, after the money is spent.
+None of this means B2B is harder to advertise. It means the mistakes show up later, after the money is spent. When they do, start with [why Facebook ads stop producing results](/blog/why-are-my-facebook-ads-not-working).
 
 ## The offer: what a B2B buyer will trade their details for
 
@@ -115,7 +115,7 @@ An honest, short comparison, with no price claims.
 - **Google Ads** catches people who are already searching for what you sell. If buyers type "[your service] provider" or "[your software] alternative," start here, because intent is highest. My guide to [Google Ads for small business](/blog/google-ads-for-small-business) covers how I judge it.
 - **Facebook and Instagram** create demand rather than capture it. They suit offers where the buyer didn't know they needed to look: an audit, a benchmark, a new way of doing something.
 
-If you sell high-ticket B2B to a very narrow job title, LinkedIn may be the first test. If you sell to owners of small businesses, Meta is often a fair place to begin, because the owner is a person with a Facebook account. If search demand exists, don't skip Google.
+If you sell high-ticket B2B to a very narrow job title, LinkedIn may be the first test. If you sell to owners of small businesses, Meta is often a fair place to begin, because the owner is a person with a Facebook account. If search demand exists, don't skip Google. I compare the two in [Facebook ads vs Google Ads](/blog/facebook-ads-vs-google-ads-for-local-business).
 
 ## How to set up Facebook ads for B2B, step by step
 

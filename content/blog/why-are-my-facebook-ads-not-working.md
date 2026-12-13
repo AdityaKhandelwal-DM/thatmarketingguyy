@@ -12,7 +12,7 @@ Your ads are live. Money is leaving the account every day. Ads Manager shows rea
 
 But the phone isn't ringing and nobody is booking.
 
-The easy conclusion is that Facebook ads don't work for your business. I've heard it from clinic owners, restaurant owners and D2C founders, and in almost every account I open it turns out to be wrong. Why are my Facebook ads not working is really a question about *where* the path from ad to customer is breaking, and that answer is sitting in your own account.
+The easy conclusion is that Facebook ads don't work for your business. I've heard it from clinic owners, restaurant owners and D2C founders, and in almost every account I open it turns out to be wrong. For three small businesses where it clearly did work, see [these Facebook ads case studies](/blog/facebook-ads-for-small-business). Why are my Facebook ads not working is really a question about *where* the path from ad to customer is breaking, and that answer is sitting in your own account.
 
 I've managed {{accounts}} ad accounts and {{spend}} (~{{spendUsd}}) of spend across clinics, restaurants, resorts, D2C brands and entertainment venues. These are the nine checks I run, in the order I run them. The campaigns quoted here ran in India, where Meta's auction is cheaper than in the US, UK or UAE, so read the before-and-after ratios rather than the rupee amounts.
 
@@ -50,7 +50,7 @@ Owners usually skip this step and go straight to changing the audience. That's l
 
 **What I check:** whether a traffic objective is running for a business that sells in person or over the phone. Traffic campaigns find people who click. They don't find people who book.
 
-**From my accounts:** a rooftop lounge was running generic traffic pushes. We replaced them with instant-form reservation ads and got 382 table leads at ₹38 (~$0.46) each. For businesses that live on WhatsApp, a messaging objective judged on cost per conversation does the same job.
+**From my accounts:** a rooftop lounge was running generic traffic pushes. We replaced them with instant-form reservation ads and got 382 table leads at ₹38 (~$0.46) each. The full setup is in [my restaurant playbook for Facebook ads](/blog/facebook-ads-for-restaurants). For businesses that live on WhatsApp, a messaging objective judged on cost per conversation does the same job.
 
 ### 3. There's no offer, only "we exist"
 
@@ -143,7 +143,7 @@ Usually the objective is traffic rather than leads or sales, the landing page lo
 
 ### Is it Facebook ads or Meta ads now?
 
-Same thing. Meta is the company behind Facebook, Instagram, Messenger and WhatsApp, and all of their ads run from Meta Ads Manager. If your Meta ads are not working, the same nine checks apply.
+Same thing. Meta is the company behind Facebook, Instagram, Messenger and WhatsApp, and all of their ads run from Meta Ads Manager. If your Meta ads are not working, the same nine checks apply. Instagram placements follow the same rules, and I cover their cost in [are Instagram ads worth it](/blog/instagram-ads-cost).
 
 ### How long should I wait before deciding Facebook ads aren't working?
 
@@ -155,11 +155,11 @@ Most sudden drops come from creative fatigue, a big edit that reset learning, a 
 
 ### Why are my Facebook ads so expensive?
 
-A narrow audience, tired creative and a weak offer all push cost up, because Meta charges more to show ads people don't engage with. Market matters too: the same campaign costs several times more in the US or UK than in India.
+A narrow audience, tired creative and a weak offer all push cost up, because Meta charges more to show ads people don't engage with. Market matters too: the same campaign costs several times more in the US or UK than in India. I go through the numbers in [how much Facebook ads cost per lead](/blog/facebook-ads-cost).
 
 ### Should I hire someone or fix Facebook ads myself?
 
-If the problem is one of the first four checks, you can often fix it yourself in an afternoon. If you've already tried and cost per result keeps climbing, a second pair of eyes is cheaper than another month of spend.
+If the problem is one of the first four checks, you can often fix it yourself in an afternoon. If you've already tried and cost per result keeps climbing, a second pair of eyes is cheaper than another month of spend. These are [the questions I'd ask before hiring a Facebook ads expert](/blog/how-to-hire-a-facebook-ads-expert).
 
 ## The pattern behind all nine
 

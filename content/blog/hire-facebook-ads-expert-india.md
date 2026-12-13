@@ -28,11 +28,11 @@ A good report answers three things: what you spent, what you got for it, and wha
 
 Yes, and this is the one I'd never compromise on. I work through partner access on your Meta Business Manager. Your ads, audiences, pixel data and history stay in your account, so if we stop working together there's nothing to hand back.
 
-Be wary of anyone who wants to run your ads from their own account. If they leave, or you fall out, your history leaves with them.
+Be wary of anyone who wants to run your ads from their own account. If they leave, or you fall out, your history leaves with them. If that's already happened, here's [what to do when a Facebook ads agency isn't delivering](/blog/facebook-ads-agency-not-delivering-results).
 
 ## Is it cheaper, and what's the catch?
 
-Usually yes. An India-based freelancer typically costs a fraction of a US or UK one for similar work, because living costs here are lower. I'm not going to quote a price list in a blog post, because the right fee depends on your market and spend. Ask for a written quote and compare what's included.
+Usually yes. An India-based freelancer typically costs a fraction of a US or UK one for similar work, because living costs here are lower. I'm not going to quote a price list in a blog post, because the right fee depends on your market and spend. Ask for a written quote and compare what's included. My breakdown of [how Facebook ads agencies and freelancers charge](/blog/facebook-ads-agency-or-freelancer-cost) shows what to compare.
 
 The catch is real, and there are three parts:
 
@@ -40,13 +40,13 @@ The catch is real, and there are three parts:
 2. **One person.** I'm solo, so you get me directly, but there's no team behind me if I'm ill. Ask any freelancer how they cover that.
 3. **Your market is different from mine.** Most of my numbers come from India, where clicks and leads cost far less than in the US or UK. Don't expect the same prices in your country.
 
-That last point is worth saying plainly, because it's where overseas buyers get misled. My case studies show what I do with a budget. They don't promise your cost per lead. As a hypothetical example, a lead that costs a few cents in one market could cost many dollars in another.
+That last point is worth saying plainly, because it's where overseas buyers get misled. My case studies show what I do with a budget. They don't promise your cost per lead. As a hypothetical example, a lead that costs a few cents in one market could cost many dollars in another. I go into the numbers in [what Facebook ads cost across my accounts](/blog/facebook-ads-cost).
 
 ## What proof can you check?
 
-The numbers on my [results page](/results) are the ones I use. I've managed {{accounts}} ad accounts and {{spend}} (about {{spendUsd}}) in ad spend, with {{leads}} leads and conversions across them. For Meta alone it's {{metaSpend}} (about {{metaSpendUsd}}). One hair-transplant clinic's cost per chat fell from ₹93 to ₹33 (about $1.11 to $0.39), and a career institute got 2,766 leads at ₹34 (about $0.41) each. Two of my longer engagements are from before 2023 and come from my own records, which the page says.
+The numbers on my [results page](/results) are the ones I use. I've managed {{accounts}} ad accounts and {{spend}} (about {{spendUsd}}) in ad spend, with {{leads}} leads and conversions across them. For Meta alone it's {{metaSpend}} (about {{metaSpendUsd}}). One hair-transplant clinic's cost per chat fell from ₹93 to ₹33 (about $1.11 to $0.39), and a career institute got 2,766 leads at ₹34 (about $0.41) each. The clinic side is written up in [how I run Facebook ads for clinics](/blog/clinic-facebook-ads). Two of my longer engagements are from before 2023 and come from my own records, which the page says.
 
-Two of my Google Ads projects have been for overseas clients, one in Ontario and one in the UK, and both came through a third party. I'm now looking for clients directly. I'd rather say that than pretend I have a long list of US logos.
+Two of my Google Ads projects have been for overseas clients, one in Ontario and one in the UK, and both came through a third party. I'm now looking for clients directly. I'd rather say that than pretend I have a long list of US logos. For the Google side of this decision, see [hiring a Google Ads specialist or an agency](/blog/google-ads-expert-vs-agency).
 
 ## Should you hire an India-based Facebook ads specialist?
 

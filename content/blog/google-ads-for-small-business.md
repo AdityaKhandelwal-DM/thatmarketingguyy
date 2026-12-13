@@ -10,7 +10,7 @@ image: blog-google-ads-for-small-business
 
 Google Ads for small business can look like a game only big budgets win, so it helps to read how three small UK brands actually grew with it. One started with a shop in Brighton, one was born in Manchester, and one began on a market stall. Each published its own numbers on Google's success-story pages, and I've added what I think they did right and what you can copy.
 
-These figures are self-reported, written up by Google with data the businesses supplied. Treat them as a method to learn from, not a promise for your account.
+These figures are self-reported, written up by Google with data the businesses supplied. Treat them as a method to learn from, not a promise for your account. I did the same for Meta in [Facebook ads case studies from three small businesses](/blog/facebook-ads-for-small-business).
 
 ## The three brands at a glance
 
@@ -26,7 +26,7 @@ Lucy & Yak sold clothing, with a first physical store in Brighton in 2019. Onlin
 
 ### What they did
 
-According to Google's write-up, the brand ran Shopping and Search from 2018 and moved to Performance Max by summer 2022. It also widened its match types and set separate goals for paid and organic search, so the two weren't fighting over the same credit.
+According to Google's write-up, the brand ran Shopping and Search from 2018 and moved to Performance Max by summer 2022. It also widened its match types and set separate goals for paid and organic search, so the two weren't fighting over the same credit. How paid and organic search divide the work is the subject of my post on [paid search versus SEO](/blog/google-ads-vs-seo).
 
 ### The results
 
@@ -69,9 +69,9 @@ Putting the three stories side by side, I see the same four things, and none of 
 1. **They started with Search.** Specscart and Lucy & Yak ran Search and Shopping for years before Performance Max. Search showed what people were already looking for.
 2. **They split brand from non-brand.** Specscart's brand campaigns returned 8.5x and its sales campaigns 3.8x. Blend the two in one report and the brand campaign hides how the rest is doing.
 3. **They cared about new customers.** Lucy & Yak reports the share of paid Search orders from new customers. Bird & Blend measures new-customer sales. Counting repeat buyers as "ads working" flatters the numbers.
-4. **They treated budget as something to adjust.** Specscart tuned daily spend and got a 22% efficiency gain.
+4. **They treated budget as something to adjust.** Specscart tuned daily spend and got a 22% efficiency gain. If you're setting a first budget, start with [what Google Ads costs per day for a small business](/blog/google-ads-cost-per-day).
 
-One caution I'd add: all three are online shops with a basket and a clear revenue figure. A local service business will measure calls or store visits instead, and the numbers look very different.
+One caution I'd add: all three are online shops with a basket and a clear revenue figure. A local service business will measure calls or store visits instead, and the numbers look very different. I cover that setup in [running Google Ads for a local store](/blog/google-ads-for-local-business).
 
 ## How to apply this to your business
 
@@ -80,7 +80,7 @@ One caution I'd add: all three are online shops with a basket and a clear revenu
 3. **Write down your margin.** Break-even ROAS is 1 divided by your profit margin. A 40% margin breaks even at 2.5x (a hypothetical example).
 4. **Track the real action**: a purchase, a call, a booking, not a page view.
 5. **Report new versus returning customers** if your platform can.
-6. **Add Performance Max only once Search tracking is clean**, and check it monthly.
+6. **Add Performance Max only once Search tracking is clean**, and check it monthly. If you're not sure it is, raise it in [your first Google Ads consultation](/blog/google-ads-consultation).
 
 ## What I've seen in my own accounts
 

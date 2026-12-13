@@ -39,7 +39,7 @@ Instagram suits businesses where the picture does a lot of the selling:
 - **Hospitality:** venues, stays and event spaces that sell a feeling.
 - **Beauty and wellness:** before-and-after style results and the people who deliver them.
 - **D2C products:** clothes, skincare and anything people like to look at before they buy.
-- **Events:** a date, a line-up and a place, all of which show well in a short video.
+- **Events:** a date, a line-up and a place, all of which show well in a short video. My guide to [selling tickets with Facebook and Instagram ads](/blog/facebook-ads-for-events) plans the budget around the date.
 
 It's a weaker fit when the buyer is searching for a fix to an urgent problem, such as a burst pipe. That person types into Google; they don't scroll Instagram looking for a plumber. If that's you, my guide to [Google Ads for local business](/blog/google-ads-for-local-business) is the better place to start.
 

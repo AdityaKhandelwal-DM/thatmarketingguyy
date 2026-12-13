@@ -12,7 +12,7 @@ Someone searching "divorce lawyer near me" at 11 pm is not browsing. They are fr
 
 I run Google and Meta ads from India for owners overseas, and I want to say this plainly before you read further: I haven't run a law firm's account. What I have are call-led Google campaigns in other fields, including one that went badly wrong, and the way I would apply those lessons to a legal account. Every example below is labelled as real, transferable or hypothetical, so you know which is which.
 
-This guide is for a solo lawyer or a small firm in the US, UK, Australia or similar markets who wants to run the ads personally, or wants to judge whoever does.
+This guide is for a solo lawyer or a small firm in the US, UK, Australia or similar markets who wants to run the ads personally, or wants to judge whoever does. If you're hiring, the [red flags I'd watch for in a Google Ads consultant](/blog/how-to-hire-a-google-ads-consultant) apply to legal accounts too.
 
 ## Do Google Ads work for law firms?
 
@@ -87,7 +87,7 @@ Set a daily cap you can afford to lose for a month while you learn. Run ads in t
 
 ## What does intake look like when it works?
 
-Most of the money in a legal account is lost after the click, not before it. A call that rings out is a paid click that went to the next firm on the page.
+Most of the money in a legal account is lost after the click, not before it. A call that rings out is a paid click that went to the next firm on the page. Trades businesses lose jobs the same way, and my [Google Ads guide for plumbers and home services](/blog/google-ads-for-plumbers) has the phone check I run before launch.
 
 ![From a search to a signed client: a firm pays for a click and only wins if the call is answered and logged.](gadslaw-intake-flow)
 
@@ -105,7 +105,7 @@ Local Services Ads are a separate Google product from Search ads. In some countr
 
 I won't quote fees or tell you which countries are open, because both change. Check Google's [Local Services Help Centre](https://support.google.com/localservices) for your country and practice area. If they are available, treat them as a second source of enquiries next to Search, not a replacement. They give you less control over keywords and wording.
 
-I haven't run Local Services Ads for a client, so I won't tell you they beat Search. Judge both on the same measure: cost per signed case.
+I haven't run Local Services Ads for a client, so I won't tell you they beat Search. Judge both on the same measure: cost per signed case. My guide to [Google Local Services Ads: cost and eligibility](/blog/google-local-services-ads) explains how the pay-per-lead model works.
 
 ## Ad examples you can adapt
 
@@ -169,7 +169,7 @@ They can be, where Google offers them for your practice area. You pay per lead a
 
 ### Can a solo lawyer run Google Ads?
 
-Yes, with one practice area, exact and phrase match keywords, call tracking and a weekly look at the search terms report. The risk is not the setup, it is the time. If you can't check the account weekly, wasted spend builds quietly.
+Yes, with one practice area, exact and phrase match keywords, call tracking and a weekly look at the search terms report. The risk is not the setup, it is the time. If you can't check the account weekly, wasted spend builds quietly. That's when [a Google Ads specialist or an agency](/blog/google-ads-expert-vs-agency) earns its fee.
 
 ### Do I need a separate landing page for each practice area?
 

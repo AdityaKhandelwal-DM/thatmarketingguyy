@@ -12,13 +12,13 @@ A homeowner who types "what is my house worth in [suburb]" into Google is not wi
 
 I should say up front what I haven't done. I haven't run a Google account for an estate agent, and my [results page](/results) has no real estate case on it, so I won't invent one. What I have are Google campaigns built around calls, directions and local searches in other fields, and the way I would carry them over. Each example below is marked as real, transferable or hypothetical.
 
-This guide is for an agent or a small agency in the US, UK, Australia, Singapore or the UAE who wants to run the ads personally, or wants to check the work of whoever does.
+This guide is for an agent or a small agency in the US, UK, Australia, Singapore or the UAE who wants to run the ads personally, or wants to check the work of whoever does. If you're checking someone else's work, here's [what a first Google Ads consultation should look at](/blog/google-ads-consultation).
 
 ## Do Google Ads work for real estate agents?
 
 Yes, mainly for two kinds of search: sellers asking about value or agents in their area, and buyers searching a specific suburb or property type. People are already looking, so you pay to be in front of them. It fails when keywords are too broad, or when leads aren't called back within the hour.
 
-It is not cheap in most markets, and a lead can take months to turn into a commission. That means the judgement is slower than for a plumber or a restaurant, and tracking matters more.
+It is not cheap in most markets, and a lead can take months to turn into a commission. That means the judgement is slower than for a plumber or a restaurant, and tracking matters more. Small law firms face the same long gap between lead and fee, which I cover in [Google Ads for law firms: cost per signed case](/blog/google-ads-for-law-firms).
 
 ## What's different about Google Ads for real estate
 
