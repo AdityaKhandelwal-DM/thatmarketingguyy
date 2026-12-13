@@ -8,7 +8,7 @@
 
 const WHATSAPP_NUMBER = "917619763979";
 
-export const CONTACT_EMAIL = "info.adityakhandelwal@gmail.com";
+export const CONTACT_EMAIL = "admin@thatmarketingguyy.com";
 
 /** wa.me link that opens a chat with Aditya, optionally with a prefilled message. */
 export function whatsappUrl(text?: string) {
