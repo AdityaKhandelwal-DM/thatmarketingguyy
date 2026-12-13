@@ -17,7 +17,7 @@
 
 ## Angle
 
-- Reader: owner of a small marketing or web agency (US, UK, AU, SG, UAE) whose clients want Google Ads that the agency can't staff. This is a gate 2 judgement call: the agency owner is the business deciding whom to hire.
+- Reader: owner of a small marketing or web agency (US, UK, AU, SG, UAE) whose clients want Google Ads that the agency can't staff. Gate 2 approved by Aditya on 13 Dec 2026: the agency owner is the business deciding whom to hire, and white-label work is a service he wants.
 - Cover: what white label means; who owns the Google Ads account (the client, always) and whose manager account it sits under; what the partner does weekly; reporting under the agency's brand; how fees are usually structured (models only, no invented prices); red flags.
 - No claims about current white-label clients unless Aditya confirms in the PR.
 
