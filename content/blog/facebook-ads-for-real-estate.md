@@ -3,7 +3,7 @@ title: "Facebook Ads for Real Estate Agents: Lead Forms That Turn Into Site Visi
 metaTitle: Facebook Ads for Real Estate Agents and Realtors
 description: Facebook ads for real estate agents and realtors: lead forms that become viewings, the housing ad rules, ad examples to adapt, and what leads cost.
 date: 2026-10-16
-updated: 2026-11-20
+updated: 2026-12-13
 keyword: facebook ads for real estate
 image: blog-facebook-ads-for-real-estate
 ---
@@ -79,7 +79,7 @@ Enough to test one offer properly, then judge by viewings and valuations booked,
 
 ## How I'd run it for an overseas owner
 
-I work through partner access on your Meta Business Manager, so the ad account, audiences and data stay yours. We'd agree one or two call windows a week that fit your time zone, and everything else runs on WhatsApp or email. You'd get a written report on a set schedule that shows spend, leads, how many were called, and what changes next.
+I work through partner access on your Meta business portfolio (formerly Business Manager), so the ad account, audiences and data stay yours. We'd agree one or two call windows a week that fit your time zone, and everything else runs on WhatsApp or email. You'd get a written report on a set schedule that shows spend, leads, how many were called, and what changes next.
 
 Across {{accounts}} ad accounts I've managed {{spend}} (about {{spendUsd}}) of ad spend, and my results page also lists the campaigns that failed and what I did about them. Real estate is on the list of businesses I take on, so I'd start with a small test and judge it by viewings, not clicks.
 

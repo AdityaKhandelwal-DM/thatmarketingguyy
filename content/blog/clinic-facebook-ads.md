@@ -3,7 +3,7 @@ title: "Facebook Ads for Dentists and Clinics: The Setup Behind 78% More Walk-in
 metaTitle: "Facebook Ads for Dentists and Clinics: What Works"
 description: Facebook ads for dentists and clinics: the setup behind a skin clinic's 78% more walk-ins, what the lead form should ask, offers that book, and the rules.
 date: 2026-10-25
-updated: 2026-11-20
+updated: 2026-12-13
 keyword: facebook ads for dentists
 image: blog-clinic-facebook-ads
 ---
@@ -66,7 +66,7 @@ One specific, easy next step, such as a new-patient check-up or a free consultat
 
 You might be wondering how this works when I'm in India and your clinic is in Dubai, Manchester or Sydney. Day to day it runs over WhatsApp and email, with a written report on a fixed schedule. Time zones matter less than people expect, because ad accounts don't need a call every day, and we agree one or two call windows a week.
 
-Your ad account stays yours. I work through partner access on your Meta Business Manager, so your ads, audiences and data stay in your account if we stop working together.
+Your ad account stays yours. I work through partner access on your Meta business portfolio (formerly Business Manager), so your ads, audiences and data stay in your account if we stop working together.
 
 I should be honest about one thing. My clinic results are from India, where clicks and enquiries cost far less than in the US or UK. Expect higher costs in your market. The structure carries over, the prices don't, and I won't promise you my Jaipur numbers. My post on [how Facebook ads are priced](/blog/facebook-ads-cost) shows how to size a first budget for your market.
 

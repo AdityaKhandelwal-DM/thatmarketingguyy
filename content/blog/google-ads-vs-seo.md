@@ -28,7 +28,7 @@ If you need enquiries within weeks, start with Google Ads. If you can wait and y
 
 Ads make sense first when:
 
-- You have a clear service people already search for, like a dentist, a [plumber or other home service](/blog/google-ads-for-plumbers), or a restaurant.
+- You have a clear service people already search for, like a dentist, a [plumber or other home service](/blog/google-ads-for-plumbers), an [estate agent chasing seller valuations](/blog/google-ads-for-real-estate), or a [restaurant taking bookings](/blog/google-ads-for-restaurants).
 - You need leads soon, say to fill an [empty appointment book at a clinic](/blog/medical-practice-google-ads).
 - You want to test whether a service sells before investing in content.
 
@@ -60,7 +60,7 @@ Those are Indian campaigns, where clicks cost far less than in the US, UK, UAE, 
 
 ## Who owns the account, and how do I get reports?
 
-You do. Whether it's ads or SEO, your Google Ads account and Google Business Profile stay in your name, and I'm added as a manager. I work remotely across time zones by email and WhatsApp, and you get a written report on a fixed schedule showing calls, enquiries and cost per lead.
+You do. Whether it's ads or SEO, your Google Ads account and Google Business Profile stay in your name, and I'm added as a manager. I work remotely across time zones by email and WhatsApp, and you get a written report on a fixed schedule showing calls, enquiries and cost per lead. Whoever you hire, my guide on [how to hire a Google Ads consultant](/blog/how-to-hire-a-google-ads-consultant) lists what to ask first.
 
 If your business serves people near a shop or office, my [step-by-step guide to Google Ads for a local business](/blog/google-ads-for-local-business) shows how I set it up. If paid search looks like the right first step, you can [hire a Google Ads expert](/google-ads-expert) who will show you the numbers every month.
 

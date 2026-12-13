@@ -32,7 +32,7 @@ Dental searches split into two kinds. Emergency searches ("emergency dentist nea
 
 There is no universal number, and I'm wary of anyone who quotes one. Cost per enquiry depends on your country, your treatment, your competitors and how good your page is. A cosmetic procedure in Dubai will not cost what a check-up in a small UK town costs.
 
-What I can show you is real accounts. A physio clinic's YouTube campaign, optimised for conversions instead of views, got 921 conversions at ₹4.47 (about $0.05) each, an 18.6× return on ₹4.1K spend. A restaurant's Google Business Profile search ads got 3,857 actions at ₹2.68 (about $0.03). Those are Indian prices, and clicks in the US, UK, UAE, Australia or Singapore cost far more. Copy the method, not the numbers: count the right actions and check cost per action regularly.
+What I can show you is real accounts. A physio clinic's YouTube campaign, optimised for conversions instead of views, got 921 conversions at ₹4.47 (about $0.05) each, an 18.6× return on ₹4.1K spend. A [restaurant's Google Business Profile search ads](/blog/google-ads-for-restaurants) got 3,857 actions at ₹2.68 (about $0.03). Those are Indian prices, and clicks in the US, UK, UAE, Australia or Singapore cost far more. Copy the method, not the numbers: count the right actions and check cost per action regularly.
 
 A better test than "is it cheap" is this simple sum. Here is a **hypothetical example**, not a client result. If a new patient is worth $400 to you in the first year and you convert one in four enquiries, you can afford up to $100 per enquiry before you lose money. Your numbers will differ, so work yours out first.
 
@@ -74,7 +74,7 @@ Work back from what a new patient is worth in the first year and how many enquir
 
 ## Working with me from India
 
-I work remotely with owners overseas. Day to day runs over WhatsApp and email, you get a written report on a set schedule, and the time gap matters less than you'd expect because ad accounts don't need a daily call. The Google Ads account stays under your business, with me given access, so you keep your campaigns and data if we ever part ways.
+I work remotely with owners overseas. Day to day runs over WhatsApp and email, you get a written report on a set schedule, and the time gap matters less than you'd expect because ad accounts don't need a daily call. The Google Ads account stays under your business, with me given access, so you keep your campaigns and data if we ever part ways. If you're comparing several people for the job, these are the [red flags to check before hiring a Google Ads consultant](/blog/how-to-hire-a-google-ads-consultant).
 
 I've managed {{accounts}} ad accounts and {{spend}} (about {{spendUsd}}) of spend, with {{googleSpend}} of it on Google. If you're deciding between a specialist and a larger firm, I wrote about that in [Google Ads expert vs agency](/blog/google-ads-expert-vs-agency).
 

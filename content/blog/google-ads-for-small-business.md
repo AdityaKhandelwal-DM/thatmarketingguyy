@@ -84,7 +84,7 @@ One caution I'd add: all three are online shops with a basket and a clear revenu
 
 ## What I've seen in my own accounts
 
-My closest example is a dry fruit retailer with three physical stores. They couldn't tell which ads sent people to which store. I ran per-store Search and Performance Max with store-visit tracking. It produced 4,050 store actions at ₹25.62 (about $0.31) each on ₹1.04L (about $1,250) of spend. That's an Indian retailer, so costs in the US, UK or Australia will be higher. I'm not claiming it matches a UK online brand's ROAS. What it shares with these three is the sequence: measure the right action first, then scale. My [results page](/results) has the rest, including the ones that didn't go well.
+My closest example is a dry fruit retailer with three physical stores. They couldn't tell which ads sent people to which store. I ran per-store Search and Performance Max with store-visit tracking. It produced 4,050 store actions at ₹25.62 (about $0.31) each on ₹1.04L (about $1,250) of spend. That's an Indian retailer, so costs in the US, UK or Australia will be higher. I'm not claiming it matches a UK online brand's ROAS. What it shares with these three is the sequence: measure the right action first, then scale. My [results page](/results) has the rest, including the ones that didn't go well. If you run a hotel or guesthouse rather than a shop, the same measure-first sequence is in [Google Ads for hotels and direct bookings](/blog/google-ads-for-hotels).
 
 ## Frequently asked questions
 

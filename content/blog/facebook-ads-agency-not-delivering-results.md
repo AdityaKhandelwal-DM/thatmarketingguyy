@@ -2,6 +2,7 @@
 title: Facebook Ads Agency Not Delivering Results? 7 Signs and What to Do Next
 description: Facebook ads agency not delivering results? Seven signs it's the agency, not the ads, how long ads need, and how to get your ad account back.
 date: 2026-10-19
+updated: 2026-12-13
 keyword: facebook ads agency not delivering results
 image: blog-facebook-ads-agency-not-delivering-results
 ---
@@ -44,7 +45,7 @@ I publish my own failures on my [results page](/results), including a skincare l
 
 Ask these in writing, so you have a record:
 
-- Who owns the ad account and the Business Manager, and can you add me as admin?
+- Who owns the ad account and the business portfolio (formerly Business Manager), and can you add me as admin?
 - What was my cost per lead or ROAS each month since we started?
 - Which ads and audiences did you test, and what did you learn?
 - Can I have the pixel, audience and creative files?
@@ -54,7 +55,7 @@ Do this before you announce you're leaving. A reasonable agency answers within a
 
 ## How do I get my ad account back?
 
-If the account sits under your business, ask the agency to remove themselves and make you an admin. If it's under the agency's own Business Manager, ask them to transfer or share your ad account, pixel and audiences to your business.
+If the account sits under your business, ask the agency to remove themselves and make you an admin. If it's under the agency's own business portfolio, ask them to transfer or share your ad account, pixel and audiences to your business.
 
 Be polite but firm, put the request in writing, and ask for a date. I won't pretend every handover is smooth. If an agency refuses, the account may take longer to recover, and you may have to start new campaigns in your own account. That's the strongest reason to own the account from day one, which I covered in [how to hire a Facebook ads expert](/blog/how-to-hire-a-facebook-ads-expert).
 

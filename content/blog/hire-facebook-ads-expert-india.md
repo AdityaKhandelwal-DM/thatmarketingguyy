@@ -2,6 +2,7 @@
 title: Hire a Facebook Ads Expert in India: What to Expect From a Remote Specialist
 description: Thinking of hiring a Facebook ads expert in India? How time zones, reports and account access work with a remote Meta ads manager, and the real catch.
 date: 2026-10-10
+updated: 2026-12-13
 keyword: hire facebook ads expert india
 image: blog-hire-facebook-ads-expert-india
 ---
@@ -26,7 +27,7 @@ A good report answers three things: what you spent, what you got for it, and wha
 
 ## Do I keep full access to my ad account?
 
-Yes, and this is the one I'd never compromise on. I work through partner access on your Meta Business Manager. Your ads, audiences, pixel data and history stay in your account, so if we stop working together there's nothing to hand back.
+Yes, and this is the one I'd never compromise on. I work through [partner access](https://www.facebook.com/business/help/1717412048538897) on your Meta business portfolio (formerly Business Manager). Your ads, audiences, pixel data and history stay in your account, so if we stop working together there's nothing to hand back.
 
 Be wary of anyone who wants to run your ads from their own account. If they leave, or you fall out, your history leaves with them. If that's already happened, here's [what to do when a Facebook ads agency isn't delivering](/blog/facebook-ads-agency-not-delivering-results).
 

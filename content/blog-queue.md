@@ -159,6 +159,17 @@ add sections and FAQ for the bigger keyword, set `updated:`; never change the UR
 | /blog/how-to-hire-a-facebook-ads-expert | facebook ads specialist + meta ads specialist + meta ads expert | ~480 | todo |
 | /blog/medical-practice-google-ads | google ads for doctors + google ads for healthcare | 110 + 110 | todo |
 | /blog/google-ads-cost-per-day | google ads cost per click (add an H2 + FAQ "What is the average cost per click on Google Ads?") | 590 | todo |
+| /blog/are-facebook-ads-worth-it-for-small-business | facebook ads for business + are facebook ads worth it (924 words, no FAQ: add an H2 per question and a FAQ, post length is 1,800–2,800) | 4,400 + 210 | todo (checkup 2026-12-13) |
+| /blog/google-ads-vs-seo | google ads and seo + google ads vs seo (976 words, no FAQ: add "Can Google Ads and SEO work together?" H2 + FAQ) | 390 + 170 | todo (checkup 2026-12-13) |
+| /blog/google-ads-for-restaurants | google ads for restaurants + restaurant google ads + adwords for restaurants (1,304 words; GSC 63 impressions at position 71, 29 Nov) | 90 + GSC | todo (checkup 2026-12-13) |
+| /blog/facebook-ads-for-real-estate | facebook ads for real estate (1,194 words, below post length; biggest keyword of any thin post) | 880 | todo (checkup 2026-12-13) |
+| /blog/facebook-ads-for-events | facebook ads for events (1,447 words, below guide length 1,800) | 590 | todo (checkup 2026-12-13) |
+| /blog/hire-facebook-ads-expert-india | re-angle to remote/offshore hiring so it stops competing with /blog/how-to-hire-a-facebook-ads-expert for "hire facebook ads expert"; 933 words, no FAQ; KP pending for "outsource facebook ads" | KP pending | todo (checkup 2026-12-13) |
+
+Checkup 2026-12-13: also missing a FAQ section (add one in their refresh): how-to-hire-a-facebook-ads-expert,
+facebook-ads-vs-google-ads-for-local-business, facebook-ads-agency-not-delivering-results. Below length but
+lower priority: clinic-facebook-ads (1,114), medical-practice-google-ads (1,213), google-ads-for-small-business
+(case study, 1,231), how-to-hire-a-google-ads-consultant (1,263).
 
 ## Later (learning phase, ~Apr 2027) — do not write yet
 

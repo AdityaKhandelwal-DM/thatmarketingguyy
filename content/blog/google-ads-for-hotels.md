@@ -3,6 +3,7 @@ title: "Google Ads for Hotels: Getting Direct Bookings, Calls and Walk-ins"
 metaTitle: "Google Ads for Hotels: More Direct Bookings and Calls"
 description: Google Ads for hotels that bring direct bookings, calls and direction requests, not just clicks. The setup I use, what to track, and what it costs.
 date: 2026-11-23
+updated: 2026-12-13
 type: guide
 keyword: google ads for hotels
 image: blog-google-ads-for-hotels
@@ -139,6 +140,10 @@ It can help with calls and directions when conversion tracking is set up correct
 ### Can I run Google Ads for my hotel myself?
 
 Yes, if you can check the search terms report weekly and your tracking is set up. If you'd rather not, my post on [Google Ads for restaurants](/blog/google-ads-for-restaurants) shows a similar local setup for a different kind of venue.
+
+### Is AdWords or paid search for hotels the same as Google Ads?
+
+Yes. Google [renamed AdWords to Google Ads](https://blog.google/technology/ads/new-advertising-brands/) in 2018, so "AdWords for hotels", "paid search for hotels" and "Google Ads for hotels" all mean the same search campaigns described above. Google's hotel price listings and free booking links are a separate product, run through Hotel Center rather than a normal campaign.
 
 ## The short version
 

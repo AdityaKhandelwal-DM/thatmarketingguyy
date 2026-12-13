@@ -5,6 +5,7 @@ import Footer from "@/components/layout/Footer";
 import Button from "@/components/ui/Button";
 import Media from "@/components/ui/Media";
 import BreadcrumbLd from "@/components/ui/BreadcrumbLd";
+import { stats } from "@/lib/stats";
 import { BarChart3, MapPin, Target, GraduationCap, PlayCircle, type LucideIcon } from "lucide-react";
 
 // ─── Data ─────────────────────────────────────────────────────────────────────
@@ -146,7 +147,7 @@ export default function AboutPage() {
                 {/* Stat chip */}
                 <div className="absolute right-3 top-4 bg-white rounded-xl px-4 py-3 shadow-card border border-border">
                   <div className="text-[10px] tracking-[.06em] uppercase text-text-muted">Ad accounts</div>
-                  <div className="tabular-nums text-[22px] font-bold text-text-primary mt-0.5">89</div>
+                  <div className="tabular-nums text-[22px] font-bold text-text-primary mt-0.5">{stats.accounts}</div>
                 </div>
               </div>
             </div>

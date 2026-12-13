@@ -133,4 +133,4 @@ The method transfers: a clear goal, quick replies and your own customer data. Th
 
 ## The short version
 
-Choose one result that earns you money, make replying easy, build audiences from your own customers and measure cost per result. If you'd rather hand this over, you can [hire a Facebook ads expert](/facebook-ads-expert) and [get in touch](/contact). If you run an estate agency, my guide to [Facebook ads for real estate](/blog/facebook-ads-for-real-estate) goes deeper.
+Choose one result that earns you money, make replying easy, build audiences from your own customers and measure cost per result. If you'd rather hand this over, you can [hire a Facebook ads expert](/facebook-ads-expert) and [get in touch](/contact). If you run an estate agency, my guide to [Facebook ads for real estate](/blog/facebook-ads-for-real-estate) goes deeper. If you sell to other businesses, [running Meta lead ads for B2B](/blog/facebook-ads-for-b2b) is the closer fit.
