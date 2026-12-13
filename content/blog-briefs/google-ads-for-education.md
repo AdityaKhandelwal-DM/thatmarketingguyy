@@ -7,11 +7,11 @@
 | URL slug | `/blog/google-ads-for-education` |
 | Meta title | Google Ads for Education: Enquiries That Become Enrolments |
 | Meta description | Google Ads for colleges, training institutes and course providers: intake timing, keywords that waste money, counsellor-call tracking, realistic budgets. |
-| Search volume | **KP pending.** Saved data has only "google ads for schools" 40 (20 Nov). Measure "google ads for education", "google ads for higher education", "google ads for educational institutions", "google ads for universities", "google ads for colleges" (US+UK+AU+SG+UAE). Under 100 combined → `hold`. |
+| Search volume | Keyword Planner (13 Dec 2026, US+UK+AU+SG+UAE avg. monthly searches, Dec 2025 – Nov 2026): "google ads for education" 20, "google ads for colleges" 10, "google ads for educational institutions" 10, "google ads for higher education" no data, "google ads for universities" no data. Combined **40** (+ "google ads for schools" 40 on 20 Nov): under 100, row 72 is on `hold` (gate 1). |
 | H1 | Google Ads for Education: How Colleges and Training Institutes Turn Searches Into Enrolments |
 | Primary keyword | google ads for education |
 | Secondary keywords | google ads for higher education · google ads for educational institutions · google ads for colleges · google ads agency for colleges · google ads for schools (40) |
-| Gate 1, demand | Google autocomplete (US, 13 Dec 2026): "google ads for education", "google ads for educational institutions", "google ads for higher education", "google ads agency for colleges". Volume not yet measured. |
+| Gate 1, demand | Google autocomplete (US, 13 Dec 2026): "google ads for education", "google ads for educational institutions", "google ads for higher education", "google ads agency for colleges". KP 13 Dec: see Search volume. |
 | Gate 3, not a duplicate | Row 29 facebook-ads-for-schools is the Meta guide. Row 33 google-ads-for-schools (K-12, 40) stays on hold; this guide covers colleges, training institutes and course providers and can absorb row 33's school questions as one H3. No live Google post covers education. |
 | Gate 5, new information | The most expensive mistake in Aditya's portfolio is an education Google campaign (₹4.79L for 157 conversions at ₹3,043 each); this guide is built around what went wrong and the setup he'd use now. |
 

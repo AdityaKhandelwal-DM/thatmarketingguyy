@@ -7,11 +7,11 @@
 | URL slug | `/blog/facebook-ads-for-plastic-surgeons` |
 | Meta title | Facebook Ads for Plastic Surgeons and Aesthetic Clinics |
 | Meta description | Facebook ads for plastic surgeons and aesthetic clinics: Meta's cosmetic ad rules, consult-first offers, chat vs form, and judging cost per booked consult. |
-| Search volume | **KP pending.** Not in the saved data except "facebook ads for med spa" (no data, 30 Nov) and "facebook ads for health and wellness" (10). Measure "facebook ads for plastic surgeons", "facebook ads for aesthetic clinics", "facebook ads for cosmetic surgery", "meta ads for plastic surgeons" (US+UK+AU+SG+UAE). Under 100 combined → `hold`. |
+| Search volume | Keyword Planner (13 Dec 2026, US+UK+AU+SG+UAE avg. monthly searches, Dec 2025 – Nov 2026): "facebook ads for plastic surgeons" **140**, "facebook ads for aesthetic clinics" 10, "facebook ads for cosmetic surgery" no data, "meta ads for plastic surgeons" no data. Combined **150**: passes gate 1. |
 | H1 | Facebook Ads for Plastic Surgeons and Aesthetic Clinics: Consults, Within Meta's Rules |
 | Primary keyword | facebook ads for plastic surgeons |
 | Secondary keywords | facebook ads for aesthetic clinics · meta ads for plastic surgeons · facebook ads for cosmetic surgery · facebook ads for med spa · can you advertise cosmetic surgery on facebook |
-| Gate 1, demand | Google autocomplete (US, 13 Dec 2026): "facebook ads for plastic surgeons", "facebook ads for aesthetic clinics", "meta ads for plastic surgeons in miami". Volume not yet measured. |
+| Gate 1, demand | Google autocomplete (US, 13 Dec 2026): "facebook ads for plastic surgeons", "facebook ads for aesthetic clinics", "meta ads for plastic surgeons in miami". KP 13 Dec: see Search volume. |
 | Gate 3, not a duplicate | clinic-facebook-ads targets "facebook ads for dentists" and general clinics; facebook-ads-for-chiropractors covers chiropractic. Neither covers cosmetic procedures, where the ad policy and the offer are different. Row 41 (health and wellness, 10) stays on hold. |
 | Gate 5, new information | Aditya's own cosmetic-clinic campaign (hair transplant: cost per chat ₹93 → ₹33 after retuning creative for intent) plus a plain reading of Meta's cosmetic-procedure rules: what gets ads rejected and how to brief creative that passes. |
 

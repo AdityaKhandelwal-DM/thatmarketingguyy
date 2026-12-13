@@ -7,11 +7,11 @@
 | URL slug | `/blog/tiktok-ads-vs-facebook-ads` |
 | Meta title | TikTok Ads vs Facebook Ads: Which Should a Business Use? |
 | Meta description | TikTok ads vs Facebook ads for a small business: who each reaches, what each needs in creative, where leads and sales come from, and which to test first. |
-| Search volume | **KP pending.** Not in the saved data. Measure "tiktok ads vs facebook ads", "facebook ads vs tiktok ads", "is tiktok ads better than facebook ads", "are tiktok ads worth it" (US+UK+AU+SG+UAE). Under 100 combined → `hold`. |
+| Search volume | Keyword Planner (13 Dec 2026, US+UK+AU+SG+UAE avg. monthly searches, Dec 2025 – Nov 2026): "are tiktok ads worth it" **140**, "tiktok ads vs facebook ads" 20, "facebook ads vs tiktok ads" 20, "is tiktok ads better than facebook ads" 10. Combined **190**: passes gate 1, but most of the demand is "are tiktok ads worth it": give it its own H2 in the searcher's wording and use it in the meta description. |
 | H1 | TikTok Ads vs Facebook Ads: Which One Should a Small Business Use? |
 | Primary keyword | tiktok ads vs facebook ads |
 | Secondary keywords | facebook ads vs tiktok ads · is tiktok ads better than facebook ads · are tiktok ads worth it · google ads vs facebook ads vs tiktok ads · tiktok or facebook ads for small business |
-| Gate 1, demand | Google autocomplete (US, 13 Dec 2026): "tiktok ads vs facebook ads", "facebook ads vs tiktok ads", "is tiktok ads better than facebook ads", "is facebook ads or tiktok ads better", "are tiktok ads worth it", "google ads vs facebook ads vs tiktok ads". Volume not yet measured. |
+| Gate 1, demand | Google autocomplete (US, 13 Dec 2026): "tiktok ads vs facebook ads", "facebook ads vs tiktok ads", "is tiktok ads better than facebook ads", "is facebook ads or tiktok ads better", "are tiktok ads worth it", "google ads vs facebook ads vs tiktok ads". KP 13 Dec: see Search volume. |
 | Gate 3, not a duplicate | facebook-ads-vs-google-ads-for-local-business and instagram-ads-cost compare Meta with Google and Instagram with Facebook; no post compares TikTok. Skip the dropshipping angle that autocomplete shows (off-target). |
 | Gate 5, new information | A practitioner who runs Meta for a living, saying plainly that he doesn't run TikTok ads (TikTok is banned in India, where he works), and giving the decision rule he uses when a client asks: offer type, creative capacity, lead vs purchase, and where the buyer is. |
 

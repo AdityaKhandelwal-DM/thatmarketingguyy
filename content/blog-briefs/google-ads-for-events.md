@@ -7,11 +7,11 @@
 | URL slug | `/blog/google-ads-for-events` |
 | Meta title | Google Ads for Events: Sell Tickets Before the Date |
 | Meta description | Google Ads for events: ticket-seller certification, date-bound budgets, event-name and 'things to do' keywords, and tracking ticket sales on your platform. |
-| Search volume | **KP pending.** Not in the saved data. Measure "google ads for events", "google ads event ticket sale", "how to promote an event on google", "google ads for concerts" (US+UK+AU+SG+UAE). Note: "google ads events" also matches conversion-event tracking searches; judge the promote-an-event intent. Under 100 → `hold`. |
+| Search volume | Keyword Planner (13 Dec 2026, US+UK+AU+SG+UAE avg. monthly searches, Dec 2025 – Nov 2026): "google ads for events" 30, "google ads event ticket sale" 10, "how to promote an event on google" 10, "google ads for concerts" no data. Combined **50**: under 100, row 66 is on `hold` (gate 1). |
 | H1 | Google Ads for Events: How to Sell Tickets and Fill Seats Before the Date |
 | Primary keyword | google ads for events |
 | Secondary keywords | google ads event ticket sale · how to promote an event on google · google ads for concerts · google ads for event venues · google ads for festivals |
-| Gate 1, demand | Google autocomplete (US, 13 Dec 2026): "google ads for events", "google ads event ticket sale". Volume not yet measured. |
+| Gate 1, demand | Google autocomplete (US, 13 Dec 2026): "google ads for events", "google ads event ticket sale". KP 13 Dec: see Search volume. |
 | Gate 3, not a duplicate | facebook-ads-for-events (live, Meta, 590) covers Meta; google-ads-for-hotels and google-ads-for-restaurants cover hospitality. No Google post covers ticketed events. Link to the Meta guide for audience-building and keep this one on search intent, policy and tracking. |
 | Gate 5, new information | Aditya's own Google failure for a nightlife venue (a Smart campaign: 16,326 clicks, one conversion, ₹12,758 per conversion) and why he moved it to a standard Search campaign, plus Google's ticket-seller rules that most event organisers don't know about. |
 

@@ -7,11 +7,11 @@
 | URL slug | `/blog/facebook-ads-for-interior-designers` |
 | Meta title | Facebook Ads for Interior Designers: Leads Worth Calling |
 | Meta description | Facebook ads for interior designers: portfolio creative, budget-filter forms, chat vs form, and how to judge leads when projects take months to sign. |
-| Search volume | **KP pending.** Not in the saved Keyword Planner data (20 Nov, 21 Nov, 30 Nov, 11 Dec 2026). Measure "facebook ads for interior designers", "meta ads for interior design", "facebook ads for interior design business" (US+UK+AU+SG+UAE) before writing; under 100 combined → `hold`. |
+| Search volume | Keyword Planner (13 Dec 2026, US+UK+AU+SG+UAE avg. monthly searches, Dec 2025 – Nov 2026): "facebook ads for interior designers" **110**, "meta ads for interior design" 10, "facebook ads for interior design business" no data. Combined **120**: passes gate 1. |
 | H1 | Facebook Ads for Interior Designers: Getting Project Leads Worth a Call |
 | Primary keyword | facebook ads for interior designers |
 | Secondary keywords | meta ads for interior design · facebook ads for interior design business · do facebook ads work for interior designers · instagram ads for interior designers · facebook ads for home decor stores |
-| Gate 1, demand | Google autocomplete (US, 13 Dec 2026): "facebook ads for interior designers", "meta ads for interior design" (both returned as suggestions). Volume not yet measured: see Search volume. |
+| Gate 1, demand | Google autocomplete (US, 13 Dec 2026): "facebook ads for interior designers", "meta ads for interior design" (both returned as suggestions). KP 13 Dec: see Search volume. |
 | Gate 3, not a duplicate | No post or queued row covers interior design. Closest: row 36 Facebook ads for contractors (roofing, remodeling, painting: trades that quote jobs) and row 19 ecommerce. This guide is for a design service sold through a consultation. |
 | Gate 5, new information | Aditya has not run an interior design client and says so. He uses his closest real campaign (a tiles & sanitaryware showroom, ₹37 per chat) and his high-ticket clinic fix (₹93 → ₹33 per chat) to show a filter-first setup, plus Meta's own lead-form guidance. |
 

@@ -7,7 +7,7 @@
 | URL slug | `/blog/facebook-ads-for-plumbers` |
 | Meta title | Facebook Ads for Plumbers, Electricians and HVAC Companies |
 | Meta description | Facebook ads for plumbers, electricians and HVAC firms: why emergencies don't come from Facebook, which offers do, service areas and call-ready leads. |
-| Search volume | Keyword Planner (21 Nov 2026, US+UK+AU+SG+UAE avg. monthly searches): "facebook ads for plumbers" **140**; "facebook ads for hvac" 30. "facebook ads for electricians" KP pending. |
+| Search volume | Keyword Planner (US+UK+AU+SG+UAE avg. monthly searches): "facebook ads for plumbers" **140**, "facebook ads for hvac" 30 (21 Nov 2026); "facebook ads for electricians" 50 (13 Dec 2026). Combined **220**. |
 | H1 | Facebook Ads for Plumbers, Electricians and HVAC: Jobs Booked Before the Emergency |
 | Primary keyword | facebook ads for plumbers |
 | Secondary keywords | facebook ads for plumbing · do facebook ads work for plumbers · facebook ads for electricians · facebook ads for hvac (30) · facebook ads for home service business |

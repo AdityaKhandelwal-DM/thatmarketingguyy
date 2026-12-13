@@ -7,11 +7,11 @@
 | URL slug | `/blog/white-label-ppc` |
 | Meta title | White Label PPC: How Agencies Outsource Google Ads Safely |
 | Meta description | White label PPC for agencies: what a Google Ads partner should do, who owns the account, how reporting and fees work, and the checks to run before signing. |
-| Search volume | **KP pending.** Not in the saved Keyword Planner data. Measure "white label ppc", "white label google ads", "white label google ads management", "white label ppc agency", "outsource ppc", "ppc outsourcing" (US+UK+AU+SG+UAE). Under 100 combined → `hold`. |
+| Search volume | Keyword Planner (13 Dec 2026, US+UK+AU+SG+UAE avg. monthly searches, Dec 2025 – Nov 2026): "white label ppc" **260**, "white label google ads" 210, "white label ppc agency" 140, "white label google ads management" 110, "outsource ppc" 70 (Google grouped "ppc outsourcing" into it). Combined **790**: passes gate 1. |
 | H1 | White Label PPC: How Agencies Outsource Google Ads Without Losing the Client |
 | Primary keyword | white label ppc |
 | Secondary keywords | white label google ads · white label google ads management · white label ppc agency india · outsource ppc services · outsource google ads |
-| Gate 1, demand | Google autocomplete (US, 13 Dec 2026): "white label ppc", "white label ppc agency india", "white label ppc management agency in india", "white label google ads agency", "white label google ads management", "outsource ppc services", "outsource google ads". Volume not yet measured. |
+| Gate 1, demand | Google autocomplete (US, 13 Dec 2026): "white label ppc", "white label ppc agency india", "white label ppc management agency in india", "white label google ads agency", "white label google ads management", "outsource ppc services", "outsource google ads". KP 13 Dec: see Search volume. |
 | Gate 3, not a duplicate | No post covers outsourcing by an agency. Row 47 (ppc-agency) is a business choosing an agency or specialist; hire-facebook-ads-expert-india covers a business hiring a remote Meta specialist. This post's reader is an agency or consultant reselling Google Ads under its own brand. Do not repeat row 47's fee or agency-vs-specialist sections: link to it. |
 | Gate 5, new information | Written by the person who would be the white-label partner: the exact hand-over list (MCC link, access level, naming, change log, report template, response time across time zones) and the one thing Aditya refuses to do (run an account he can't see the conversions for). |
 

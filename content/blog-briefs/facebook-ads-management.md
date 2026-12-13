@@ -7,7 +7,7 @@
 | URL slug | `/blog/facebook-ads-management` |
 | Meta title | Facebook Ads Management: What's Included Week to Week |
 | Meta description | What Facebook ads management should include every week and month: testing, tracking, budgets, reporting, and the questions to ask before you hand it over. |
-| Search volume | Keyword Planner (20 Nov 2026, US+UK+AU+SG+UAE avg. monthly searches): "facebook ads management" **74,000** (Google groups it with "facebook ads manager", the tool, so most of it is not hire intent). "facebook ads management pricing" 20, "facebook ads services" 320 (21 Nov). Re-check "facebook ads management services" and "meta ads management" in the next KP session. |
+| Search volume | Keyword Planner (20 Nov 2026, US+UK+AU+SG+UAE avg. monthly searches): "facebook ads management" **74,000** (Google groups it with "facebook ads manager", the tool, so most of it is not hire intent; re-checked 13 Dec: still 74,000). Clean hire intent, KP 13 Dec 2026: "facebook ads management services" **320**, "meta ads management" **260** = 580. Also "facebook ads management pricing" 20, "facebook ads services" 320 (21 Nov). |
 | H1 | Facebook Ads Management: What It Includes, Week by Week, and What to Ask |
 | Primary keyword | facebook ads management |
 | Secondary keywords | facebook ads management services · meta ads management · facebook ads done for you · meta ads manager for hire · facebook ads management pricing |

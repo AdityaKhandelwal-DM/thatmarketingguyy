@@ -7,11 +7,11 @@
 | URL slug | `/blog/google-partner-agency` |
 | Meta title | Google Partner Agency: What the Badge Means When Hiring |
 | Meta description | What a Google Partner or Premier Partner badge proves, what it doesn't, how to check an agency's status, and what to ask before hiring a Google Ads agency. |
-| Search volume | **KP pending.** Not in the saved data. Measure "google partner agency", "google premier partner agency", "google ads partner agency", "google certified partner agency", "google partners directory" (US+UK+AU+SG+UAE). Under 100 combined → `hold`. |
+| Search volume | Keyword Planner (13 Dec 2026, US+UK+AU+SG+UAE avg. monthly searches, Dec 2025 – Nov 2026): "google partner agency" **110**, "google premier partner agency" 20, "google ads partner agency" 10, "google certified partner agency" 10 (combined **150**: passes gate 1); "google partners directory" 880 (people looking up the directory: answer how to check an agency there). |
 | H1 | Google Partner Agency: What the Badge Means (and Doesn't) When You're Hiring |
 | Primary keyword | google partner agency |
 | Secondary keywords | google premier partner agency · google ads partner agency · google certified partner agency · google ads partner badge · google partners directory |
-| Gate 1, demand | Google autocomplete (US, 13 Dec 2026): "google partner agency", "google premier partner agency", "google ads partner agency", "google certified partner agency", "official google partner agency", "google partners directory". Volume not yet measured. |
+| Gate 1, demand | Google autocomplete (US, 13 Dec 2026): "google partner agency", "google premier partner agency", "google ads partner agency", "google certified partner agency", "official google partner agency", "google partners directory". KP 13 Dec: see Search volume. |
 | Gate 3, not a duplicate | No post covers the Partner badge. how-to-hire-a-google-ads-consultant covers red flags in general; this post answers one question buyers ask about credentials. Keep red-flag lists short and link to that post. |
 | Gate 5, new information | A plain reading of Google's own badge requirements (optimisation score, spend, certifications, all measured on the agency's manager account) set against what actually predicts results for a small account, from someone who has seen a certified-looking setup burn ₹4.79L. |
 
