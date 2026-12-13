@@ -86,6 +86,18 @@ H2/H3 in the searcher's wording.
 | 57 | todo | Google | Google Ads for Nonprofits: Google Ad Grants, the Rules and When to Pay for Ads | google ad grants (4,400) + google ads for nonprofits (590) · guide | [brief](blog-briefs/google-ads-for-nonprofits.md) |
 | 60 | todo | Meta | Facebook Ads for Cleaning Businesses: Booked Jobs and Repeat Clients | facebook ads for cleaning business (110) · guide | [brief](blog-briefs/facebook-ads-for-cleaning-business.md) |
 | 59 | todo | Google | Google Ads for SaaS: Getting Trials and Demos Without Paying for Every "Free Tool" Search | google ads for saas (110) · guide | [brief](blog-briefs/google-ads-for-saas.md) |
+| 61 | todo | Meta | Facebook Ads for Interior Designers: Getting Project Leads Worth a Call | facebook ads for interior designers (KP pending) · guide | [brief](blog-briefs/facebook-ads-for-interior-designers.md) |
+| 62 | todo | Google | White Label PPC: How Agencies Outsource Google Ads Without Losing the Client | white label ppc + white label google ads + outsource ppc (KP pending) · post | [brief](blog-briefs/white-label-ppc.md) |
+| 63 | todo | Meta | Facebook Ads Consultant: When You Need an Audit, Advice or Someone to Run It | facebook ads consultant (70) + meta ads consultant (50) = 120 · post | [brief](blog-briefs/facebook-ads-consultant.md) |
+| 64 | todo | Google | Google Ads for B2B: How to Get Qualified Leads, Not Just Form Fills | google ads for b2b (140) · guide | [brief](blog-briefs/google-ads-for-b2b.md) |
+| 65 | todo | Meta | Facebook Ads for Plastic Surgeons and Aesthetic Clinics: Consults, Within Meta's Rules | facebook ads for plastic surgeons + aesthetic clinics (KP pending) · guide | [brief](blog-briefs/facebook-ads-for-plastic-surgeons.md) |
+| 66 | todo | Google | Google Ads for Events: How to Sell Tickets and Fill Seats Before the Date | google ads for events (KP pending) · guide | [brief](blog-briefs/google-ads-for-events.md) |
+| 67 | todo | Meta | TikTok Ads vs Facebook Ads: Which One Should a Small Business Use? | tiktok ads vs facebook ads (KP pending) · post | [brief](blog-briefs/tiktok-ads-vs-facebook-ads.md) |
+| 68 | todo | Google | Google Ads Agency in Dubai: What It Costs, What Clicks Cost and How to Choose | google ads agency dubai (260, UAE only) + ppc agency dubai (260) · post | [brief](blog-briefs/google-ads-agency-dubai.md) |
+| 69 | todo | Meta | Facebook Ads for Plumbers, Electricians and HVAC: Jobs Booked Before the Emergency | facebook ads for plumbers (140) + hvac (30) · guide | [brief](blog-briefs/facebook-ads-for-plumbers.md) |
+| 70 | todo | Google | Google Partner Agency: What the Badge Means (and Doesn't) When You're Hiring | google partner agency (KP pending) · post | [brief](blog-briefs/google-partner-agency.md) |
+| 71 | todo | Meta | Facebook Ads Management: What It Includes, Week by Week, and What to Ask | facebook ads management (74,000, mostly 'ads manager' tool searches) · post | [brief](blog-briefs/facebook-ads-management.md) |
+| 72 | todo | Google | Google Ads for Education: How Colleges and Training Institutes Turn Searches Into Enrolments | google ads for education (KP pending) · guide | [brief](blog-briefs/google-ads-for-education.md) |
 | 33 | hold: under 100 searches/mo (gate 1) | Google | Google Ads for Schools and Colleges | google ads for schools (40) | [brief](blog-briefs/google-ads-for-schools.md) |
 | 27 | hold: under 100 searches/mo (gate 1) | Meta | Meta Ads Audit: What a Good One Checks | meta ads audit (40) + facebook ads audit (40) | [brief](blog-briefs/meta-ads-audit.md) |
 | 22 | hold: under 100 searches/mo (gate 1) | Google | Hiring a Remote Google Ads Consultant in Singapore, Australia or the UK | remote google ads consultant (no data) | [brief](blog-briefs/remote-google-ads-consultant.md) |
@@ -111,6 +123,19 @@ candidates checked). Below 100 and not added: FB salons/hair salons/beauty
 (10–40), FB coaches (40), FB photographers (90), Google moving (90), Google ads
 agency for small business (90). "performance max" (1,900) is a platform
 tutorial: parked under Later.
+
+Rows 61–72 added 13 Dec 2026 (no browser: Google autocomplete over HTTP plus
+saved Keyword Planner data from 20/21/30 Nov and the UAE pull of 11 Dec).
+Rows marked **KP pending** have no Keyword Planner volume yet: they fail gate 1
+until measured, so the writer skips them; measure them in the next Keyword
+Planner session and set any under 100 to `hold`. Row 63 absorbs held row 27
+(meta ads audit). Row 72 can absorb held row 33 (Google schools) as one H3.
+Rejected: Facebook ads for wedding venues (covered by facebook-ads-for-events),
+YouTube ads for small business (secondary keyword of row 48), Instagram ads for
+business 590 (answered by instagram-ads-cost: refresh candidate, not a new
+post), Facebook ads for jewelry / Shopify / dropshipping (row 19) and
+landscaping (row 36), Google physio (too close to chiropractors), Facebook
+coaches (40), social media agency Dubai (organic social intent).
 
 ## Refresh backlog (existing posts with bigger keywords — 1 refresh per 6 new posts)
 
