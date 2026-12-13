@@ -159,7 +159,7 @@ add sections and FAQ for the bigger keyword, set `updated:`; never change the UR
 | /blog/how-to-hire-a-facebook-ads-expert | facebook ads specialist + meta ads specialist + meta ads expert | ~480 | todo |
 | /blog/medical-practice-google-ads | google ads for doctors + google ads for healthcare | 110 + 110 | todo |
 | /blog/google-ads-cost-per-day | google ads cost per click (add an H2 + FAQ "What is the average cost per click on Google Ads?") | 590 | todo |
-| /blog/are-facebook-ads-worth-it-for-small-business | facebook ads for business + are facebook ads worth it (924 words, no FAQ: add an H2 per question and a FAQ, post length is 1,800–2,800) | 4,400 + 210 | todo (checkup 2026-12-13) |
+| /blog/are-facebook-ads-worth-it-for-small-business | facebook ads for business + are facebook ads worth it (924 words, no FAQ: add an H2 per question and a FAQ, post length is 1,800–2,800) | 4,400 + 210 | done 2026-12-13 |
 | /blog/google-ads-vs-seo | google ads and seo + google ads vs seo (976 words, no FAQ: add "Can Google Ads and SEO work together?" H2 + FAQ) | 390 + 170 | todo (checkup 2026-12-13) |
 | /blog/google-ads-for-restaurants | google ads for restaurants + restaurant google ads + adwords for restaurants (1,304 words; GSC 63 impressions at position 71, 29 Nov) | 90 + GSC | todo (checkup 2026-12-13) |
 | /blog/facebook-ads-for-real-estate | facebook ads for real estate (1,194 words, below post length; biggest keyword of any thin post) | 880 | todo (checkup 2026-12-13) |

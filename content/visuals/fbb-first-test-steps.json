@@ -1,0 +1,16 @@
+{
+  "type": "steps",
+  "eyebrow": "Facebook ads for business",
+  "title": "A first Facebook ads test in six steps",
+  "highlight": "six steps",
+  "platforms": ["meta", "whatsapp"],
+  "steps": [
+    { "title": "Own the accounts", "detail": "Page, Instagram and Business Manager in your name." },
+    { "title": "Install tracking", "detail": "Pixel and Conversions API before the first ad." },
+    { "title": "One objective", "detail": "Leads, Sales or messages. Not traffic." },
+    { "title": "One offer, three ads", "detail": "A specific offer, phone-shot photos and video." },
+    { "title": "Budget + stop rule", "detail": "Written down before launch." },
+    { "title": "Same-day replies", "detail": "Note which enquiries became customers." }
+  ],
+  "takeaway": "Judge it after two to four weeks, on cost per customer, not likes."
+}
