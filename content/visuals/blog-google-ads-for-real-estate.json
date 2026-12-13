@@ -1,0 +1,13 @@
+{
+  "type": "banner",
+  "eyebrow": "Google Ads guide",
+  "title": "Google Ads for real estate agents",
+  "highlight": "real estate agents",
+  "platforms": ["google-ads"],
+  "side": {
+    "kind": "stat",
+    "label": "Cost per call or directions action",
+    "value": "₹9.87",
+    "note": "(~$0.12) on a hotel campaign in India, 1,170 actions. Not a real estate account."
+  }
+}

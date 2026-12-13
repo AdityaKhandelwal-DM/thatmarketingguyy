@@ -1,0 +1,16 @@
+{
+  "type": "flow",
+  "eyebrow": "Seller pipeline",
+  "title": "From a search to a signed listing",
+  "highlight": "signed listing",
+  "platforms": ["google-ads"],
+  "steps": [
+    { "label": "Search", "note": "\"Home valuation [suburb]\"" },
+    { "label": "Ad and valuation page", "note": "Area and offer named" },
+    { "label": "Lead tracked", "note": "Call or short form" },
+    { "label": "Called back fast", "note": "Where most money leaks" },
+    { "label": "Appointment, then listing", "note": "What the budget pays for" }
+  ],
+  "leak": 3,
+  "takeaway": "A lead nobody rings back is a paid click that went to another agent."
+}

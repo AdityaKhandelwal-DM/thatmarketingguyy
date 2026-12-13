@@ -1,0 +1,17 @@
+{
+  "type": "steps",
+  "eyebrow": "Setup order",
+  "title": "Google Ads for real estate in 7 steps",
+  "highlight": "7 steps",
+  "platforms": ["google-ads"],
+  "steps": [
+    { "title": "Sellers first", "detail": "One Search campaign." },
+    { "title": "Suburbs you cover", "detail": "Within the housing rules." },
+    { "title": "Intent keywords", "detail": "Exact, phrase, negatives." },
+    { "title": "Name area and offer", "detail": "Valuation, this week." },
+    { "title": "One action per page", "detail": "Number on top, short form." },
+    { "title": "Count bookings", "detail": "Valuations, not form fills." },
+    { "title": "Cap by listing value", "detail": "Work back from commission." }
+  ],
+  "takeaway": "Add a buyer campaign only after sellers are working."
+}
