@@ -1,0 +1,17 @@
+{
+  "type": "steps",
+  "eyebrow": "Setup order",
+  "title": "Facebook ads for real estate in 7 steps",
+  "highlight": "7 steps",
+  "platforms": ["meta", "instagram"],
+  "steps": [
+    { "title": "One offer", "detail": "A valuation or one listing." },
+    { "title": "Leads objective", "detail": "Instant form, not traffic." },
+    { "title": "Declare Housing", "detail": "Where Meta requires it." },
+    { "title": "City or radius", "detail": "No postcodes or age." },
+    { "title": "Video first", "detail": "Facebook and Instagram." },
+    { "title": "Leads to a phone", "detail": "Alert, then call fast." },
+    { "title": "Judge by viewings", "detail": "Not cost per lead." }
+  ],
+  "takeaway": "Add a second offer only after the first one books viewings."
+}

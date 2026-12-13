@@ -1,0 +1,15 @@
+{
+  "type": "flow",
+  "eyebrow": "Hypothetical example",
+  "title": "From $1,000 of ads to a booked viewing",
+  "highlight": "booked viewing",
+  "platforms": ["meta"],
+  "steps": [
+    { "label": "Spend", "value": "$1,000", "note": "One month, one offer" },
+    { "label": "Form leads", "value": "40", "note": "$25 per lead" },
+    { "label": "Answered the call", "value": "10", "note": "Where most leads leak" },
+    { "label": "Viewings booked", "value": "3", "note": "About $333 each" }
+  ],
+  "leak": 2,
+  "takeaway": "Hypothetical numbers. Track cost per viewing, not cost per lead."
+}
