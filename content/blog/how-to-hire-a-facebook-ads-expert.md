@@ -1,6 +1,7 @@
 ---
 title: How to Hire a Facebook Ads Expert: 10 Questions to Ask Before You Pay Anyone
-description: How to hire a Facebook ads expert without wasting money: what they do, what to ask, who owns the account, and what to expect in 90 days.
+metaTitle: "How to Hire a Facebook Ads Expert: 10 Questions to Ask"
+description: How to hire a Facebook ads expert or Meta ads specialist: 10 questions to ask, who should own the ad account, and what to expect in 90 days.
 date: 2026-10-01
 updated: 2026-12-13
 keyword: hire facebook ads expert

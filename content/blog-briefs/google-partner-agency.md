@@ -18,7 +18,7 @@
 ## Angle
 
 - Reader: business owner comparing Google Ads agencies, some advertising Partner or Premier Partner badges.
-- Do NOT state whether Aditya is a Google Partner unless he confirms it in the PR review; the writer leaves a note for him.
+- Aditya is NOT a Google Partner (confirmed 13 Dec 2026). Say so plainly and honestly where relevant (e.g. "I'm not a Google Partner myself; here's what I'd check instead"); never imply a badge, and never knock the programme to make up for it.
 - Requirements and thresholds only from the linked Google Help page on the day of writing.
 
 ## Outline
