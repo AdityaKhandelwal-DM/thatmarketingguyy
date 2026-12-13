@@ -25,7 +25,7 @@ It is not cheap in most markets, and a lead can take months to turn into a commi
 An estate agent is not a shop with a till. Three things change how I would build the account.
 
 - **Sellers and buyers search for opposite things.** A seller types "sell my house [suburb]", "home valuation" or "estate agent near me". A buyer types "3 bedroom house [suburb]" or "apartments for sale [area]". A seller is usually worth far more to an agent, so they get their own campaign, their own ads and their own page.
-- **Housing ads carry extra rules.** In some countries, including the US and Canada, Google limits personalised targeting for housing ads, so location and keywords do most of the work. The rules differ by country, so read Google's current policy for yours on the [Google Ads Help Centre](https://support.google.com/google-ads) before you build anything.
+- **Housing ads carry extra rules.** In some countries, including the US and Canada, Google limits personalised targeting for housing ads, so location and keywords do most of the work. The rules differ by country, so read Google's [personalized advertising policy](https://support.google.com/adspolicy/answer/143465) for yours before you build anything.
 - **The pipeline is long and slow.** A form today may become a signed listing in four months. Counting form fills tells you little. What matters is how many became a valuation appointment, and how many of those signed.
 
 ![Google Ads for real estate agents: a seller campaign and a buyer campaign each get their own keywords, ads and landing page, because the two searchers want opposite things.](gadsre-seller-vs-buyer)

@@ -6,7 +6,7 @@
   "platforms": ["google-ads"],
   "left": {
     "name": "Seller campaign",
-    "rows": [["Searches", "Home valuation, sell my house"], ["Offer", "Free appraisal"], ["Page", "Short valuation form"], ["Worth to you", "A listing"]],
+    "rows": [["Searches", "Home valuation, sell my house"], ["Offer", "Valuation or appraisal"], ["Page", "Short valuation form"], ["Worth to you", "A listing"]],
     "verdict": "Fewer leads, each worth far more",
     "good": true
   },

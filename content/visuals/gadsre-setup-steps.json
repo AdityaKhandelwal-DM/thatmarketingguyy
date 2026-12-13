@@ -10,7 +10,7 @@
     { "title": "Intent keywords", "detail": "Exact, phrase, negatives." },
     { "title": "Name area and offer", "detail": "Valuation, this week." },
     { "title": "One action per page", "detail": "Number on top, short form." },
-    { "title": "Track appointments", "detail": "Not just form fills." },
+    { "title": "Count bookings", "detail": "Valuations, not form fills." },
     { "title": "Cap by listing value", "detail": "Work back from commission." }
   ],
   "takeaway": "Add a buyer campaign only after sellers are working."
