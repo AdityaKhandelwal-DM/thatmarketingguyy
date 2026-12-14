@@ -14,25 +14,25 @@
  */
 
 const raw = {
-  metaSpendInr: 6_519_731,
+  metaSpendInr: 6_781_249,
   metaAccounts: 87,
-  metaLeads: 21_899, // Meta form leads
-  metaConversations: 135_598, // WhatsApp, Messenger & Instagram DM conversations started (kept out of leads)
-  googleSpendInr: 2_469_425,
+  metaLeads: 22_394, // Meta form leads
+  metaConversations: 141_339, // WhatsApp, Messenger & Instagram DM conversations started (kept out of leads)
+  googleSpendInr: 2_542_774,
   googleAccounts: 16,
-  googleConversions: 118_625, // calls, direction requests, form fills
+  googleConversions: 122_127, // calls, direction requests, form fills
   pre2023SpendInr: 1_700_000,
   pre2023Accounts: 2,
   inrPerUsd: 83.4, // rate used for the $ figures at the last sync
-  metaSyncedOn: "1 Dec 2026",
-  googleSyncedOn: "1 Dec 2026",
+  metaSyncedOn: "14 Dec 2026",
+  googleSyncedOn: "14 Dec 2026",
   // Case figures: one live Meta lead campaign (the "career institute" case),
   // lifetime, refreshed by the numbers-sync agent. The campaign's identity
   // stays in the private working files, never here.
   eduLeads: 3_068,
   eduCostPerLeadInr: 34.86,
   eduSpendInr: 106_940,
-  eduReach: 1_730_084,
+  eduReach: 1_704_708,
   eduSyncedOn: "14 Dec 2026",
 };
 
