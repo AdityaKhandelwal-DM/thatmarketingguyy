@@ -62,7 +62,7 @@ H2/H3 in the searcher's wording.
 | 37 | done 2026-12-09 | Google | Google Ads for Law Firms: How Small Firms Get Cases Without Burning Budget | google ads for law firms (320) + lawyers (260) · guide | [brief](blog-briefs/google-ads-for-law-firms.md) |
 | 45 | done 2026-12-12 | Meta | Facebook Ads for Chiropractors: New Patient Offers That Fill the Schedule | facebook ads for chiropractors (480) · guide | [brief](blog-briefs/facebook-ads-for-chiropractors.md) |
 | 40 | done 2026-12-13 | Google | Google Ads for Real Estate: Buyer and Seller Leads for Agents, Step by Step | google ads for real estate (390) + agents (210) · guide | [brief](blog-briefs/google-ads-for-real-estate.md) |
-| 17 | todo | Meta | Meta Ads Not Spending? 8 Reasons Your Facebook Ads Aren't Delivering | not spending/delivering cluster (~190) + Search Console · post | [brief](blog-briefs/meta-ads-not-spending.md) |
+| 17 | done 2026-12-14 | Meta | Meta Ads Not Spending? 8 Reasons Your Facebook Ads Aren't Delivering | not spending/delivering cluster (~190) + Search Console · post | [brief](blog-briefs/meta-ads-not-spending.md) |
 | 18 | todo | Google | Is Google Ads Worth It for a Small Business in 2026? An Honest Answer | are google ads worth it (390) + is google ads worth it (320) · post | [brief](blog-briefs/is-google-ads-worth-it-for-small-business.md) |
 | 38 | todo | Meta | Facebook Ads for Hotels and Resorts: Direct Bookings Without the OTA Commission | facebook ads for hotels (720) · guide | [brief](blog-briefs/facebook-ads-for-hotels.md) |
 | 42 | todo | Google | Google Ads Management: What It Includes, What It Costs and What to Ask | google ads management (1,900) · post | [brief](blog-briefs/google-ads-management.md) |
