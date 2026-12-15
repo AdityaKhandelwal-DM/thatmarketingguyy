@@ -22,9 +22,9 @@ Most of the time one of three things is true. The ad is still in review or was r
 
 Before you edit a single setting, open Ads Manager and look at the **Delivery** column at all three levels: campaign, ad set and ad. It usually says something useful in plain words: "In review", "Not delivering", "Learning", "Limited", "Rejected", "Off".
 
-Then screenshot it. I do this on every account I open, because editing the campaign changes the status, and once you've changed three things you can't tell which one mattered. A screenshot is a before picture.
+Then screenshot it, because editing the campaign changes the status, and once you've changed three things you can't tell which one mattered. A screenshot is a before picture.
 
-The status tells you which level the problem lives at. A campaign that says "Active" while its only ad says "Rejected" is not a budget problem. An ad set that says "Limited" is a problem with audience or bid. Don't skip this step. Half the accounts I've been asked to look at had the answer written in that column.
+The status tells you which level the problem lives at. A campaign that says "Active" while its only ad says "Rejected" is not a budget problem. An ad set that says "Limited" is a problem with audience or bid. Don't skip this step: the answer is often written right there.
 
 ![The order I check when Meta ads aren't spending: review status, payment, audience, bid, budget, edits, creative, then account restrictions.](mns-check-order-map)
 
@@ -36,7 +36,7 @@ The status tells you which level the problem lives at. A campaign that says "Act
 
 **What I check:** the ad's status, then the rejection reason in Account Quality inside Business Support Home. New ads are usually reviewed within a day, though it can take longer. If an ad stays in review for several days, I look for a policy trigger in the ad itself: a before-and-after image, a claim about someone's health or finances, or text that speaks to a personal attribute.
 
-I won't list Meta's policy rules here, because they change. Read the current version on [Meta's Business Help Centre](https://www.facebook.com/business/help) and compare it with your ad. If you disagree with a rejection, request a review rather than rebuilding the ad from scratch, so you keep the ad's history.
+I won't list Meta's policy rules here, because they change. Read the current version in [Meta's Advertising Standards](https://transparency.meta.com/policies/ad-standards/) and compare it with your ad. If you disagree with a rejection, request a review rather than rebuilding the ad from scratch, so you keep the ad's history.
 
 ### 2. Payment failed or the account spending limit was hit
 
@@ -80,7 +80,7 @@ The fix is rarely "add more interests". It's the opposite: remove layers until d
 
 **What it looks like:** the ad set sits in "Learning" for weeks, or flips between "Learning" and "Learning limited", and performance wobbles.
 
-**What I check:** the activity history. Meta needs a steady run of results before it settles, and it restarts that process when you make a significant edit: a new audience, a different optimisation event, a big budget jump, a new creative. [Meta explains the learning phase in its Help Centre](https://www.facebook.com/business/help); read the current threshold there rather than trusting a number from a blog post.
+**What I check:** the activity history. Meta needs a steady run of results before it settles, and it restarts that process when you make a significant edit: a new audience, a different optimisation event, a big budget jump, a new creative. [Meta explains the learning phase in its Help Centre](https://www.facebook.com/business/help/112167992830700); read the current threshold there rather than trusting a number from a blog post.
 
 I set a fixed check at 48 hours and leave the campaign alone until then, apart from fixing anything broken. Owners who edit a campaign every few hours are usually the ones whose campaigns never leave the learning phase.
 
@@ -90,7 +90,7 @@ I set a fixed check at 48 hours and leave the campaign alone until then, apart f
 
 **What I check:** frequency and click-through over the last seven days against the last thirty. When the same people see the same ad many times and stop reacting, Meta's auction scores it lower and shows it less.
 
-**From my accounts:** the farmhouse event venue on my [results page](/results) runs one scaled WhatsApp campaign. I replace the creative the moment it tires, not after the numbers sag. It holds at ₹6.36 (~$0.08) per conversation with a ₹1.46 click cost, on ₹32K (about $390) of spend, in India, where costs are far lower than in the US, UK or Australia. The lesson that transfers is the habit: new creative ready before the old one dies.
+**From my accounts:** the farmhouse event venue on my [results page](/results) runs one scaled WhatsApp campaign. I replace the creative the moment it tires, not after the numbers sag. It holds at ₹6.36 (~$0.08) per conversation with a ₹1.46 click cost, on ₹32K (about $385) of spend, in India, where costs are far lower than in the US, UK or Australia. The lesson that transfers is the habit: new creative ready before the old one dies.
 
 ### 8. The account or Page has a restriction
 
@@ -100,7 +100,7 @@ I set a fixed check at 48 hours and leave the campaign alone until then, apart f
 
 ## How do I increase the spending limit on Facebook ads?
 
-You change the account spending limit in Billing and payments, inside Ads Manager's settings. The exact menu names move around, so use these steps as a guide rather than a script.
+You change the account spending limit in Billing and payments, inside Ads Manager's settings. You need to be an admin of the ad account. The exact menu names move around, so use these steps as a guide rather than a script, and check [Meta's page on account spending limits](https://www.facebook.com/business/help/141820733085330) if a menu has moved.
 
 ![Four steps to review or raise the account spending limit in Ads Manager, from opening billing to saving the new limit.](mns-spending-limit-steps)
 
@@ -109,7 +109,7 @@ You change the account spending limit in Billing and payments, inside Ads Manage
 3. Check what is set and how much of it you've used.
 4. Raise it, or remove it if you don't want a cap, and save.
 
-Two notes. The spending limit is separate from your daily or lifetime campaign budget, and from any payment threshold Meta applies to a new account. A new account can also have a low billing threshold at first, which stops ads until a payment goes through. If billing looks fine and the limit looks right, go back to the delivery column.
+Two notes. The spending limit is separate from your daily or lifetime campaign budget. It is also separate from the daily spending limit Meta sets on the account itself, which resets every day: if ads pause before reaching your budget or your own limit, that may be the one you hit. When the account spending limit is reached, the ads can still show as active in Ads Manager, so don't rely on the status alone. If billing looks fine and the limit looks right, go back to the delivery column.
 
 ## Why can't I see my own Facebook ad?
 
