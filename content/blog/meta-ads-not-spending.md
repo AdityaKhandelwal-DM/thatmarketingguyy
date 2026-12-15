@@ -8,7 +8,7 @@ keyword: meta ads not spending
 image: blog-meta-ads-not-spending
 ---
 
-Your Meta ads not spending is a strange problem to have. You set a daily budget, you published the campaign, and Ads Manager shows a few cents, or a flat zero, against a budget that should have gone out by now.
+Meta ads not spending is a strange problem to have. You set a daily budget, you published the campaign, and Ads Manager shows a few cents, or a flat zero, against a budget that should have gone out by now.
 
 Nothing is being wasted, so it feels harmless. It isn't. Every day the campaign sits still is a day with no leads, and you can't judge an ad that nobody saw.
 
