@@ -1,0 +1,20 @@
+{
+  "type": "compare",
+  "eyebrow": "Hypothetical example",
+  "title": "Same $5 a day, two different goals",
+  "highlight": "two different goals",
+  "platforms": ["meta"],
+  "left": {
+    "name": "Goal: purchases",
+    "rows": [["Budget per week", "$35"], ["Cost of one sale", "~$40"], ["Results per week", "Under 1"]],
+    "verdict": "Too little to learn from",
+    "good": false
+  },
+  "right": {
+    "name": "Goal: leads",
+    "rows": [["Budget per week", "$35"], ["Cost of one lead", "~$5"], ["Results per week", "About 7"]],
+    "verdict": "Enough to start learning",
+    "good": true
+  },
+  "takeaway": "Illustrative numbers, not a client. Pick a goal the budget can repeat."
+}

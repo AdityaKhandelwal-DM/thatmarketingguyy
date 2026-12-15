@@ -1,0 +1,14 @@
+{
+  "type": "steps",
+  "eyebrow": "Spending limit",
+  "title": "Check the account spending limit",
+  "highlight": "spending limit",
+  "platforms": ["meta"],
+  "steps": [
+    { "title": "Open Ads Manager", "detail": "Go to Billing and payments." },
+    { "title": "Find the limit", "detail": "Look for Account spending limit." },
+    { "title": "Compare", "detail": "See what is set and what is used." },
+    { "title": "Raise or remove", "detail": "Save, then re-check delivery." }
+  ],
+  "takeaway": "The limit is separate from your campaign budget."
+}
