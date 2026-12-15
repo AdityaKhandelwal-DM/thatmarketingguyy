@@ -1,5 +1,6 @@
 ---
 title: Facebook Ads Agency Not Delivering Results? 7 Signs and What to Do Next
+metaTitle: "Facebook Ads Agency Not Delivering Results? 7 Signs"
 description: Facebook ads agency not delivering results? Seven signs it's the agency, not the ads, how long ads need, and how to get your ad account back.
 date: 2026-10-19
 updated: 2026-12-13

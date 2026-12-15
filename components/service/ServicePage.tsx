@@ -77,6 +77,7 @@ export default function ServicePage(p: ServicePageProps) {
     image: `${BASE}${p.path}/opengraph-image`,
     provider: {
       "@type": "Person",
+      "@id": `${BASE}/#person`,
       name: "Aditya Khandelwal",
       jobTitle: "Performance Marketing Consultant",
       url: `${BASE}/about`,

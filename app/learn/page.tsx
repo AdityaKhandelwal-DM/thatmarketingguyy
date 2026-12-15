@@ -36,7 +36,7 @@ const modules = [
 ];
 
 export const metadata: Metadata = {
-  title: "Learn Meta & Google Ads: ₹99 Blueprints & Masterclass",
+  title: "Learn Meta & Google Ads: Blueprints",
   description:
     "Learn to run your own ads without an agency. Industry blueprints and the Zero to Revenue masterclass, both in production. Real dashboards, step-by-step.",
   alternates: { canonical: "/learn" },

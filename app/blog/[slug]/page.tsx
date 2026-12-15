@@ -66,11 +66,14 @@ export default async function PostPage({
     datePublished: post.date,
     dateModified: post.updated ?? post.date,
     image: `https://www.thatmarketingguyy.com/images/${post.image}.webp`,
+    mainEntityOfPage: `https://www.thatmarketingguyy.com/blog/${post.slug}`,
     author: {
       "@type": "Person",
+      "@id": "https://www.thatmarketingguyy.com/#person",
       name: "Aditya Khandelwal",
       url: "https://www.thatmarketingguyy.com/about",
     },
+    publisher: { "@id": "https://www.thatmarketingguyy.com/#organization" },
   };
 
   const faqLd = post.faq.length

@@ -56,7 +56,7 @@ const perks: { icon: LucideIcon; title: string; desc: string }[] = [
 // ─── Page ─────────────────────────────────────────────────────────────────────
 
 export const metadata: Metadata = {
-  title: "Careers at thatmarketingguy",
+  title: "Careers: Marketing & Content Roles",
   description: "Video editing, content and performance marketing roles at thatmarketingguy. Real work, real learning, portfolio-worthy results.",
   alternates: { canonical: "/careers" },
 };
