@@ -1,0 +1,16 @@
+{
+  "type": "map",
+  "eyebrow": "Google Ads management report",
+  "title": "How to read the report, in order",
+  "highlight": "in order",
+  "platforms": ["google-ads"],
+  "columns": ["Line", "What it tells you", "Warning sign"],
+  "rows": [
+    { "name": "Spend", "cells": ["What went to Google this month", "Spend rising with no reason given"] },
+    { "name": "Conversions", "cells": ["Calls, forms, bookings counted", "No definition of a conversion"] },
+    { "name": "Cost each", "cells": ["Spend divided by conversions", "Only clicks or traffic shown"] },
+    { "name": "Search terms", "cells": ["What you stopped paying for", "Never mentioned"] },
+    { "name": "Changes", "cells": ["What moved and why", "No list of changes"] }
+  ],
+  "takeaway": "Cost per conversion first. Clicks are context."
+}
