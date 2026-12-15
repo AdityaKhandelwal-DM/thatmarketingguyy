@@ -10,7 +10,7 @@
     { "title": "Spend vs budget", "detail": "Money going where enquiries come from." },
     { "title": "Anything odd", "detail": "Cost spikes, disapproved ads, stalled campaigns." },
     { "title": "Change log", "detail": "Date, reason, what to expect." },
-    { "title": "Written report", "detail": "Cost per conversion first, on a set day." }
+    { "title": "Written report", "detail": "Monthly, cost per conversion first." }
   ],
   "takeaway": "If nobody can show you this routine, you are paying for a login."
 }

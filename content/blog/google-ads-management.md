@@ -10,7 +10,7 @@ image: blog-google-ads-management
 
 Someone quotes you a monthly fee for Google Ads management, and the proposal says "campaign optimisation" three times. Nobody tells you what that means on a Tuesday afternoon, which screens they open, or what you should be able to point at after a month. So you either trust the fee or guess.
 
-This post spells out what Google Ads management should include week by week, how the fees are usually structured, what a report has to show, and the questions I'd ask before paying anyone, me included. I'm Aditya, a solo consultant who runs Google and Meta ads from India for owners overseas.
+This post spells out what Google Ads management should include week by week, how the fees are usually structured, what a report has to show, and the questions I'd ask before paying anyone, me included. I run Google and Meta ad accounts myself, from India, for owners overseas.
 
 ## What does Google Ads management include?
 
@@ -47,7 +47,7 @@ The account keeps spending. That is the whole problem: Google charges for clicks
 
 The most expensive mistake in my portfolio shows what that looks like. A Google call campaign for an education client spent ₹4.79L (about $5,700) for 157 conversions, ₹3,043 (about $36) each. I had set it to Max Clicks on broad course keywords with no negative list, and I didn't read the search terms early enough. It is published on my [results page](/results) because the cut is part of the job.
 
-Compare that with a hotel campaign where the setup was built around calls and "get directions": 1,170 actions at ₹9.87 (about $0.12) each, a 47.9% conversion rate, on ₹12K of spend. These are two different businesses, so it isn't a before and after. It does show what the same platform does when the goal and the weekly checks are right and when they are not.
+Compare that with a hotel campaign where the setup was built around calls and "get directions": 1,170 actions at ₹9.87 (about $0.12) each, a 47.9% conversion rate, on ₹12K of spend. These are two different businesses, so it isn't a before and after. It does show what the same platform does when the setup matches the goal and when nobody is checking what the clicks bring.
 
 ![An unchecked education call campaign cost ₹3,043 per conversion; a hotel campaign built for calls and directions cost ₹9.87.](gadsm-unmanaged-vs-managed)
 
@@ -55,7 +55,7 @@ These are Indian campaigns. Clicks cost more in the US, UK, UAE, Australia and S
 
 ## What should a Google Ads management report include?
 
-A management report should lead with cost per conversion, then show spend, conversions, the search terms you stopped paying for and what changed. Clicks and impressions are supporting detail, never the headline.
+A management report should show spend, conversions and the cost per conversion they add up to, then the search terms you stopped paying for and what changed. Cost per conversion is the number to judge it by. Clicks and impressions are supporting detail, never the headline.
 
 Here is the order I use, with what each line tells you and what should worry you.
 
@@ -102,7 +102,7 @@ Small does not mean cheap to get wrong. A bad week at a small budget is a larger
 
 You should. The ad account, billing and conversion data should sit with you, and your provider should be given access to it. That way, if you part ways, your history stays with your business.
 
-Google lets you give people different levels of access, so you can hold the highest level and give your manager what they need. The official steps are in the [Google Ads Help Centre](https://support.google.com/google-ads). Be wary of anyone who wants to run your ads from their own account and "lend" you the results. I always work inside the client's own account, which matters even more across time zones, when chasing someone for a login is a bad place to be.
+Google lets you give people different levels of access, so you can hold the highest level and give your manager what they need. Google explains each level in [About access levels in your Google Ads account](https://support.google.com/google-ads/answer/9978556). Be wary of anyone who wants to run your ads from their own account and "lend" you the results. I always work inside the client's own account, which matters even more across time zones, when chasing someone for a login is a bad place to be.
 
 ## What to ask before you hire a Google Ads management provider
 
@@ -127,14 +127,12 @@ My [Google Ads consultation guide](/blog/google-ads-consultation) covers what a 
 
 ## What my accounts show
 
-I've managed {{accounts}} ad accounts and {{spend}} (about {{spendUsd}}) of spend, with {{googleSpend}} (about {{googleSpendUsd}}) on Google across {{googleAccounts}} Google accounts and {{googleConversions}} conversions: calls, directions, forms and store visits. The weekly work above is what sits behind those numbers.
+I've managed {{accounts}} ad accounts and {{spend}} (about {{spendUsd}}) of spend, with {{googleSpend}} (about {{googleSpendUsd}}) on Google across {{googleAccounts}} Google accounts and {{googleConversions}} conversions: calls, direction requests and form fills. The weekly work above is what sits behind those numbers.
 
-Two other cases from my [results page](/results), all Indian campaigns:
+Two other cases from my [results page](/results), both Indian campaigns:
 
 - A restaurant's Google Business Profile search ads got 3,857 actions at ₹2.68 (about $0.03) each on ₹10K of spend, run per outlet.
 - A dry fruit retailer's per-store campaigns got 4,050 store actions at ₹25.62 (about $0.31) each, which let the owner see which store each rupee helped.
-
-A nightlife venue shows the other side. A Google Smart campaign delivered 4 lakh impressions and 16,326 clicks for one conversion. Smart campaigns hide the search terms, so I moved it to a standard Search campaign where I could see and control them.
 
 ## Frequently asked questions
 
