@@ -1,0 +1,15 @@
+{
+  "type": "flow",
+  "eyebrow": "Hypothetical example, not a client",
+  "title": "From first ad to direct booking",
+  "highlight": "direct booking",
+  "platforms": ["meta"],
+  "steps": [
+    { "label": "Sees the ad", "value": "10,000", "note": "Origin-market audience" },
+    { "label": "Visits the page", "value": "200", "note": "Package, not homepage" },
+    { "label": "Leaves without booking", "value": "180", "note": "Retarget these people" },
+    { "label": "Books direct", "value": "20", "note": "Includes retargeted guests" }
+  ],
+  "leak": 2,
+  "takeaway": "Example numbers: the leak is the visitors who left, and retargeting is how you win them back."
+}
