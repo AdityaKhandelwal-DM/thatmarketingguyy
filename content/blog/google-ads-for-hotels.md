@@ -149,4 +149,6 @@ Yes. Google [renamed AdWords to Google Ads](https://blog.google/technology/ads/n
 
 Bid on your own name, target nearby searches, track bookings, calls and directions separately, and let the season set your budget. Ignore click counts on their own.
 
+Guests who aren't searching yet are a Meta job, which I cover in [Facebook ads for hotels](/blog/facebook-ads-for-hotels).
+
 If you'd rather hand this over, you can [hire a Google Ads expert](/google-ads-expert), and my [results page](/results) shows what I've run, including what went wrong.
