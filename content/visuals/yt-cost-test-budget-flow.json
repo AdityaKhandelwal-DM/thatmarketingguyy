@@ -1,0 +1,14 @@
+{
+  "type": "flow",
+  "eyebrow": "Hypothetical example, not a client",
+  "title": "Sizing a YouTube test budget",
+  "highlight": "test budget",
+  "platforms": ["youtube"],
+  "steps": [
+    { "label": "Cost of one conversion", "value": "$8", "note": "Your guess" },
+    { "label": "Conversions to learn from", "value": "30", "note": "Before deciding" },
+    { "label": "Test budget", "value": "$240", "note": "8 × 30" },
+    { "label": "Daily spend", "value": "~$11", "note": "Over three weeks" }
+  ],
+  "takeaway": "If a conversion costs $25 instead, the same test needs $750. Know that first."
+}

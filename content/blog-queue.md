@@ -67,7 +67,7 @@ H2/H3 in the searcher's wording.
 | 38 | todo | Meta | Facebook Ads for Hotels and Resorts: Direct Bookings Without the OTA Commission | facebook ads for hotels (720) · guide | [brief](blog-briefs/facebook-ads-for-hotels.md) |
 | 42 | todo | Google | Google Ads Management: What It Includes, What It Costs and What to Ask | google ads management (1,900) · post | [brief](blog-briefs/google-ads-management.md) |
 | 29 | todo | Meta | Facebook Ads for Schools and Colleges: How to Fill Admissions | facebook ads for schools (260) · guide | [brief](blog-briefs/facebook-ads-for-schools.md) |
-| 48 | todo | Google | How Much Do YouTube Ads Cost? What I Paid and What It Brought Back | youtube ads cost (1,000) · post | [brief](blog-briefs/youtube-ads-cost.md) |
+| 48 | done 2026-12-19 | Google | How Much Do YouTube Ads Cost? What I Paid and What It Brought Back | youtube ads cost (1,000) · post | [brief](blog-briefs/youtube-ads-cost.md) |
 | 21 | todo | Meta | Facebook Ads for Local Business: What Actually Brings Customers In | facebook ads for local business (260) · post | [brief](blog-briefs/facebook-ads-for-local-business.md) |
 | 43 | todo | Google | Google Ads for Contractors and Roofers: High-Ticket Jobs Without the Waste | google ads for contractors (170) + roofers (110) + landscaping (90) · guide | [brief](blog-briefs/google-ads-for-contractors.md) |
 | 50 | todo | Meta | Facebook Ads for Lawyers and Law Firms: Getting Cases Without Breaking the Rules | facebook ads for lawyers (390) + law firms (320) · guide | [brief](blog-briefs/facebook-ads-for-lawyers.md) |

@@ -1,0 +1,19 @@
+{
+  "type": "compare",
+  "eyebrow": "What you optimise for",
+  "title": "Views vs conversions on YouTube",
+  "highlight": "conversions",
+  "platforms": ["youtube", "google-ads"],
+  "left": {
+    "name": "Optimised for views",
+    "rows": [["You pay for", "People watching"], ["You can measure", "Views, watch time"], ["You learn", "Who watched"], ["Customers you can count", "None"]],
+    "verdict": "Budget goes out, nothing to judge it by"
+  },
+  "right": {
+    "name": "Optimised for conversions",
+    "rows": [["You pay for", "Results you defined"], ["You can measure", "Cost per conversion"], ["You learn", "What a customer costs"], ["Customers you can count", "Yes"]],
+    "verdict": "Every dollar has a number against it",
+    "good": true
+  },
+  "takeaway": "My physio campaign: 921 conversions at ₹4.47 (~$0.05) on ₹4.1K."
+}
