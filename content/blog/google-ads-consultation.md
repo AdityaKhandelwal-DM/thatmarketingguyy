@@ -68,7 +68,7 @@ A word of caution on proof. My numbers come from Indian campaigns, where clicks 
 
 It depends on the pricing model, and you should ask which one is being quoted. The three common ones are an hourly or one-off audit fee, a monthly retainer, and a percentage of ad spend. Each suits a different stage of business.
 
-I don't quote fees in a blog post because they depend on your account. I do explain how each model works, with hypothetical examples, in [what it costs to hire a Facebook or Google Ads freelancer](/blog/facebook-ads-agency-or-freelancer-cost). To think about the ad budget itself, read [how much to spend on Google Ads per day](/blog/google-ads-cost-per-day).
+I don't quote fees in a blog post because they depend on your account. I do explain how each model works, with hypothetical examples, in [what it costs to hire a Facebook or Google Ads freelancer](/blog/facebook-ads-agency-or-freelancer-cost). To think about the ad budget itself, read [how much to spend on Google Ads per day](/blog/google-ads-cost-per-day). If you're weighing an ongoing retainer rather than a one-off call, [what Google Ads management includes](/blog/google-ads-management) lists the weekly and monthly work the fee should cover.
 
 ## A real consultation vs a sales call
 

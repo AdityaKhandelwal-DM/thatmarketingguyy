@@ -1,0 +1,15 @@
+{
+  "type": "checklist",
+  "eyebrow": "Admissions lead form",
+  "title": "What a school's lead form should ask",
+  "highlight": "lead form",
+  "platforms": ["meta"],
+  "items": [
+    { "title": "Parent or student name", "detail": "Who your team is calling" },
+    { "title": "Phone number", "detail": "Plus email if your team uses it" },
+    { "title": "Programme or grade", "detail": "Routes the call to the right person" },
+    { "title": "Preferred start date", "detail": "Separates this intake from the next" },
+    { "title": "Leave out", "detail": "Date of birth and previous school: collect at application" }
+  ],
+  "takeaway": "Four fields sort the calls without losing families."
+}

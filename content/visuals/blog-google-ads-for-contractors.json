@@ -1,0 +1,13 @@
+{
+  "type": "banner",
+  "eyebrow": "Google Ads guide",
+  "title": "Google Ads for contractors and roofers",
+  "highlight": "contractors and roofers",
+  "platforms": ["google-ads"],
+  "side": {
+    "kind": "stat",
+    "label": "Per chat, tiles showroom on Meta",
+    "value": "₹37",
+    "note": "About $0.44 each. An Indian Meta campaign, not a contractor client."
+  }
+}
