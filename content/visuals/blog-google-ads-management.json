@@ -1,0 +1,11 @@
+{
+  "type": "banner",
+  "eyebrow": "Google Ads management",
+  "title": "Google Ads Management: What's Included",
+  "highlight": "What's Included",
+  "platforms": ["google-ads"],
+  "side": {
+    "kind": "list",
+    "items": ["Search terms", "Tracking", "Budget moves", "Ad tests", "Written report"]
+  }
+}
