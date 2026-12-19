@@ -1,0 +1,13 @@
+{
+  "type": "banner",
+  "eyebrow": "Meta ads",
+  "title": "Facebook Ads for Hotels",
+  "highlight": "Hotels",
+  "platforms": ["meta"],
+  "side": {
+    "kind": "stat",
+    "value": "1,442",
+    "label": "leads at about $0.54 each",
+    "note": "Farm stay, India: creator-led video lead ads"
+  }
+}
