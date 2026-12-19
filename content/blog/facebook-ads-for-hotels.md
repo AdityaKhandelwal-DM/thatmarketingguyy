@@ -14,7 +14,7 @@ I have run Meta ads for resorts, farm stays and boutique properties in India. Th
 
 ## Do Facebook ads work for hotels?
 
-Yes, for selling packages, weekends and events to people who are not yet looking for a room. They are weaker for last-minute "hotel near me tonight" demand, because that guest is searching, and search is Google's job. Meta puts your property in front of people while they are scrolling and dreaming. Most hotels need both, in different amounts. I compare the two in [Facebook ads vs Google ads for a local business](/blog/facebook-ads-vs-google-ads-for-local-business).
+Yes, for selling packages, weekends and events to people who are not yet looking for a room. They are weaker for last-minute "hotel near me tonight" demand, because that guest is searching, and search is Google's job. Most hotels need both. I compare the two in [Facebook ads vs Google ads for a local business](/blog/facebook-ads-vs-google-ads-for-local-business).
 
 ## What's different about hotels and resorts
 
@@ -60,7 +60,7 @@ If you use a booking engine, send people to the package page, not to the homepag
 
 ### 6. Track direct bookings properly
 
-You want to know which ads produced bookings, not just visits. Install the Meta pixel on your site and, if your booking engine supports it, the Conversions API as well, so bookings are reported even when a browser blocks tracking. Meta explains the details in its [Business Help Centre](https://www.facebook.com/business/help). Check with your booking engine provider what it supports, because this varies, and test with a real booking before you trust the numbers.
+You want to know which ads produced bookings, not just visits. Install the Meta pixel on your site and, if your booking engine supports it, the Conversions API as well, so bookings are reported even when a browser blocks tracking. Meta explains how it works in [About the Conversions API](https://www.facebook.com/business/help/2041148702652965). Check with your booking engine provider what it supports, because this varies, and test with a real booking before you trust the numbers.
 
 If the engine cannot report bookings back to Meta, count them by hand: add a code or a "how did you find us?" question and keep a sheet. A rough count is better than guessing.
 
@@ -123,10 +123,6 @@ Both, for different things. Send package and weekend traffic to the booking engi
 ### How do I track direct bookings from Facebook ads?
 
 Install the Meta pixel on your booking engine pages, and the Conversions API if your provider supports it, so bookings are reported back even when browsers block tracking. Ask your engine's support team what it can send, and test with a real booking. If it can't report, keep a manual count.
-
-### Should I target only people near my hotel?
-
-No. Guests usually travel from other cities or countries, so target the places your real guests come from, using your booking records. Local targeting suits day visits, restaurants and events at the property.
 
 ### How much should a hotel spend on Facebook ads?
 
