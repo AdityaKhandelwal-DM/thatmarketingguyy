@@ -2,7 +2,7 @@
 title: "Facebook Ads for Schools and Colleges: How to Fill Admissions"
 metaTitle: "Facebook Ads for Schools: Get More Admission Enquiries"
 description: Facebook ads for schools and colleges that bring admission enquiries parents follow up on. The setup behind {{eduLeads}} leads at {{eduCpl}}, and what to avoid.
-date: 2026-12-18
+date: 2026-12-19
 type: guide
 keyword: facebook ads for schools
 image: blog-facebook-ads-for-schools
