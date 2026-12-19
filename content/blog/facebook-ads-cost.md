@@ -28,7 +28,7 @@ Across the {{accounts}} accounts I've managed, total ad spend is {{spend}} (abou
 
 Here are some Facebook and Instagram campaigns from it. Each is one campaign, not a whole account:
 
-- **Career institute:** {{eduLeads}} leads at {{eduCpl}} each (about {{eduCplUsd}}), on {{eduSpend}} of spend The setup is in my guide to [Facebook ads for schools and colleges](/blog/facebook-ads-for-schools).
+- **Career institute:** {{eduLeads}} leads at {{eduCpl}} each (about {{eduCplUsd}}), on {{eduSpend}} of spend. The setup is in my guide to [Facebook ads for schools and colleges](/blog/facebook-ads-for-schools).
 - **Rooftop lounge:** 382 leads at ₹38 each (about $0.45), on ₹15K of spend.
 - **Farm stay:** 1,442 leads at ₹45 each (about $0.54).
 - **Wedding resort:** 562 leads at ₹138 each (about $1.64), on ₹78K of spend.

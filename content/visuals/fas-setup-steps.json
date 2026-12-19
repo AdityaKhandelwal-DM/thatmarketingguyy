@@ -6,12 +6,12 @@
   "platforms": ["meta"],
   "steps": [
     { "title": "Plan from the intake date", "detail": "Start 8 to 12 weeks before" },
-    { "title": "Split by programme", "detail": "One campaign per course or grade" },
+    { "title": "Split by course", "detail": "One campaign per course or grade" },
     { "title": "Pick the lead objective", "detail": "Broad audience of decision-makers" },
     { "title": "Offer a next step", "detail": "Open day, tour or counselling call" },
     { "title": "Use real footage", "detail": "Your campus, with consent" },
     { "title": "Keep the form short", "detail": "Contact, programme, start date" },
-    { "title": "Track to enrolment", "detail": "Called, visited, applied, enrolled" }
+    { "title": "Track results", "detail": "Called, visited, applied, enrolled" }
   ],
   "takeaway": "Judge it on enrolments, not clicks."
 }

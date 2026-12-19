@@ -16,7 +16,7 @@ The only education account on my [results page](/results) is a career institute 
 
 ## Do Facebook ads work for schools and colleges?
 
-Yes, when the school has a clear intake date, a programme parents or students can picture, and a team that calls back quickly. They work badly when the ad is a general brand message, when the lead form collects only a phone number, or when enquiries sit for days. Facebook and Instagram reach families who are not searching yet. Google Ads catches the ones who are, so many schools end up using both over a year.
+Yes, when the school has a clear intake date, a programme parents or students can picture, and a team that calls back quickly. They work badly when the ad is a general brand message, when the lead form collects only a phone number, or when enquiries sit for days. Meta reaches families before they search; Google catches the ones already searching.
 
 ## What's different about advertising a school
 
@@ -25,7 +25,7 @@ Four things change how I would build the campaign compared with an ordinary loca
 - **The calendar decides everything.** A restaurant can run ads all year. A school has an intake deadline, and most of the useful enquiries arrive in the weeks before it. The plan is built backwards from that date.
 - **Two people are involved in the decision.** For a school, the parent decides and the child lives with the result. For a college or institute, the student often decides and a parent signs off. The ad speaks to the one who clicks. The follow-up has to work for both.
 - **Each programme or grade band is a separate offer.** A person asking about an MBA is not the same lead as a person asking about a hospitality diploma. One generic "admissions open" ad serves neither well.
-- **The rules around minors are stricter.** Meta limits how ads can reach and describe people under 18. You aim at parents and adult learners, and you do not build campaigns that target children.
+- **The rules around minors are stricter.** Meta lets advertisers reach under-18s by age and location only. You aim at parents and adult learners, and you do not build campaigns that target children.
 
 The fee also changes the maths. One enrolment can be worth thousands over several years, so the right question is cost per enrolled student, not cost per click.
 
@@ -90,13 +90,13 @@ An admissions form needs enough to prioritise the call, and not so much that fam
 - Programme or grade of interest
 - Preferred start date or intake
 
-That is four fields beyond contact details at most. The programme and start date let your team sort the calls. Don't ask for a child's full details, date of birth or previous school in an ad form. Collect those in the application itself.
+That is four fields in all. The programme and start date let your team sort the calls. Don't ask for a child's full details, date of birth or previous school in an ad form. Collect those in the application itself.
 
 On the form's last screen, promise a call back and keep the promise. My [Facebook lead ads playbook](/blog/facebook-lead-ads) covers form settings and follow-up in more detail.
 
 ### 7. Track enquiries through to enrolment
 
-Install the Meta pixel or conversions setup if you send people to an application page, and test it with a real submission. For lead forms, keep a simple sheet with one row per enquiry: called, visited, applied, enrolled. Without it you know only cost per enquiry, which is the weakest number you have.
+Install the Meta pixel, and the [Conversions API](https://www.facebook.com/business/help/2041148702652965) if your website supports it, when you send people to an application page, and test it with a real submission. For lead forms, keep a simple sheet with one row per enquiry: called, visited, applied, enrolled. Without it you know only cost per enquiry, which is the weakest number you have.
 
 ![Seven steps to launch Facebook ads for school admissions, from intake plan to tracking.](fas-setup-steps)
 
@@ -120,7 +120,9 @@ Notice what is missing: no promises about results, and no claims you can't prove
 
 ## What rules apply when advertising to families?
 
-Meta treats advertising that involves minors with extra care. The safe approach is to aim your ads at parents and adult learners, not at children, and to avoid showing identifiable children without consent. I won't quote specific policy details here, because they change. Read the current rules in Meta's [Business Help Centre](https://www.facebook.com/business/help) before you build, and check your own country's rules on advertising to children and on using student images.
+Meta's page [About advertising to teens](https://www.facebook.com/business/help/229435355723442) sets out what changes when an ad set includes people under 18. Since 2023, ads can reach teens by age and location only, so the interest and behaviour targeting you would use for adults doesn't apply to them. For an admissions lead campaign, the simple choice is to set the age range to 18 and over and write to parents and adult learners. Check the page before you build, because Meta updates it, and check your own country's rules on advertising to children and on using student images.
+
+There is no separate Meta policy for schools. Education ads follow the general [Meta advertising standards](https://www.facebook.com/business/help/488043719226449), so avoid sensational claims and anything that plays on a parent's or student's insecurities.
 
 Claims like "best school in the city" need proof you can show, and some education regulators have their own advertising rules.
 
@@ -130,7 +132,7 @@ I can't give you a school benchmark I would stand behind. Here is the one educat
 
 **Career institute, Jaipur (India):** admission enquiries had been flat, and the cost per lead rose every intake. I moved the account to video-first lead ads and rotated creative across the MBA and hospitality courses. The result was {{eduLeads}} leads at {{eduCpl}} (about {{eduCplUsd}}) each, with {{eduReach}} ({{eduReachM}}) reach on {{eduSpend}} (about {{eduSpendUsd}}) of spend.
 
-That is an Indian campaign for adult learners, and a lead is an enquiry, not an enrolment. Costs in the US, UK, UAE, Australia or Singapore will be higher. What carries over is the structure: video made for each course, broad targeting and a quick call back.
+That is an Indian campaign for adult learners, and a lead is an enquiry, not an enrolment. Costs in the US, UK, UAE, Australia or Singapore will be higher. What carries over is the structure: video made for each course and broad targeting, with a quick call back on your side.
 
 For the general picture of what Meta costs, see [how much Facebook ads cost](/blog/facebook-ads-cost). If enquiries come but nothing converts, [why Facebook ads aren't working](/blog/why-are-my-facebook-ads-not-working) shows where the leaks usually are.
 
@@ -187,11 +189,7 @@ Lead forms usually bring more enquiries because the family never leaves Facebook
 
 ### Can schools advertise on Facebook to children?
 
-Meta restricts how ads can reach people under 18. Aim your ads at parents and adult learners, and read Meta's current rules before you launch.
-
-### Do Facebook ads work for colleges and private schools?
-
-They can, if the intake date is clear and the team follows up fast. The structure is the same for both: one campaign per programme, real creative and a short qualifying form.
+Only in a limited way: Meta lets ads reach under-18s by age and location alone. For admission leads, aim at parents and adult learners aged 18 and over, and read Meta's current page on advertising to teens before you launch.
 
 ## The short version
 
