@@ -10,13 +10,13 @@ image: blog-youtube-ads-cost
 
 Search for YouTube ads cost and you will find ranges, averages and calculators, and almost none of them tell you whether the money came back. That is the wrong way round. A view that costs a few cents is expensive if nobody ever calls, and a conversion that costs a few dollars is cheap if it turns into a customer.
 
-I run Google Ads and Meta Ads from India for owners overseas, and YouTube sits inside my Google Ads work. One of my campaigns spent ₹4.1K (about $50) and returned 18.6 times that on spend. The only big change was what I asked YouTube to optimise for. Below: how you are charged, what drives the price, a sensible way to size a test budget, and how to tell whether the spend is paying off.
+I run Google Ads and Meta Ads from India for owners overseas, and YouTube sits inside my Google Ads work. One of my campaigns spent ₹4.1K (about $50) and returned 18.6 times that on spend. The change that made it measurable was what I asked YouTube to optimise for: conversions instead of views. Below: how you are charged, what drives the price, a sensible way to size a test budget, and how to tell whether the spend is paying off.
 
 A caution before the numbers. My figures come from an Indian campaign, where clicks and conversions cost far less than in the US, UK, UAE, Australia or Singapore. They show how the maths works. They are not a price list for your market.
 
 ## How much do YouTube ads cost?
 
-There is no fixed price. You set a budget, and YouTube's auction decides what each view, click or conversion costs, based on your country, your audience, the ad format and how many advertisers want the same people. The useful number is not the price per view. It is what one real customer action costs you.
+There is no fixed price. You set a budget, and YouTube's auction decides what each view, click or conversion costs, based on your country, audience, ad format and competition. The useful number is not the price per view. It is what one real customer action costs you.
 
 That is why two businesses can both spend $500 on YouTube and get opposite outcomes. One paid for people to watch. The other paid for people to call.
 
@@ -24,7 +24,7 @@ That is why two businesses can both spend $500 on YouTube and get opposite outco
 
 It depends on the format and the bidding strategy you choose. In general, video campaigns can charge you when someone watches or interacts with the ad, per thousand times the ad is shown, or you can bid towards a conversion goal and let Google decide how much each impression is worth.
 
-Google changes the names and the options in video campaigns often, so I won't give you a rate card that goes stale. The [Google Ads Help Centre](https://support.google.com/google-ads) explains the current bidding options for video campaigns, and it is worth reading before you pick one.
+Google changes the names and the options in video campaigns often, so I won't give you a rate card that goes stale. In 2026, for example, it moved its old Video action campaigns into Demand Gen, as its page on [value-based bidding for Video action campaigns](https://support.google.com/google-ads/answer/12398131) notes. Two current help pages are worth reading before you pick: [About YouTube's cost-per-view (CPV) bidding](https://support.google.com/google-ads/answer/2472735) and [Optimize your Video campaign for more conversions](https://support.google.com/google-ads/answer/9424882), which covers Target CPA and Maximize conversions.
 
 What matters more is what each choice rewards:
 
@@ -32,7 +32,7 @@ What matters more is what each choice rewards:
 - **Paying for impressions** rewards reach. Useful for a launch, hard to judge for a small business with one office.
 - **Bidding for conversions** rewards the actions you define: a call, a form, a booking. YouTube then hunts for people more likely to do that.
 
-Most small businesses I speak to have only ever been shown the first one. That is where the "video budget going out with nothing measurable coming back" problem starts.
+Paying for views when you want enquiries is where the "video budget going out with nothing measurable coming back" problem starts.
 
 ![Optimising for views and optimising for conversions are two different ways to spend the same YouTube budget, and they are judged by different numbers.](yt-cost-views-vs-conversions)
 
@@ -49,7 +49,7 @@ Read that carefully, because it is easy to over-claim. It is a small campaign, i
 
 ![A physiotherapy clinic in India: re-optimising a YouTube campaign to conversions gave 921 conversions at ₹4.47 each on ₹4.1K of spend.](clinic_consult)
 
-Across {{accounts}} ad accounts I have managed {{googleSpend}} (about {{googleSpendUsd}}) on Google. I would rather show you the one campaign I can document than quote an industry average I cannot check.
+Across {{googleAccounts}} Google Ads accounts I have managed {{googleSpend}} (about {{googleSpendUsd}}) of spend. I would rather show you the one campaign I can document than quote an industry average I cannot check.
 
 ## What makes YouTube ads cost more or less?
 
@@ -61,7 +61,7 @@ Five things move the price. None of them is a trick.
 4. **The first few seconds of the video.** If most people skip at once, the system learns your ad is not worth showing, and your costs rise.
 5. **What happens after the click.** A page that loads slowly or asks for too much kills conversions, and the cost per customer jumps even when the media cost is unchanged.
 
-The fifth one is the most common leak I find, and it never shows up in a "YouTube ads cost" calculator.
+The fifth one never shows up in a "YouTube ads cost" calculator, and it is the one you control completely.
 
 ## What budget should I start with?
 
@@ -86,19 +86,27 @@ The way I decide is simple. First, does the business sell something where people
 
 If you are not sure whether paid search or video fits your business, [my take on Google Ads and SEO](/blog/google-ads-vs-seo) lays out how to choose where the first dollars go.
 
-## What I check before spending on YouTube ads
+## The YouTube Cost Map: what I check before raising a budget
 
-This is the order I go through in an account before I raise a budget:
+I call this the YouTube Cost Map. It is the order I go through in an account before I add money, because each stage can make a cheap view an expensive customer.
 
-- **What is the campaign optimising for?** If the answer is "views" and the goal is enquiries, change that first.
-- **Is the conversion tracked, and is it a real one?** I place a test call or submit the form myself and watch it arrive in the report.
-- **Who actually saw it?** I look at where the ad ran and whether the audience matches the customers.
-- **What does the first five seconds say?** The offer and the business should be clear before a viewer can skip.
-- **Where do people land?** I open the page on a phone, on mobile data, and try to complete the action.
+1. **Bidding goal.** Signal: lots of views, no enquiries. First move: switch the goal to conversions.
+2. **Tracking.** Signal: conversions in Google don't match the calls or forms you received. First move: place a test call or submit the form yourself and watch it arrive in the report.
+3. **Audience.** Signal: the ad runs on channels your customers don't watch. First move: check where it ran and tighten the audience and location.
+4. **First five seconds.** Signal: most viewers skip at once. First move: put the offer and the business up front.
+5. **Landing page.** Signal: clicks arrive, actions don't. First move: open the page on a phone, on mobile data, and finish the action.
 
-![Five checks to run before raising a YouTube budget, from what the campaign optimises for to where people land.](yt-cost-before-you-spend-checklist)
+![The YouTube Cost Map: five stages to check before raising a YouTube budget, each with a signal you can see and a first move.](yt-cost-map)
 
-I check the conversion by acting as the customer. It takes ten minutes and finds more problems than a week of staring at a dashboard.
+Testing the conversion as a customer takes about ten minutes, and it catches a broken form or an uncounted call before you pay for it.
+
+## If you see this, check this first
+
+- **Cheap views, no calls:** the bidding goal. A views campaign is doing exactly what you asked.
+- **Conversions reported, but the phone is quiet:** what counts as a conversion. A page view or a short call may be inflating it.
+- **High cost per conversion from day one:** the audience and the location settings, before the video.
+- **Costs creeping up after a few weeks:** the creative. The same video shown to the same people wears out.
+- **Plenty of clicks, few forms:** the landing page, on a phone.
 
 ## What I would not do first
 
@@ -134,4 +142,4 @@ Yes, through Google Ads, and many owners do. The common mistake is choosing a vi
 
 YouTube ads cost whatever the auction says, so the number to chase is the cost of one real customer action, not a price per view. Choose a conversion goal, size a small test by the results you need, and check the tracking yourself before you spend.
 
-If you want to [hire a Google Ads expert](/google-ads-expert), look at my [results](/results) first, including the physiotherapy YouTube campaign above. Then [get in touch](/contact) with your business, your country and a rough budget, and I will tell you plainly whether YouTube is worth trying.
+If you want to [hire a Google Ads expert](/google-ads-expert), look at my [results](/results) first, including the physiotherapy YouTube campaign above. Then [get in touch](/contact) with your business, your country and a rough budget, and I will tell you whether YouTube is worth trying.
