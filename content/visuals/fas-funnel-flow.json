@@ -1,0 +1,15 @@
+{
+  "type": "flow",
+  "eyebrow": "Hypothetical example, not a client",
+  "title": "From enquiry to enrolled student",
+  "highlight": "enrolled student",
+  "platforms": ["meta"],
+  "steps": [
+    { "label": "Ad seen", "note": "Parents or adult learners" },
+    { "label": "Enquiry", "note": "Short lead form" },
+    { "label": "Application", "value": "1 in 4", "note": "Call back the same day" },
+    { "label": "Enrolled", "value": "1 in 3", "note": "Worth $6,000 in fees (example)" }
+  ],
+  "leak": 2,
+  "takeaway": "Example: 1 in 12 enquiries enrols, so each is worth about $500 in fees."
+}

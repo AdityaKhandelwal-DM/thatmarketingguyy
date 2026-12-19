@@ -1,0 +1,8 @@
+{
+  "type": "banner",
+  "eyebrow": "Meta ads",
+  "title": "Facebook Ads for Schools",
+  "highlight": "Schools",
+  "platforms": ["meta"],
+  "side": { "kind": "stat", "value": "{{eduLeads}}", "label": "admission leads at {{eduCpl}} (~{{eduCplUsd}}) each", "note": "Career institute, Jaipur: video-first lead ads" }
+}
