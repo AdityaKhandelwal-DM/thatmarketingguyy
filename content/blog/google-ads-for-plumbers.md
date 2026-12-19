@@ -82,7 +82,7 @@ I'd run emergency campaigns only in the hours someone will pick up. A call ad th
 
 ### Planned work
 
-A kitchen refit, a boiler replacement or a rewire is a slower decision. People compare two or three quotes, look at photos and read reviews. Here a quote form or a booking link can work next to the phone number, and the page should show finished jobs, accreditations and a clear next step.
+A kitchen refit, a boiler replacement or a rewire is a slower decision. People compare two or three quotes, look at photos and read reviews. If your work is mostly big planned projects such as roofs and remodels, my guide to [Google Ads for contractors and roofers](/blog/google-ads-for-contractors) covers that setup. Here a quote form or a booking link can work next to the phone number, and the page should show finished jobs, accreditations and a clear next step.
 
 Expect fewer enquiries and a larger job value. Judge these campaigns on cost per quote request and, later, on how many quotes become work.
 

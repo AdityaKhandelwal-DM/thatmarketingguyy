@@ -69,7 +69,7 @@ H2/H3 in the searcher's wording.
 | 29 | todo | Meta | Facebook Ads for Schools and Colleges: How to Fill Admissions | facebook ads for schools (260) · guide | [brief](blog-briefs/facebook-ads-for-schools.md) |
 | 48 | todo | Google | How Much Do YouTube Ads Cost? What I Paid and What It Brought Back | youtube ads cost (1,000) · post | [brief](blog-briefs/youtube-ads-cost.md) |
 | 21 | todo | Meta | Facebook Ads for Local Business: What Actually Brings Customers In | facebook ads for local business (260) · post | [brief](blog-briefs/facebook-ads-for-local-business.md) |
-| 43 | todo | Google | Google Ads for Contractors and Roofers: High-Ticket Jobs Without the Waste | google ads for contractors (170) + roofers (110) + landscaping (90) · guide | [brief](blog-briefs/google-ads-for-contractors.md) |
+| 43 | done 2026-12-19 | Google | Google Ads for Contractors and Roofers: High-Ticket Jobs Without the Waste | google ads for contractors (170) + roofers (110) + landscaping (90) · guide | [brief](blog-briefs/google-ads-for-contractors.md) |
 | 50 | todo | Meta | Facebook Ads for Lawyers and Law Firms: Getting Cases Without Breaking the Rules | facebook ads for lawyers (390) + law firms (320) · guide | [brief](blog-briefs/facebook-ads-for-lawyers.md) |
 | 51 | todo | Google | Google Ads Audit: The 12 Things I Check First (and What You Should Get) | google ads audit (320) · post | [brief](blog-briefs/google-ads-audit.md) |
 | 19 | todo | Meta | Facebook Ads for Ecommerce Brands: Agency, Freelancer or In-House? | facebook ads for ecommerce (210) · post | [brief](blog-briefs/facebook-ads-for-ecommerce.md) |

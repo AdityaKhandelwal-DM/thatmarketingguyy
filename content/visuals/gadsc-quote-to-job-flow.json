@@ -1,0 +1,16 @@
+{
+  "type": "flow",
+  "eyebrow": "Enquiry to signed job",
+  "title": "Where a contractor's ad budget leaks",
+  "highlight": "ad budget leaks",
+  "platforms": ["google-ads"],
+  "steps": [
+    { "label": "Enquiries", "value": "30", "note": "Hypothetical month" },
+    { "label": "In your area", "value": "22", "note": "8 outside it" },
+    { "label": "Right job", "value": "17", "note": "5 for work you skip" },
+    { "label": "Reach you", "value": "6", "note": "11 never answer" },
+    { "label": "Signed jobs", "value": "?", "note": "Track it" }
+  ],
+  "leak": 3,
+  "takeaway": "Count quotes and signed jobs, not form fills."
+}
