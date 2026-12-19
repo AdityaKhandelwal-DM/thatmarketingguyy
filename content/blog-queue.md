@@ -66,7 +66,7 @@ H2/H3 in the searcher's wording.
 | 18 | todo | Google | Is Google Ads Worth It for a Small Business in 2026? An Honest Answer | are google ads worth it (390) + is google ads worth it (320) · post | [brief](blog-briefs/is-google-ads-worth-it-for-small-business.md) |
 | 38 | done 2026-12-19 | Meta | Facebook Ads for Hotels and Resorts: Direct Bookings Without the OTA Commission | facebook ads for hotels (720) · guide | [brief](blog-briefs/facebook-ads-for-hotels.md) |
 | 42 | done 2026-12-19 | Google | Google Ads Management: What It Includes, What It Costs and What to Ask | google ads management (1,900) · post | [brief](blog-briefs/google-ads-management.md) |
-| 29 | done 2026-12-18 | Meta | Facebook Ads for Schools and Colleges: How to Fill Admissions | facebook ads for schools (260) · guide | [brief](blog-briefs/facebook-ads-for-schools.md) |
+| 29 | done 2026-12-19 | Meta | Facebook Ads for Schools and Colleges: How to Fill Admissions | facebook ads for schools (260) · guide | [brief](blog-briefs/facebook-ads-for-schools.md) |
 | 48 | todo | Google | How Much Do YouTube Ads Cost? What I Paid and What It Brought Back | youtube ads cost (1,000) · post | [brief](blog-briefs/youtube-ads-cost.md) |
 | 21 | todo | Meta | Facebook Ads for Local Business: What Actually Brings Customers In | facebook ads for local business (260) · post | [brief](blog-briefs/facebook-ads-for-local-business.md) |
 | 43 | done 2026-12-19 | Google | Google Ads for Contractors and Roofers: High-Ticket Jobs Without the Waste | google ads for contractors (170) + roofers (110) + landscaping (90) · guide | [brief](blog-briefs/google-ads-for-contractors.md) |
