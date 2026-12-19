@@ -32,7 +32,7 @@ A Google Ads specialist is one person who sets up and runs your campaigns, usual
 4. **Ads and landing pages.** Testing new ad text, and telling you when the page is what's losing the lead.
 5. **Reporting.** Cost per enquiry or sale, in writing, on a fixed schedule.
 
-For a dry fruit retailer with several stores, that weekly work meant per-store Search and Performance Max campaigns with store-visit tracking: 4,050 store actions at ₹25.62 (about $0.30) each. Indian prices, so yours will be higher; the point is that the campaigns were judged on store actions, not clicks.
+For a dry fruit retailer with several stores, that weekly work meant per-store Search and Performance Max campaigns with store-visit tracking: 4,050 store actions at ₹25.62 (about $0.30) each. Indian prices, so yours will be higher; the point is that the campaigns were judged on store actions, not clicks. I list the full weekly and monthly routine in [what Google Ads management includes](/blog/google-ads-management).
 
 ## Hiring a Google Ads freelancer: what to check first
 
