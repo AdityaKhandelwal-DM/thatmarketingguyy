@@ -1,0 +1,16 @@
+{
+  "type": "checklist",
+  "eyebrow": "Google Ads management",
+  "title": "What gets checked every week",
+  "highlight": "every week",
+  "platforms": ["google-ads"],
+  "items": [
+    { "title": "Search terms", "detail": "What people typed. Add negatives." },
+    { "title": "Tracking", "detail": "Calls, forms and bookings still counted." },
+    { "title": "Spend vs budget", "detail": "Money going where enquiries come from." },
+    { "title": "Anything odd", "detail": "Cost spikes, disapproved ads, stalled campaigns." },
+    { "title": "Change log", "detail": "Date, reason, what to expect." },
+    { "title": "Written report", "detail": "Monthly, cost per conversion first." }
+  ],
+  "takeaway": "If nobody can show you this routine, you are paying for a login."
+}
