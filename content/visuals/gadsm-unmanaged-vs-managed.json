@@ -1,0 +1,19 @@
+{
+  "type": "compare",
+  "eyebrow": "Two different accounts, not a before and after",
+  "title": "Unchecked vs built for the goal",
+  "highlight": "built for the goal",
+  "platforms": ["google-ads"],
+  "left": {
+    "name": "Education call campaign",
+    "rows": [["Spend", "₹4.79L (~$5,700)"], ["Conversions", "157"], ["Cost each", "₹3,043 (~$36)"], ["Setup", "Max Clicks, broad, no negatives"]],
+    "verdict": "Searches not read early enough"
+  },
+  "right": {
+    "name": "Hotel calls and directions",
+    "rows": [["Spend", "₹12K (~$144)"], ["Actions", "1,170"], ["Cost each", "₹9.87 (~$0.12)"], ["Conversion rate", "47.9%"]],
+    "verdict": "Built for calls and directions",
+    "good": true
+  },
+  "takeaway": "Indian campaigns. Clicks cost more abroad; the pattern carries over."
+}
