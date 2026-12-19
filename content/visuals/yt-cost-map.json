@@ -1,0 +1,16 @@
+{
+  "type": "map",
+  "eyebrow": "The YouTube Cost Map",
+  "title": "What to check before raising a YouTube budget",
+  "highlight": "raising a YouTube budget",
+  "platforms": ["youtube", "google-ads"],
+  "columns": ["Stage", "Signal you can see", "First move"],
+  "rows": [
+    { "name": "Bidding goal", "cells": ["Lots of views, no enquiries", "Switch the goal to conversions"] },
+    { "name": "Tracking", "cells": ["Google's conversions don't match your calls", "Place a test call or form yourself"] },
+    { "name": "Audience", "cells": ["Runs where your customers don't watch", "Check placements, tighten audience"] },
+    { "name": "First 5 seconds", "cells": ["Most viewers skip at once", "Put the offer and business up front"] },
+    { "name": "Landing page", "cells": ["Clicks arrive, actions don't", "Finish the action on a phone"] }
+  ],
+  "takeaway": "Check in this order. A cheap view is only cheap if it becomes a customer."
+}
