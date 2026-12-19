@@ -2,7 +2,7 @@
 title: "Facebook Ads for Hotels and Resorts: Direct Bookings Without the OTA Commission"
 metaTitle: "Facebook Ads for Hotels: More Direct Bookings"
 description: How to run Facebook and Instagram ads for hotels and resorts: packages, origin-market targeting, retargeting, booking leads and real resort results.
-date: 2026-12-16
+date: 2026-12-19
 type: guide
 keyword: facebook ads for hotels
 image: blog-facebook-ads-for-hotels
