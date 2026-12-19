@@ -2,7 +2,7 @@
 title: "Google Ads for Contractors and Roofers: High-Ticket Jobs Without the Waste"
 metaTitle: "Google Ads for Contractors and Roofers: A Practical Guide"
 description: Google Ads for contractors, roofers and landscapers: high-ticket keywords, service areas, call tracking, seasonality and what a job lead should cost.
-date: 2026-12-17
+date: 2026-12-19
 type: guide
 keyword: google ads for contractors
 image: blog-google-ads-for-contractors
