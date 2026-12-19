@@ -1,5 +1,6 @@
 ---
 title: Facebook Ads vs Google Ads for a Local Business: Which One First?
+metaTitle: "Facebook Ads vs Google Ads for Local Business: Which First?"
 description: Facebook ads vs Google ads for a local business: which to start with, how to choose by demand and budget, and what I've seen across {{accounts}} ad accounts.
 date: 2026-10-28
 keyword: facebook ads vs google ads

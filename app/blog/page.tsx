@@ -8,9 +8,9 @@ import Media from "@/components/ui/Media";
 import { getAllPosts } from "@/lib/blog";
 
 export const metadata: Metadata = {
-  title: "Ads & Local SEO Blog: Real Tactics, Real Accounts",
+  title: "Meta Ads, Google Ads & Local SEO Blog",
   description:
-    "What actually works in Meta Ads, Google Ads and the Map Pack, taken from live ad accounts.",
+    "What actually works in Meta Ads, Google Ads and the Google Map Pack, from live ad accounts: costs, setups, fixes and playbooks for small businesses.",
   alternates: { canonical: "/blog" },
 };
 

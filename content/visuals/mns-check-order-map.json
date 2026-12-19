@@ -1,0 +1,74 @@
+{
+  "type": "map",
+  "eyebrow": "The order I check",
+  "title": "Eight checks for ads that won't spend",
+  "highlight": "Eight checks",
+  "platforms": [
+    "meta"
+  ],
+  "columns": [
+    "Check",
+    "Signal you can see",
+    "First move"
+  ],
+  "rows": [
+    {
+      "name": "Review",
+      "cells": [
+        "In review or Rejected",
+        "Read the reason, request review"
+      ]
+    },
+    {
+      "name": "Payment",
+      "cells": [
+        "Declined card, limit reached",
+        "Fix billing, check the limit"
+      ]
+    },
+    {
+      "name": "Audience",
+      "cells": [
+        "Limited, narrow indicator",
+        "Remove layers until it delivers"
+      ]
+    },
+    {
+      "name": "Bid",
+      "cells": [
+        "Bid or cost cap set",
+        "Switch to lowest cost, then cap"
+      ]
+    },
+    {
+      "name": "Budget",
+      "cells": [
+        "Tiny budget, rare goal",
+        "Aim at a result you can repeat"
+      ]
+    },
+    {
+      "name": "Edits",
+      "cells": [
+        "Stuck in learning",
+        "Stop editing for 48 hours"
+      ]
+    },
+    {
+      "name": "Fatigue",
+      "cells": [
+        "Frequency up, clicks down",
+        "Swap in new creative"
+      ]
+    },
+    {
+      "name": "Restriction",
+      "cells": [
+        "Warning in Account Quality",
+        "Follow Meta's appeal steps"
+      ]
+    }
+  ],
+  "takeaway": "Quick checks first. Rebuilds last.",
+  "height": 800
+}

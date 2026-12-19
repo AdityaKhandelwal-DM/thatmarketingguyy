@@ -1,5 +1,6 @@
 ---
 title: "Google Ads vs SEO: Where a Small Business Should Spend First"
+metaTitle: "Google Ads vs SEO: Which Should a Small Business Fund First?"
 description: Google Ads vs SEO for a small business: which to fund first, how fast each works, and how local service ads fit. Honest advice from a Google Ads consultant.
 date: 2026-11-10
 keyword: google ads vs seo

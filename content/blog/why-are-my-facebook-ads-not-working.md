@@ -133,7 +133,7 @@ The point of the map is order. Fix the earliest broken stage first. There's no u
 
 ## Facebook ads not showing at all?
 
-That's a different problem from ads that spend and return nothing. If your ads aren't delivering, look at review status, payment method, a cost cap or bid cap set too low, an audience that's too small, or a daily budget too small for the result you've chosen. Once they're spending, come back to the nine checks above.
+That's a different problem from ads that spend and return nothing. If your ads aren't delivering, look at review status, payment method, a cost cap or bid cap set too low, an audience that's too small, or a daily budget too small for the result you've chosen. Once they're spending, come back to the nine checks above. The full order I follow is in [Meta ads not spending](/blog/meta-ads-not-spending).
 
 ## Frequently asked questions
 
