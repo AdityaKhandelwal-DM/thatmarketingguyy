@@ -1,0 +1,13 @@
+{
+  "type": "banner",
+  "eyebrow": "Google Ads · YouTube",
+  "title": "How much do YouTube ads cost?",
+  "highlight": "YouTube ads cost",
+  "platforms": ["youtube", "google-ads"],
+  "side": {
+    "kind": "stat",
+    "label": "Return on spend, physio clinic YouTube campaign",
+    "value": "18.6×",
+    "note": "₹4.47 (~$0.05) per conversion, 921 conversions on ₹4.1K (~$50). An Indian campaign."
+  }
+}

@@ -16,7 +16,7 @@ I've managed {{accounts}} ad accounts and {{spend}} (about {{spendUsd}}) of ad s
 
 You pay Google when someone clicks your ad, and each click is priced in an auction. A plumber in a big US city and a café in a small town will pay very different amounts for the same click. Some home-service and legal businesses can also use [Google Local Services Ads](/blog/google-local-services-ads), which charge per lead instead of per click.
 
-On top of that, if you hire help, there's a management fee. I wrote about how those fees work in my guide on [how to hire a Google Ads consultant](/blog/how-to-hire-a-google-ads-consultant). Your daily budget is the part that actually reaches customers.
+On top of that, if you hire help, there's a management fee. I wrote about how those fees work in my guide on [how to hire a Google Ads consultant](/blog/how-to-hire-a-google-ads-consultant). Your daily budget is the part that actually reaches customers. If you are weighing video instead of search, I broke down [what YouTube ads cost and what one campaign brought back](/blog/youtube-ads-cost).
 
 ## How does Google Ads pricing work?
 
