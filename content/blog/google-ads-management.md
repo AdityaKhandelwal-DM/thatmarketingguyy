@@ -2,7 +2,7 @@
 title: "Google Ads Management: What It Includes, What It Costs and What to Ask"
 metaTitle: "Google Ads Management: What's Included and What It Costs"
 description: What Google Ads management should include each week and month, how fees work, which reports to expect and what to ask before you hire anyone.
-date: 2026-12-15
+date: 2026-12-19
 type: post
 keyword: google ads management
 image: blog-google-ads-management
