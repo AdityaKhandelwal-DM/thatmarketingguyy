@@ -37,7 +37,7 @@ Same platform, very different costs: a wedding enquiry is worth far more than a 
 
 ## How much do Facebook ads cost per 1,000 impressions?
 
-Meta charges in an auction, so your Facebook ads CPM (the cost per 1,000 impressions) moves with your audience, your country, the season and how good your ad is. Holiday months and competitive audiences cost more.
+Meta charges in an auction, so your Facebook ads CPM (the cost per 1,000 impressions) moves with your audience, your country, the season and how good your ad is. Holiday months and competitive audiences cost more. To work out your own figure from spend and impressions, use my [free CPM calculator](/free-digital-marketing-tools/cpm-calculator).
 
 For a sense of how low it can go in a cheap market: a new café I ran local awareness ads for paid ₹1.61 per 1,000 impressions and reached 2.1L (210,000) people on ₹336 (about $4) of spend. That's an Indian price for a reach campaign. In the US, UK or Australia, expect it to be many times higher, and remember that reach is the cheapest thing Meta sells. Leads and sales cost more.
 
@@ -75,12 +75,12 @@ The ad spend goes to Meta; the fee goes to whoever runs the account. Ask for bot
 
 I've written a full breakdown of [what it costs to hire a Facebook ads agency or freelancer](/blog/facebook-ads-agency-or-freelancer-cost), including flat retainers versus a percentage of spend. The short version: most of your money should go into the ads, not the fee.
 
-You pay Meta directly from your own ad account, so you can see every dollar spent. If you [hire a Facebook ads expert](/facebook-ads-expert), the account stays in your name and you keep full access. Because I work from India, I run the day-to-day over email and WhatsApp across time zones, and you get a written report on a fixed schedule showing cost per lead or sale.
+You pay Meta directly from your own ad account, so you can see every dollar spent. If you [hire a Facebook ads expert](/facebook-ads-expert), the account stays in your name and you keep full access. Because I work from India, I run the day-to-day over email and WhatsApp across time zones, and you get a written report on a fixed schedule showing cost per lead or sale. I set out how access, reports and call windows work in [how a remote Meta ads manager in India works with overseas owners](/blog/hire-facebook-ads-expert-india).
 
 ## What pushes Facebook ads cost up
 
 - **A weak offer.** Ads can't fix a product nobody wants at that price.
-- **Slow follow-up.** If leads aren't called back quickly, your cost per customer climbs even when the cost per lead looks fine. My guide to [Facebook ads for real estate](/blog/facebook-ads-for-real-estate) works through what that does to the cost of each booked viewing.
+- **Slow follow-up.** If leads aren't called back quickly, your cost per customer climbs even when the cost per lead looks fine. A [cost per lead to cost per customer calculator](/free-digital-marketing-tools/lead-generation-calculator) shows how much. My guide to [Facebook ads for real estate](/blog/facebook-ads-for-real-estate) works through what that does to the cost of each booked viewing.
 - **Tired creative.** When people see the same ad too often, results fall. I refresh ads when they fatigue.
 - **Wrong goal.** Optimising for clicks when you want enquiries gets you clicks. For enquiries, [instant-form lead ads](/blog/facebook-lead-ads) are usually the cheaper route.
 

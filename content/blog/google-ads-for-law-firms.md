@@ -52,7 +52,7 @@ Check the location report after a month. Move the boundary if enquiries cluster 
 
 Use phrases a person types when they want a lawyer: "divorce lawyer [city]", "family law solicitor near me", "immigration attorney [city]". Keep each ad group to one service.
 
-I would use exact and phrase match and avoid broad match on a legal account. Broad match lets Google decide what counts as related, and "lawyer" is related to a lot of searches that are not clients.
+I would use exact and phrase match and avoid broad match on a legal account. Broad match lets Google decide what counts as related, and "lawyer" is related to a lot of searches that are not clients. My [keyword match type generator](/free-digital-marketing-tools/keyword-match-type-generator) turns a plain keyword list into phrase and exact versions ready to paste.
 
 Then add negatives. Start with these and grow the list from the search terms report:
 
@@ -133,7 +133,7 @@ Only use "free" if it is true for your firm and allowed where you practise.
 
 ## What results should you expect from Google Ads for a law firm?
 
-Judge it in stages, not by clicks. First check that calls and forms are being tracked and that the search terms are sensible. Then look at cost per enquiry. Finally look at cost per signed case, which is the only number that tells you whether the ads pay.
+Judge it in stages, not by clicks. First check that calls and forms are being tracked and that the search terms are sensible. Then look at cost per enquiry. Finally look at cost per signed case (a [lead generation calculator](/free-digital-marketing-tools/lead-generation-calculator) turns enquiries and sign-up rate into that figure), which is the only number that tells you whether the ads pay.
 
 Here is a hypothetical, not a client. Say a family-law case is worth $4,000 in fees, and one in five qualified enquiries signs. Then an enquiry is worth about $800 to you. If the ads produce enquiries at $120 each, the maths is healthy. If they cost $700 each, you are close to breaking even before overheads. Your numbers will differ, but that sum, case value times the share that signs, sets your ceiling.
 

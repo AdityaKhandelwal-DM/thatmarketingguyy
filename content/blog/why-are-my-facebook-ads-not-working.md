@@ -72,7 +72,7 @@ Owners usually skip this step and go straight to changing the audience. That's l
 
 **What it looks like:** high CPMs, a small audience size, and a campaign that never leaves the learning phase.
 
-**What I check:** stacked interests ("yoga AND organic food AND 30 to 45 AND…"), tiny locations and overlapping ad sets competing for the same people.
+**What I check:** stacked interests ("yoga AND organic food AND 30 to 45 AND…"), tiny locations and overlapping ad sets competing for the same people. To see whether your CPM really has climbed, [work out cost per 1,000 impressions](/free-digital-marketing-tools/cpm-calculator) for this month and last.
 
 **From my accounts:** my best lead campaign, {{eduLeads}} leads at {{eduCpl}} (~{{eduCplUsd}}) each for a career institute, ran on broad targeting with strong video creative. The algorithm is better at finding your buyer than an interest stack is, as long as the creative tells it who the ad is for.
 
@@ -88,7 +88,7 @@ Owners usually skip this step and go straight to changing the audience. That's l
 
 **What it looks like:** good click-through and cost per click, very few leads.
 
-**What I check:** the page on a phone, on mobile data, from the ad itself. Does it load quickly? Does the first screen repeat the promise the ad made? Is the form short?
+**What I check:** the page on a phone, on mobile data, from the ad itself. Does it load quickly? Does the first screen repeat the promise the ad made? Is the form short? First confirm the click-through rate really is healthy: a [CTR calculator](/free-digital-marketing-tools/ctr-calculator) gives you clicks divided by impressions for each ad.
 
 **A hypothetical, not a client:** say you pay $0.80 a click, which is fine, but the page takes eight seconds to load on mobile. Most of those people leave before they see the offer, and the campaign gets blamed for it.
 
