@@ -1,0 +1,17 @@
+{
+  "type": "steps",
+  "eyebrow": "Set-up order",
+  "title": "Hotel ads in seven steps",
+  "highlight": "seven steps",
+  "platforms": ["meta"],
+  "steps": [
+    { "title": "Pick the objective", "detail": "Bookings or enquiries, not clicks" },
+    { "title": "Target origin markets", "detail": "Where your guests travel from" },
+    { "title": "Sell a package", "detail": "Dates and a price, not a room" },
+    { "title": "Show the real place", "detail": "Your pool, rooms, food and view" },
+    { "title": "Send to the package page", "detail": "Or a short form for events" },
+    { "title": "Track direct bookings", "detail": "Pixel, API or a manual count" },
+    { "title": "Split the budget", "detail": "New guests and retargeting" }
+  ],
+  "takeaway": "Judge it on paid stays, not clicks."
+}

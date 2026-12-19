@@ -1,0 +1,17 @@
+{
+  "type": "steps",
+  "eyebrow": "Setup order",
+  "title": "Google Ads for contractors in 7 steps",
+  "highlight": "7 steps",
+  "platforms": ["google-ads"],
+  "steps": [
+    { "title": "One campaign per service", "detail": "Roofs and gutters never share a budget." },
+    { "title": "Set your service area", "detail": "Only where the crew can reach." },
+    { "title": "Quote-sounding keywords", "detail": "Plus negatives for jobs and DIY." },
+    { "title": "Ads that name the job", "detail": "Service, area, a proof you can back." },
+    { "title": "Filtering form or number", "detail": "Job type, area, timeline." },
+    { "title": "Track real enquiries", "detail": "Calls, forms, quotes, wins." },
+    { "title": "Budget from job value", "detail": "Profit x close rate sets the ceiling." }
+  ],
+  "takeaway": "Start with one service in one area."
+}

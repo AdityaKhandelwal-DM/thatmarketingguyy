@@ -1,0 +1,19 @@
+{
+  "type": "compare",
+  "eyebrow": "Hypothetical, same budget",
+  "title": "Open enquiry or filtering enquiry",
+  "highlight": "filtering enquiry",
+  "platforms": ["google-ads"],
+  "left": {
+    "name": "Open enquiry",
+    "rows": [["Asks for", "Name and phone"], ["Enquiries", "30"], ["Worth quoting", "6"]],
+    "verdict": "Hours spent sorting"
+  },
+  "right": {
+    "name": "Filtering enquiry",
+    "rows": [["Asks for", "Job, area, timeline"], ["Enquiries", "14"], ["Worth quoting", "9"]],
+    "verdict": "Fewer, better quotes",
+    "good": true
+  },
+  "takeaway": "Illustrative numbers, not a client result."
+}
