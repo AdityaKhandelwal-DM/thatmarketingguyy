@@ -3,6 +3,7 @@ title: "Google Local Services Ads: Cost, Eligibility and When to Use Them Instea
 metaTitle: "Google Local Services Ads: Cost and Is It Worth It?"
 description: Google Local Services Ads explained for owners: how pay-per-lead works, what it costs, who qualifies, and when regular Google Ads search is the better buy.
 date: 2026-12-11
+updated: 2026-12-20
 type: guide
 keyword: google local services ads
 image: blog-google-local-services-ads
@@ -63,8 +64,7 @@ Eligibility has three layers: Google offers the programme in your country, your 
 
 What I can say in general:
 
-- **Google Guaranteed** is the badge for many home and local trades. Google checks the business, and in some cases the staff, and may offer a guarantee to customers who are unhappy with the work. Read the current terms, because the cover has limits.
-- **Google Screened** is the badge for professional services such as law, financial planning and real estate, where Google screens the business or professional instead. My guides to [Google Ads for small law firms](/blog/google-ads-for-law-firms) and [Google Ads for real estate agents](/blog/google-ads-for-real-estate) show how the Search side fits next to it.
+- **Google Verified** is now the single badge for every business that passes Google's checks, whether it's a home trade or a professional service such as law, financial planning or real estate. Since October 2025 it has replaced the older Google Guaranteed and Google Screened badges, and the money-back guarantee that came with Google Guaranteed has ended. My guides to [Google Ads for small law firms](/blog/google-ads-for-law-firms) and [Google Ads for real estate agents](/blog/google-ads-for-real-estate) show how the Search side fits next to it.
 - Checks usually cover licences, insurance and background checks where the law or the category requires them. Expect paperwork, and expect it to take time.
 
 If you can't get approved in your category, regular Search ads are the way in, and a strong Business Profile does the rest. I weigh the two in [Google Ads vs SEO for a small business](/blog/google-ads-vs-seo).
@@ -159,9 +159,9 @@ They can be, if your trade is covered, you answer calls fast and a lead costs le
 
 It varies by trade, city and competition, and Google changes it. Your own sign-up shows the range for your category and area before you commit, which is more reliable than any figure from an article.
 
-### What is the difference between Google Guaranteed and Google Screened?
+### What happened to Google Guaranteed and Google Screened?
 
-Both are verification badges. Google Guaranteed is aimed at home and local trades, while Google Screened is for professional services such as law and financial planning. Check Google's current terms for each, because the cover and the rules differ.
+Google replaced both with a single [Google Verified badge](https://support.google.com/localservices/answer/16498018?hl=en) in October 2025. Businesses that had already passed verification moved to it automatically, and the money-back guarantee tied to Google Guaranteed has ended for new bookings. Check Google's current terms for your category.
 
 ### Can I run Local Services Ads and Google Ads at the same time?
 
