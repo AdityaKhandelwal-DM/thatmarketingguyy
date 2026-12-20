@@ -1,0 +1,10 @@
+{
+  "type": "compare",
+  "eyebrow": "Hypothetical example",
+  "title": "Cheap enquiries vs screened enquiries",
+  "highlight": "screened enquiries",
+  "platforms": ["meta"],
+  "left": { "name": "Form A: short volume form", "rows": [["Enquiries at $15", "80"], ["Real cases", "8"], ["Per qualified enquiry", "$150"], ["Per client (1 in 3)", "$450"]], "verdict": "Cheapest in Ads Manager" },
+  "right": { "name": "Form B: screening form", "rows": [["Enquiries at $30", "30"], ["Real cases", "12"], ["Per qualified enquiry", "$75"], ["Per client (1 in 3)", "$225"]], "verdict": "Half the cost per real case", "good": true },
+  "takeaway": "Made-up numbers to show the maths, not results."
+}

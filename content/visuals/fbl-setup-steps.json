@@ -1,0 +1,14 @@
+{
+  "type": "steps",
+  "eyebrow": "Set-up order",
+  "title": "Facebook ads for lawyers in four moves",
+  "highlight": "four moves",
+  "platforms": ["meta"],
+  "steps": [
+    { "title": "One practice area", "detail": "A slow decision, one offer" },
+    { "title": "A rule-checked offer", "detail": "Factual, no promised outcomes" },
+    { "title": "A screening form", "detail": "Five questions at most" },
+    { "title": "Answer in the hour", "detail": "Track to signed cases" }
+  ],
+  "takeaway": "Check your bar or regulator's advertising rules first."
+}

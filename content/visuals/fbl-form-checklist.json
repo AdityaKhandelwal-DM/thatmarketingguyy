@@ -1,0 +1,32 @@
+{
+  "type": "checklist",
+  "eyebrow": "Lead form",
+  "title": "A law-firm form that screens",
+  "highlight": "screens",
+  "platforms": [
+    "meta"
+  ],
+  "items": [
+    {
+      "title": "Type of matter",
+      "detail": "Multiple choice, easy to sort"
+    },
+    {
+      "title": "Location",
+      "detail": "Drops out-of-area enquiries"
+    },
+    {
+      "title": "Urgency",
+      "detail": "This week, this month, researching"
+    },
+    {
+      "title": "One-line description",
+      "detail": "In the person's own words"
+    },
+    {
+      "title": "Best time to call",
+      "detail": "So the callback lands"
+    }
+  ],
+  "takeaway": "Use the higher-intent form with a review step. Five questions at most."
+}
