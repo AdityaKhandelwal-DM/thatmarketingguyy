@@ -1,0 +1,16 @@
+{
+  "type": "steps",
+  "eyebrow": "Set-up order",
+  "title": "Restaurant Google Ads in six steps",
+  "highlight": "six steps",
+  "platforms": ["google-ads", "gbp"],
+  "steps": [
+    { "title": "Fix the Business Profile", "detail": "Hours, menu, photos, phone" },
+    { "title": "Set up conversions", "detail": "Calls, directions, bookings, orders" },
+    { "title": "One campaign per outlet", "detail": "Own radius and budget" },
+    { "title": "Pick local searches", "detail": "Cuisine, meal, occasion, near me" },
+    { "title": "Write ads for the moment", "detail": "Brunch ad to the brunch menu" },
+    { "title": "Schedule around service", "detail": "Off when nobody can answer" }
+  ],
+  "takeaway": "Judge it on cost per call, direction or booking."
+}
