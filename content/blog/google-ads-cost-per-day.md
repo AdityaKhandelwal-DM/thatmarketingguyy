@@ -70,7 +70,7 @@ Multiply the second by the third and you have a test budget. Run it for a few we
 
 These come from Indian accounts, where clicks are far cheaper than in the US, UK, UAE, Australia or Singapore. Don't expect these prices in your market. They show what's possible when the setup is right:
 
-- A restaurant's Google Business Profile ads: 3,857 actions at ₹2.68 (about $0.03) each, on ₹10K of spend.
+- A restaurant's Google Business Profile ads: 3,857 actions at ₹2.68 (about $0.03) each, on ₹10K of spend. How I'd budget for a restaurant is in [Google Ads for restaurants](/blog/google-ads-for-restaurants).
 - A hotel campaign tuned for calls and directions: 1,170 actions at ₹9.87 each, on ₹12K. I break down that setup in [Google Ads for hotels](/blog/google-ads-for-hotels).
 - A dry fruit retailer's store-visit ads: 4,050 store actions at ₹25.62 each, on ₹1.04L.
 
