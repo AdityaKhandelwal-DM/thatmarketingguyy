@@ -1,0 +1,16 @@
+{
+  "type": "map",
+  "eyebrow": "Published US benchmarks",
+  "title": "What legal clicks and leads cost on Google",
+  "highlight": "legal clicks and leads",
+  "platforms": ["google-ads"],
+  "columns": ["Practice area", "Median cost per click", "Median cost per lead"],
+  "rows": [
+    { "name": "All legal", "cells": ["$9.21", "$111.05"] },
+    { "name": "Criminal", "cells": ["$12.30", "$101.49"] },
+    { "name": "Personal injury", "cells": ["$9.30", "$159.17"] },
+    { "name": "Family", "cells": ["$7.69", "$103.54"] },
+    { "name": "Estate and probate", "cells": ["$7.92", "$72.24"] }
+  ],
+  "takeaway": "Source: LocalIQ, US campaigns Apr 2022 to Mar 2023. Compare with what a signed case is worth to you."
+}
