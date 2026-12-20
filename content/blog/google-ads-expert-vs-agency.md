@@ -1,7 +1,7 @@
 ---
 title: Google Ads Expert vs Agency: Which Should a Small Business Hire?
-metaTitle: Google Ads Expert vs Agency: Which Should You Hire?
-description: Google ads expert or google ads agency? How to choose for a small business: cost, account ownership, who does the work, and when each one fits.
+metaTitle: "Google Ads Expert vs Agency: 5 Differences Before You Hire"
+description: "Google Ads expert vs agency, compared on 5 points: who logs in, cost, reply speed, services and risk, plus 3 questions to ask before you sign anything."
 date: 2026-10-04
 updated: 2026-12-13
 keyword: google ads expert

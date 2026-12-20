@@ -34,7 +34,7 @@ A fourth difference is smaller but real: the radius. People will travel a few mi
 
 Pick the objective that asks for an enquiry or a booking: a lead form, a message, or a booking page, depending on how your front desk works. Don't optimise for clicks or post engagement. Those are cheap and mostly come from people who will never book.
 
-If your front desk replies faster on WhatsApp or Messenger than by phone, use a conversation objective. If a person calls within the hour, a lead form is fine.
+If your front desk replies faster on WhatsApp or Messenger than by phone, use a conversation objective, and add a [WhatsApp link with a pre-filled message](/free-digital-marketing-tools/whatsapp-link-generator) to your website and booking page too. If a person calls within the hour, a lead form is fine.
 
 ### 2. Set a tight local radius
 

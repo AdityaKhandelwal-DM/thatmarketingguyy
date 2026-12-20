@@ -57,7 +57,7 @@ Across my accounts, the pattern isn't the industry. It's three traits: people wa
 
 Two campaigns that show the range:
 
-- **Home textiles brand (online store):** spend was growing, but ROAS was sliding below break-even. More budget would only have lost money faster. I restructured the campaigns, split cities by tier so the bigger markets stopped eating the budget, and built lookalike audiences from the best buyers. It now runs at 4.26× ROAS on ₹2.6L (about $3,100) of spend.
+- **Home textiles brand (online store):** spend was growing, but ROAS was sliding below break-even. More budget would only have lost money faster. I restructured the campaigns, split cities by tier so the bigger markets stopped eating the budget, and built lookalike audiences from the best buyers. It now runs at 4.26× ROAS on ₹2.6L (about $3,100) of spend. If you sell online, [calculate your return on ad spend](/free-digital-marketing-tools/roas-calculator) before deciding whether more budget would help.
 - **Boutique retreat:** a new property with no booking pipeline at all. Instant-form booking ads with tight location targeting brought 142 leads at ₹25 (about $0.30) each, on ₹3.5K (about $42) of spend.
 
 And where it didn't work: a low-ticket webinar funnel returned 0.07× ROAS, and I killed it at ₹4.2K (about $50). The price point could not carry paid ads at all. If one sale earns you $20 and customers don't come back, Facebook ads rarely add up, however good the ads are.

@@ -92,7 +92,7 @@ A fair test needs enough budget for Meta to deliver around 50 results a week per
 
 ### What access do you need?
 
-Partner access to your Meta business portfolio (formerly Business Manager) and ad account, and access to whatever receives the leads: a WhatsApp number, a form inbox or a CRM. You keep ownership throughout.
+Partner access to your Meta business portfolio (formerly Business Manager) and ad account, and access to whatever receives the leads: a WhatsApp number, a form inbox or a CRM. You keep ownership throughout. I work from Jaipur, so reports come in writing on a fixed schedule; how that works across time zones is in [my guide to working with a Facebook ads expert based in India](/blog/hire-facebook-ads-expert-india).
 
 ### Who makes the creative?
 

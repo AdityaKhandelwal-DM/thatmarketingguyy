@@ -29,7 +29,7 @@ Google changes the names and the options in video campaigns often, so I won't gi
 What matters more is what each choice rewards:
 
 - **Paying for views** rewards a video people will sit through. It can build awareness, but it does not tell you who might buy.
-- **Paying for impressions** rewards reach. Useful for a launch, hard to judge for a small business with one office.
+- **Paying for impressions** rewards reach. Useful for a launch, hard to judge for a small business with one office. If you buy this way, a [CPM calculator for cost per thousand impressions](/free-digital-marketing-tools/cpm-calculator) lets you compare it with your other channels.
 - **Bidding for conversions** rewards the actions you define: a call, a form, a booking. YouTube then hunts for people more likely to do that.
 
 Paying for views when you want enquiries is where the "video budget going out with nothing measurable coming back" problem starts.
@@ -44,6 +44,8 @@ This is the campaign from my [results page](/results). A physiotherapy clinic in
 - **Conversions:** 921
 - **Cost per conversion:** ₹4.47 (about $0.05)
 - **Return on ad spend:** 18.6×
+
+Return on ad spend is revenue divided by spend. To run the same sum on your own campaign, use my [ROAS calculator](/free-digital-marketing-tools/roas-calculator).
 
 Read that carefully, because it is easy to over-claim. It is a small campaign, in India, in one clinic category. A conversion here is whatever that campaign was set up to count. I am not saying you will pay five cents anywhere, or that YouTube will return 18.6 times your spend. I am saying that when the campaign was pointed at conversions and judged on them, the result could be measured, and when it was pointed at views, it could not.
 

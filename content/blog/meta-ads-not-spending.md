@@ -88,7 +88,7 @@ I set a fixed check at 48 hours and leave the campaign alone until then, apart f
 
 **What it looks like:** a campaign that spent fine for weeks and then slowly dried up, with frequency rising and click-through falling.
 
-**What I check:** frequency and click-through over the last seven days against the last thirty. When the same people see the same ad many times and stop reacting, Meta's auction scores it lower and shows it less.
+**What I check:** frequency and click-through over the last seven days against the last thirty (a [free CTR calculator](/free-digital-marketing-tools/ctr-calculator) makes the two periods quick to compare). When the same people see the same ad many times and stop reacting, Meta's auction scores it lower and shows it less.
 
 **From my accounts:** the farmhouse event venue on my [results page](/results) runs one scaled WhatsApp campaign. I replace the creative the moment it tires, not after the numbers sag. It holds at ₹6.36 (~$0.08) per conversation with a ₹1.46 click cost, on ₹32K (about $385) of spend, in India, where costs are far lower than in the US, UK or Australia. The lesson that transfers is the habit: new creative ready before the old one dies.
 

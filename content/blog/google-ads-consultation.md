@@ -83,7 +83,7 @@ A simple test: after the call, could you fix the top problem yourself using only
 Bringing one specific symptom makes the first call far more useful than a general "it isn't working":
 
 - **Clicks are coming in, but no calls or forms:** ask the consultant to start with conversion tracking and the landing page.
-- **Cost per click keeps rising:** ask about match types and the search terms report.
+- **Cost per click keeps rising:** ask about match types and the search terms report. Running your keywords through a [broad, phrase and exact match generator](/free-digital-marketing-tools/keyword-match-type-generator) first shows what each version would let in.
 - **Lots of "conversions", few real customers:** ask what is being counted as a conversion.
 - **Spend is going to places you don't serve:** ask about location settings ("presence" vs "interest").
 - **An agency set it up and you can't log in:** ask how to get ownership of the account first.
