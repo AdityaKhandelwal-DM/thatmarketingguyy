@@ -57,7 +57,7 @@ Every extra field loses some people, so each one has to earn its place. Name, ph
 - A school or institute: "Which course?" and "When do you want to start?"
 - A home or property business: "Budget range" or "When do you want to move?"
 
-Use multiple-choice questions where you can. They are faster to answer and easier to sort. Always write a short "what happens next" line in the form's thank-you screen, such as "We'll call you today between 10 and 6."
+Use multiple-choice questions where you can. They are faster to answer and easier to sort. Always write a short "what happens next" line in the form's thank-you screen, such as "We'll call you today between 10 and 6." Venues and ticketed nights have their own form and timing choices, which I cover in [Facebook ads for events and venue bookings](/blog/facebook-ads-for-events).
 
 ![Five checks on a Facebook lead ads form before any budget goes in.](fl-form-setup-checklist)
 
@@ -97,7 +97,7 @@ Judge a lead campaign by cost per lead, then by how many of those leads you reac
 
 ![Five lead campaigns at ₹25 to ₹138 per lead show that cost per lead depends on how big the sale is.](fl-lead-costs-compare)
 
-The cheapest lead isn't the best one. A ₹25 lead for a retreat booking and a ₹138 lead for a wedding are different sales, and each campaign was judged against what it was worth.
+The cheapest lead isn't the best one. A ₹25 lead for a retreat booking and a ₹138 lead for a wedding are different sales, and each campaign was judged against what it was worth. To follow a cost per lead through to a cost per customer, run your numbers through my [lead generation calculator](/free-digital-marketing-tools/lead-generation-calculator).
 
 Not every campaign worked. One nightlife venue was paying ₹2,264 (about $27) per lead, because the leads came in and nobody called them back. The ads weren't the problem. I moved that account to a conversation objective, so people messaged first. Among the campaigns I've managed, I count {{metaLeads}} leads from forms on Meta, and the ones that fail nearly always fail after the form, not before it. The [results page](/results) shows the failures alongside the wins.
 

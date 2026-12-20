@@ -58,7 +58,7 @@ Phone video from the kitchen, the pass and the dining room beats polished stock 
 ### 5. Choose how people respond: form or message
 
 - **Instant form** (a lead ad): the guest taps and fills a short form inside Facebook. Good for reservations and party enquiries. Ask only for name, phone number, date and group size. Every extra field loses people. Meta explains the format in its [Business Help Centre](https://www.facebook.com/business/help).
-- **Message ad**: the guest opens a WhatsApp or Messenger chat. Good for banquets and private dining, where people want to ask questions first.
+- **Message ad**: the guest opens a WhatsApp or Messenger chat. Good for banquets and private dining, where people want to ask questions first. Put the same chat on your website and Instagram bio with a [WhatsApp click-to-chat link](/free-digital-marketing-tools/whatsapp-link-generator), so guests who find you without an ad can message too.
 - **Link to your booking page**: fine if the booking page loads fast on a phone. If it doesn't, an instant form will do better.
 
 ### 6. Track the real result

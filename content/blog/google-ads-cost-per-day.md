@@ -108,7 +108,7 @@ No. Each country runs its own auctions, so the same search can cost several time
 
 ### How many clicks per day will I get from Google Ads?
 
-Divide your daily budget by your average cost per click. As a hypothetical example, $20 a day at $2 a click is about 10 clicks a day; at $5 a click it is about four. Keyword Planner's "top of page bid" range for your own searches and country gives you the cost per click to plug in before you spend anything.
+Divide your daily budget by your average cost per click. As a hypothetical example, $20 a day at $2 a click is about 10 clicks a day; at $5 a click it is about four. Keyword Planner's "top of page bid" range for your own searches and country gives you the cost per click to plug in before you spend anything. Once ads are running, my [click-through rate calculator](/free-digital-marketing-tools/ctr-calculator) estimates the clicks your impressions and CTR will bring.
 
 ## How I'd start if you hired me
 

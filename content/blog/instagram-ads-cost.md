@@ -89,7 +89,7 @@ Two of my three examples above used creator content. The farm stay's weekend slo
 
 ### Messages over link clicks
 
-For businesses where people have questions first (venues, clinics, high-ticket services), a message ad often beats a click to a website. The person taps, opens a chat and asks, and you answer.
+For businesses where people have questions first (venues, clinics, high-ticket services), a message ad often beats a click to a website. The person taps, opens a chat and asks, and you answer. For the chat link in your Instagram bio, my [free WhatsApp link generator](/free-digital-marketing-tools/whatsapp-link-generator) builds a wa.me link with the first message already typed.
 
 Across my accounts, Meta campaigns have started {{conversations}} WhatsApp, Messenger and Instagram DM conversations, counted separately from form leads. The banquet campaign above is one of them: a chat at ₹9.92 is cheap, and what matters is how many turn into a booking. That depends on how quickly you reply.
 

@@ -52,7 +52,7 @@ Note that some countries restrict targeting for housing ads, so a postcode list 
 
 For sellers, use phrases like "sell my house [suburb]", "home valuation [suburb]" and "estate agents in [suburb]". For buyers, use property type plus area, such as "2 bedroom apartment [area]". Keep each ad group to one theme.
 
-I would start with exact and phrase match, since broad match lets Google decide what counts as related and property is full of loosely related searches. Then add negatives from day one:
+I would start with exact and phrase match, since broad match lets Google decide what counts as related and property is full of loosely related searches. A [free match type tool for Google Ads](/free-digital-marketing-tools/keyword-match-type-generator) formats your list both ways at once. Then add negatives from day one:
 
 - jobs, career, salary, course, licence, how to become an agent
 - rent, rental, to let, holiday let (unless you handle lettings)

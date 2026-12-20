@@ -3,6 +3,7 @@ title: "Google Ads for Small Business: How 3 Small Brands Grew (Real Case Studie
 metaTitle: "Google Ads for Small Business: 3 Case Studies to Copy"
 description: Google Ads for small business, through three real case studies of small UK brands that grew with Search and Performance Max, and the steps to copy.
 date: 2026-11-27
+updated: 2026-12-19
 type: case-study
 keyword: google ads for small business
 image: blog-google-ads-for-small-business
@@ -82,15 +83,26 @@ One caution I'd add: all three are online shops with a basket and a clear revenu
 5. **Report new versus returning customers** if your platform can.
 6. **Add Performance Max only once Search tracking is clean**, and check it monthly. If you're not sure it is, raise it in [your first Google Ads consultation](/blog/google-ads-consultation).
 
-## What I've seen in my own accounts
+## Google Ads success stories from my own accounts
 
-My closest example is a dry fruit retailer with three physical stores. They couldn't tell which ads sent people to which store. I ran per-store Search and Performance Max with store-visit tracking. It produced 4,050 store actions at ₹25.62 (about $0.31) each on ₹1.04L (about $1,250) of spend. That's an Indian retailer, so costs in the US, UK or Australia will be higher. I'm not claiming it matches a UK online brand's ROAS. What it shares with these three is the sequence: measure the right action first, then scale. My [results page](/results) has the rest, including the ones that didn't go well. If you run a hotel or guesthouse rather than a shop, the same measure-first sequence is in [Google Ads for hotels and direct bookings](/blog/google-ads-for-hotels).
+The three brands above are online shops in the UK. My own Google Ads results are smaller and mostly local, and all of them ran in India, where clicks cost far less than in the US, UK or Australia. Read them for what made each one work, not for the price. Each is a single campaign from my [results page](/results), which also lists the ones that didn't go well.
+
+- **Restaurant, Google Business Profile ads:** the outlets showed up on Maps, but the phone still wasn't ringing. I ran Google Business Profile search ads on general local keywords, one set per outlet. 3,857 actions at ₹2.68 (about $0.03) each on ₹10K (about $120) of spend, with a 6.05% click-through rate. What made it work: the ads pointed people at the outlet's own profile, where the call and directions buttons sit, and each outlet was run separately.
+- **Physiotherapy clinic, YouTube:** a video budget was going out with nothing measurable coming back. I switched the campaign from views to conversions. 921 conversions at ₹4.47 (about $0.05) each and an 18.6× return on ₹4.1K (about $50) of spend. What made it work: the campaign was asked for, and judged on, the action that mattered. I break down the cost side in [what YouTube ads cost](/blog/youtube-ads-cost).
+- **Hotel, calls and directions:** guests found the hotel online but never made it to the door. Performance Max plus Search, tuned for calls and "get directions". 1,170 actions at ₹9.87 (about $0.12) each on ₹12K (about $145), with a 47.9% conversion rate. What made it work: counting the two actions a traveller takes on the way to a booking. The full setup is in [Google Ads for hotels and direct bookings](/blog/google-ads-for-hotels).
+- **Dry fruit retailer, store visits:** three stores, and no way to tell which ads sent people to which one. I ran per-store Search and Performance Max with store-visit tracking. 4,050 store actions at ₹25.62 (about $0.31) each on ₹1.04L (about $1,250). What made it work: one campaign per store, so each store's footfall could be measured on its own.
+
+None of these matches a UK online brand's ROAS, and I'm not claiming they do. What they share with Lucy & Yak, Specscart and Bird & Blend is the sequence: decide which action counts, measure it, then put more money behind what works.
 
 ## Frequently asked questions
 
 ### What is a good ROAS for Google Ads?
 
-It depends on your margin. Divide 1 by your profit margin to find break-even ROAS, so a 25% margin needs 4x just to break even. Specscart's 3.8x and Bird & Blend's 439% are their numbers, not a benchmark for you.
+It depends on your margin. Divide 1 by your profit margin to find break-even ROAS, so a 25% margin needs 4x just to break even. Specscart's 3.8x and Bird & Blend's 439% are their numbers, not a benchmark for you. To check your own campaigns, put revenue and spend into a [return on ad spend calculator](/free-digital-marketing-tools/roas-calculator) and compare the result with your break-even line.
+
+### Are there examples of small businesses succeeding with Google Ads?
+
+Yes. Lucy & Yak, Specscart and Bird & Blend Tea Co. above all grew with a mix of Search and Performance Max, by their own published figures. Among my own campaigns, a restaurant's Google Business Profile ads got 3,857 actions at ₹2.68 (about $0.03) each, and a three-store retailer got 4,050 store actions at ₹25.62 (about $0.31) each, both in India.
 
 ### Should a small business start with Performance Max or Search?
 

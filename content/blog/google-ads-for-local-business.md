@@ -50,7 +50,7 @@ If you have several stores, give each one its own campaign with its own radius a
 
 ### Step 3: Pick searches that show intent to visit
 
-Use search terms that include the thing you sell plus a place or "near me": "[product] in [area]", "[service] near [landmark]". Keep each ad group tight, one product or service per group.
+Use search terms that include the thing you sell plus a place or "near me": "[product] in [area]", "[service] near [landmark]". Keep each ad group tight, one product or service per group. To format the list in phrase and exact match, paste it into a [keyword match type generator for Google Ads](/free-digital-marketing-tools/keyword-match-type-generator).
 
 Add the wrong searches to your negative keywords list as you find them in the search terms report: jobs, free, how to make, wholesale. Do this weekly for the first month.
 

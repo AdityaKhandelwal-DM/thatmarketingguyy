@@ -47,7 +47,7 @@ I publish my own failures on my [results page](/results), including a skincare l
 Ask these in writing, so you have a record:
 
 - Who owns the ad account and the business portfolio (formerly Business Manager), and can you add me as admin?
-- What was my cost per lead or ROAS each month since we started?
+- What was my cost per lead or ROAS each month since we started? (You can check their ROAS figure yourself with a [free ROAS calculator](/free-digital-marketing-tools/roas-calculator).)
 - Which ads and audiences did you test, and what did you learn?
 - Can I have the pixel, audience and creative files?
 - What's the notice period, and are there any exit fees?
