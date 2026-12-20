@@ -34,7 +34,7 @@ There is no universal number, and I'm wary of anyone who quotes one. Cost per en
 
 What I can show you is real accounts. A physio clinic's YouTube campaign, optimised for conversions instead of views, got 921 conversions at ₹4.47 (about $0.05) each, an 18.6× return on ₹4.1K spend. A [restaurant's Google Business Profile search ads](/blog/google-ads-for-restaurants) got 3,857 actions at ₹2.68 (about $0.03). Those are Indian prices, and clicks in the US, UK, UAE, Australia or Singapore cost far more. Copy the method, not the numbers: count the right actions and check cost per action regularly.
 
-A better test than "is it cheap" is this simple sum. Here is a **hypothetical example**, not a client result. If a new patient is worth $400 to you in the first year and you convert one in four enquiries, you can afford up to $100 per enquiry before you lose money. Your numbers will differ, so work yours out first.
+A better test than "is it cheap" is this simple sum. Here is a **hypothetical example**, not a client result. If a new patient is worth $400 to you in the first year and you convert one in four enquiries, you can afford up to $100 per enquiry before you lose money. Your numbers will differ, so work yours out first. A law firm runs the same sum with case value in place of patient value, as in my guide to [Google Ads for lawyers and law firms](/blog/google-ads-for-law-firms).
 
 ![A booked appointment, not a click, is the number that matters.](clinic_dental_room)
 

@@ -165,6 +165,7 @@ add sections and FAQ for the bigger keyword, set `updated:`; never change the UR
 | /blog/facebook-ads-for-real-estate | facebook ads for real estate (1,194 words, below post length; biggest keyword of any thin post) | 880 | done 2026-12-13 |
 | /blog/facebook-ads-for-events | facebook ads for events (1,447 words, below guide length 1,800) | 590 | todo (checkup 2026-12-13) |
 | /blog/hire-facebook-ads-expert-india | re-angle to remote/offshore hiring so it stops competing with /blog/how-to-hire-a-facebook-ads-expert for "hire facebook ads expert"; 933 words, no FAQ; KP pending for "outsource facebook ads" | KP pending | todo (checkup 2026-12-13) |
+| /blog/google-ads-for-law-firms | google ads for lawyers + law firm google ads + attorney variants (GSC 28 d to 17 Dec: "google ads for lawyers" 108 impr pos 90, "google ads for law firms" 70 pos 85; 2,376 words) | 260 + 320 | done 2026-12-20 |
 
 Checkup 2026-12-13: also missing a FAQ section (add one in their refresh): how-to-hire-a-facebook-ads-expert,
 facebook-ads-vs-google-ads-for-local-business, facebook-ads-agency-not-delivering-results. Below length but
