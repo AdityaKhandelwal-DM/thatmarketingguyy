@@ -8,7 +8,7 @@ keyword: facebook ads for lawyers
 image: blog-facebook-ads-for-lawyers
 ---
 
-Nobody scrolls Facebook looking for a divorce lawyer. They are looking at photos, and then something in the feed reminds them that the will they meant to write three years ago is still unwritten. That is the honest starting point for Facebook ads for lawyers: you are not catching a search, you are reaching a person at a quiet moment and making the next step feel easy.
+Nobody scrolls Facebook looking for a divorce lawyer. They are looking at photos, and then something in the feed reminds them that the will they meant to write three years ago is still unwritten. That is the real starting point for Facebook ads for lawyers: you are not catching a search, you are reaching a person at a quiet moment and making the next step feel easy.
 
 That makes Meta a poor fit for some legal work and a decent one for other work. This guide covers which is which, how I would set up the campaign, how to screen enquiries so your intake team isn't buried, and how to stay inside the advertising rules that apply to you.
 
@@ -60,6 +60,8 @@ Name the situation in the first line and the next step in the second. "Planning 
 
 Keep claims factual. Leave out "best," "leading," and "guaranteed" unless your rules explicitly allow them and you can prove them. Whether you can use a client testimonial depends on where you practise, and some jurisdictions restrict or forbid them, so check before the creative is built, not after.
 
+Meta's own rules sit on top of your regulator's. Read its [Advertising Standards](https://transparency.meta.com/policies/ad-standards/) before launch, especially the [personal attributes policy](https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/): ads may not assert or imply things about the viewer such as a criminal record, health or vulnerable financial status. Meta's own examples show the difference: "Are you a convicted felon?" is not allowed, while "Services to clean up any previous offenses" is. Describe the service, not the person reading.
+
 Here are three examples you can adapt. They are written for this guide, not real firm ads.
 
 - **Estate planning:** "A will takes about an hour and prevents months of paperwork for your family. Book a 20-minute call and I'll tell you what you need." Button: Book now.
@@ -92,7 +94,7 @@ Be careful with client data here. Law firms handle sensitive information, and wh
 
 ### Step 6: Answer within the hour
 
-This is where I'd put the most effort. One of my own campaigns shows how much it matters. A nightlife venue was paying ₹2,264 per lead (about $27) because the form leads were never called back, and the ad was fine. I rebuilt it around conversations, so people messaged first and staff replied. A lead nobody answers costs you the same as a lead nobody wanted.
+This is where I'd put the most effort. One of my own campaigns shows how much it matters. A nightlife venue was paying ₹2,264 per lead (about $27), and the form leads were never being called back. I rebuilt it around conversations, so people messaged first and staff replied. A lead nobody answers costs you the same as a lead nobody wanted.
 
 For a law firm, the fix is a rule, not a tool: someone owns new enquiries every day, and the first reply goes out within an hour in office hours. For leads that arrive in the evening, send a short automatic message that says when they'll hear back, then keep that promise.
 
@@ -104,7 +106,7 @@ Start small, and judge on signed cases, not clicks. A matter may take weeks to r
 
 I can't show you a law-firm number, because I don't have one. What I can show is what happens when you tune a campaign to attract intent instead of volume.
 
-A hair transplant clinic of mine was selling high-ticket consultations and getting buried in unqualified enquiries. I moved it to conversation ads and tuned the creative for intent instead of volume. The cost per chat fell from ₹93 to ₹33 (about $1.11 to $0.39), on ₹92K of spend (about $1,100) and 12.5L reach. It is a different business, so treat it as a transferable lesson and not a law-firm benchmark. The principle carries over: ask for less from people who aren't ready, and the people who answer are worth more.
+A hair transplant clinic of mine was selling high-ticket consultations and getting buried in unqualified enquiries. I moved it to conversation ads and tuned the creative for intent instead of volume. The cost per chat fell from ₹93 to ₹33 (about $1.11 to $0.40), on ₹92K of spend (about $1,100), reaching about 1.25 million people. It is a different business, so treat it as a transferable lesson and not a law-firm benchmark. The principle carries over: ask for less from people who aren't ready, and the people who answer are worth more.
 
 Here is a hypothetical example of the same logic for a law firm. These are made-up numbers to show the maths.
 
@@ -117,7 +119,7 @@ Form A looks cheaper in Ads Manager and costs twice as much per real case. If on
 
 ## What a case should cost
 
-Nobody can answer this honestly without your numbers, and I would distrust anyone who does. Work backwards instead.
+Nobody can answer this without your numbers, and I would distrust anyone who does. Work backwards instead.
 
 1. Find what a retained client is worth to you in fees.
 2. Decide the share of that you're willing to spend to win one, say 10 to 20 percent.
@@ -159,11 +161,11 @@ Consumer-facing areas where the client benefits from education first: estate pla
 
 ### Can lawyers use client testimonials in Facebook ads?
 
-It depends on where you practise. Some jurisdictions restrict or ban testimonials, and others allow them with disclaimers, so read your bar association or regulator's current rules before building the ad. Meta also has its own [advertising standards](https://www.facebook.com/business/help), which apply on top.
+It depends on where you practise. Some jurisdictions restrict or ban testimonials, and others allow them with conditions such as disclaimers, so read your bar association or regulator's current rules before building the ad. Meta's [Advertising Standards](https://transparency.meta.com/policies/ad-standards/) apply on top of those rules.
 
 ### How much do Facebook ads cost for a law firm?
 
-There is no honest single number, because it depends on your market, practice area and how many enquiries qualify. Work back from what a retained client is worth, as in the section above, and test with a small budget.
+There is no single number, because it depends on your market, practice area and how many enquiries qualify. Work back from what a retained client is worth and how many qualified enquiries become clients, then test with a small budget.
 
 ## The short version
 
