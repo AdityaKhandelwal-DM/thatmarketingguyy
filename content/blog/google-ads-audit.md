@@ -80,7 +80,7 @@ The order matters. Tracking comes first because everything else is judged by it.
 
 **What I check:** Whether the campaign type gives you the reports you need. Automated campaign types can work, but some limit what you see.
 
-**From my accounts:** A nightlife venue's Smart campaign had 4 lakh impressions, 16,326 clicks and one conversion. Smart campaigns hide the search terms, so I moved it to a standard Search campaign with full control. That is a lesson I would rather you read than pay for.
+**From my accounts:** A nightlife venue's Smart campaign had 4 lakh impressions, 16,326 clicks and one conversion. Smart campaigns run on keyword themes rather than keywords, so I had little control over which searches we paid for. I moved it to a standard Search campaign with full control. That is a lesson I would rather you read than pay for.
 
 ### Check 8: Who sees the ads, and where?
 
@@ -140,7 +140,7 @@ You can do a rough version in an afternoon. This is the short path through the 1
 
 ![A quick Google Ads audit checklist: tracking, search terms, negatives, location, schedule and budget.](gaudit-quick-checklist)
 
-Start with tracking, then read your search terms report by cost, then location, then budget. If you find waste in any of the first three, fix it before you look at anything else. For the official explanation of the report, see the [Google Ads Help Centre](https://support.google.com/google-ads) and search for "search terms report".
+Start with tracking, then read your search terms report by cost, then location, then budget. If you find waste in any of the first three, fix it before you look at anything else. Google's own page [about the search terms report](https://support.google.com/google-ads/answer/2472708) explains what it shows, including why some low-volume searches are left out.
 
 ## If you see this, check this first
 
@@ -149,8 +149,6 @@ Start with tracking, then read your search terms report by cost, then location, 
 - **Lots of conversions, few customers:** check 1 and 2.
 - **Spend where you don't serve:** check 8.
 - **You can't see where the money went:** check 7 and 12.
-
-If the symptom is broader, [why Google Ads aren't working](/blog/why-are-my-google-ads-not-working) walks through diagnosis in the same spirit.
 
 ## What I would not do after an audit
 
