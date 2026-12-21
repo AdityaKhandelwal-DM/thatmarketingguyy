@@ -283,7 +283,7 @@ const cuts = [
   {
     what: "Nightlife venue: Google Smart campaign",
     signal: "₹12,758 / conv",
-    call: "4 lakh impressions, 16,326 clicks, one conversion. Smart campaigns hide the search terms; moved to a standard Search campaign with full control.",
+    call: "4 lakh impressions, 16,326 clicks, one conversion. Smart campaigns target keyword themes, not keywords, so there was little control over which searches got paid for; moved to a standard Search campaign with full control.",
   },
   {
     what: "D2C skincare: serum launch",

@@ -9,7 +9,7 @@
     { "name": "Search", "cells": ["Cuisine, meal and occasion searches", "Calls, bookings, orders"] },
     { "name": "Business Profile assets", "cells": ["Maps and \"near me\" searches", "Calls and directions"] },
     { "name": "Performance Max", "cells": ["Extra reach once tracking works", "Calls and directions only"] },
-    { "name": "Smart campaign", "cells": ["Hides the search terms", "Move to Search instead"] }
+    { "name": "Smart campaign", "cells": ["Little control over searches", "Move to Search instead"] }
   ],
   "takeaway": "Start with Search and your Business Profile. Add Performance Max later."
 }

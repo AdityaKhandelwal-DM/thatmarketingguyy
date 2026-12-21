@@ -50,7 +50,7 @@ Say your ads bring 40 enquiries a month and 8 book. That is 20%, so each patient
 - **Weeks 2 to 4:** run Search campaigns on a short list of treatment keywords, and build a negative keyword list from the actual search terms.
 - **Month 2 onward:** cut what doesn't produce enquiries, move budget to what does, and review the whole thing with you in writing.
 
-The negative list matters more than people think. On my results page I list an education campaign where ₹4.79L (about $5.7K) was spent for 157 conversions, because I used broad keywords with no negatives. I also list a Smart campaign that took 16,326 clicks for one conversion, because Smart campaigns hide the search terms. I now check search terms regularly on every account.
+The negative list matters more than people think. On my results page I list an education campaign where ₹4.79L (about $5.7K) was spent for 157 conversions, because I used broad keywords with no negatives. I also list a Smart campaign that took 16,326 clicks for one conversion, because Smart campaigns run on keyword themes and give you little control over which searches you pay for. I now check search terms regularly on every account.
 
 ## Google Business Profile for doctors
 

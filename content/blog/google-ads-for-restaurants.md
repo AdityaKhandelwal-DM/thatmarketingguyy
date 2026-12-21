@@ -50,7 +50,7 @@ Performance Max shows your ads across Search, Maps, YouTube and Display from one
 
 ### Smart campaigns: why I move restaurants off them
 
-Smart campaigns are the simple option Google suggests to new advertisers. For a venue they can be expensive. On my results page, a nightlife venue's Smart campaign got 4 lakh (400,000) impressions and 16,326 clicks for one conversion, at ₹12,758 (about $153) per conversion. Smart campaigns hide the search terms, so there was no way to see where the clicks came from. We moved it to a standard Search campaign with full control.
+Smart campaigns are the simple option Google suggests to new advertisers. For a venue they can be expensive. On my results page, a nightlife venue's Smart campaign got 4 lakh (400,000) impressions and 16,326 clicks for one conversion, at ₹12,758 (about $153) per conversion. Smart campaigns run on keyword themes instead of keywords, so there was little control over which searches the money went to. We moved it to a standard Search campaign with full control.
 
 ![Restaurant Google Ads campaign types compared: Search for cuisine and occasion searches, Business Profile assets for Maps, Performance Max once tracking works, and Smart campaigns avoided.](restaurants-campaign-types)
 
@@ -116,7 +116,7 @@ Three habits make the difference:
 
 ## Common mistakes with restaurant Google ads
 
-- **Letting a Smart campaign run unchecked.** As above: thousands of clicks, almost no bookings, and no search terms to learn from.
+- **Letting a Smart campaign run unchecked.** As above: thousands of clicks, almost no bookings, and little control over which searches you pay for.
 - **One campaign for every outlet.** You can't tell which location the calls came from, and the budget drifts to the cheapest clicks.
 - **Sending ads to the homepage or a PDF menu.** On a phone, a PDF menu is slow to open. Send people to a page with the menu, the booking button and the phone number.
 - **Running ads when nobody can answer.** Calls that ring out during prep time are paid for and lost.
