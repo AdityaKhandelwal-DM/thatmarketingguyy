@@ -1,0 +1,16 @@
+{
+  "type": "checklist",
+  "eyebrow": "A quick audit in an afternoon",
+  "title": "Six things to check yourself",
+  "highlight": "yourself",
+  "platforms": ["google-ads"],
+  "items": [
+    { "title": "Conversion actions", "detail": "Would you pay for each one?" },
+    { "title": "Search terms by cost", "detail": "Read the top 30 by hand." },
+    { "title": "Negative keywords", "detail": "A list should exist." },
+    { "title": "Location setting", "detail": "People in your area only." },
+    { "title": "Ad schedule", "detail": "Match hours you can answer." },
+    { "title": "Budget by campaign", "detail": "Follow the real enquiries." }
+  ],
+  "takeaway": "Fix the first leak you find before looking at anything else."
+}
