@@ -1,0 +1,16 @@
+{
+  "type": "map",
+  "eyebrow": "The Audit Order",
+  "title": "Measure, waste, structure, polish",
+  "highlight": "Measure",
+  "platforms": ["google-ads"],
+  "columns": ["Stage", "Signal it's wrong", "First move"],
+  "rows": [
+    { "name": "1. Measure", "cells": ["Conversions with no calls", "Fix what counts"] },
+    { "name": "2. Waste", "cells": ["Odd search terms", "Add negatives"] },
+    { "name": "3. Structure", "cells": ["Budget on weak campaigns", "Move budget"] },
+    { "name": "4. Reach", "cells": ["Spend outside your area", "Fix location and hours"] },
+    { "name": "5. Polish", "cells": ["Clicks, few enquiries", "Match ad and page"] }
+  ],
+  "takeaway": "Fix tracking before ads. A bad signal ruins every later check."
+}

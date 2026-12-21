@@ -1,0 +1,13 @@
+{
+  "type": "banner",
+  "eyebrow": "Google Ads audit",
+  "title": "Google Ads Audit: 12 Checks",
+  "highlight": "12 Checks",
+  "platforms": ["google-ads"],
+  "side": {
+    "kind": "stat",
+    "label": "Clicks to one conversion on a Smart campaign",
+    "value": "16,326",
+    "note": "A nightlife venue in India. The audit moved it to standard Search."
+  }
+}

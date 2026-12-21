@@ -107,7 +107,7 @@ Bringing one specific symptom makes the first call far more useful than a genera
 
 ### Is a Google Ads consultation free?
 
-Many are. Mine is a free first look at your account, and you leave with a short list of what looks wrong or right and what I'd do first. A longer written audit is a separate piece of work.
+Many are. Mine is a free first look at your account, and you leave with a short list of what looks wrong or right and what I'd do first. A longer written audit is a separate piece of work, and I list the 12 things I check in my [Google Ads audit guide](/blog/google-ads-audit).
 
 ### How long does a Google Ads consultation take?
 

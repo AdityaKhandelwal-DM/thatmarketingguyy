@@ -1,0 +1,19 @@
+{
+  "type": "compare",
+  "eyebrow": "What to expect from an audit",
+  "title": "A useful audit vs a sales tool",
+  "highlight": "sales tool",
+  "platforms": ["google-ads"],
+  "left": {
+    "name": "Weak audit",
+    "rows": [["Format", "Score out of 100"], ["Findings", "General advice"], ["Evidence", "None"], ["Ends with", "A quote"]],
+    "verdict": "You can't act on it"
+  },
+  "right": {
+    "name": "Useful audit",
+    "rows": [["Format", "Written, ranked list"], ["Findings", "Tied to your numbers"], ["Evidence", "Exports for each"], ["Ends with", "3-5 fixes, owners"]],
+    "verdict": "You can act on it",
+    "good": true
+  },
+  "takeaway": "If you can't fix the top problem from the report, it wasn't an audit."
+}
