@@ -64,7 +64,7 @@ I'd rather you hear this from me. On my [results page](/results) I list the camp
 
 An education client's Google call campaign spent ₹4.79L (about $5.7K) for 157 conversions, which is ₹3,043 (about $36) each. I'd used Max Clicks bidding on broad course keywords with no negative keyword list. It's the most expensive mistake in my portfolio, and the reason I now check search terms regularly.
 
-A nightlife venue's Google Smart campaign got 4 lakh impressions and 16,326 clicks for a single conversion. Smart campaigns hide the search terms, so I moved it to a standard Search campaign where I could see and control everything.
+A nightlife venue's Google Smart campaign got 4 lakh impressions and 16,326 clicks for a single conversion. Smart campaigns run on keyword themes instead of keywords, so there was little control over which searches it paid for. I moved it to a standard Search campaign where I could control everything.
 
 Those are red flags 5 and 6 above. A consultant who admits this, and shows what they changed, tells you how they'll act when your account has a bad month.
 
