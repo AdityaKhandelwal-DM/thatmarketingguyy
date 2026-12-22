@@ -81,6 +81,12 @@ site adds a quiet line under the post automatically.
    platform in a row. No more than two posts in the same cluster (e.g.
    "hiring", "cost", "not working", one industry, Meta case studies, Google case studies)
    in any 30 days.
+   Clusters count across both platforms: a Meta post and a Google post on
+   the same audience ("local business", one industry, home services) are
+   the same cluster. Before writing, list every post published in the last
+   30 days (frontmatter `date`) that shares the topic's audience or
+   industry, and paste that list with dates into the PR body under "Gate 6".
+   If there are already two, skip the row and take the next one.
 7. **Not a doorway page.** Never make near-copies that only swap a city,
    country, industry or year ("Google Ads consultant London / Paris /
    Sydney…"). One honest page covers all locations. An industry gets its own
