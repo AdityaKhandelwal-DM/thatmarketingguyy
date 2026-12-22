@@ -53,7 +53,7 @@ Check the location report after the first month. If calls cluster on one side of
 
 Use phrases a person types when they want someone to come: "plumber near me", "blocked drain [town]", "boiler repair [area]", "emergency electrician". Keep each ad group to one service.
 
-Then spend a few minutes on the search terms report every week for the first month. Add negatives for the searches you will never serve:
+Then spend a few minutes on the search terms report every week for the first month. Add negatives for the searches you will never serve (the [keyword match type generator](/free-digital-marketing-tools/keyword-match-type-generator) turns a list like this into negative keywords you can paste in):
 
 - jobs, careers, apprenticeship
 - how to, DIY, diagram, tutorial

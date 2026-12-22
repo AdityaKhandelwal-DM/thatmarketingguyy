@@ -26,8 +26,10 @@ For most local service businesses with urgent needs, Google is the better first 
 Here is the rule of thumb I use:
 
 - **Choose Google first:** clinics, dentists, plumbers, locksmiths, repair services, anything with clear buying intent. I walk through the [Google Ads setup for local businesses](/blog/google-ads-for-local-business) step by step.
-- **Choose Meta first:** restaurants, event venues, resorts, D2C products, gyms, anything people choose on impulse or on looks. My [Facebook ads playbook for restaurants](/blog/facebook-ads-for-restaurants) shows what that looks like. If you're not sure ads will pay off at all, I cover [when Facebook ads for business are worth it](/blog/are-facebook-ads-worth-it-for-small-business) separately.
+- **Choose Meta first:** restaurants, [event venues](/blog/facebook-ads-for-events), resorts, D2C products, gyms, anything people choose on impulse or on looks. My [Facebook ads playbook for restaurants](/blog/facebook-ads-for-restaurants) shows what that looks like. If you're not sure ads will pay off at all, I cover [when Facebook ads for business are worth it](/blog/are-facebook-ads-worth-it-for-small-business) separately.
 - **Use both:** once the first one pays back and you have budget left over.
+
+Some businesses split by service rather than by platform. A law firm's urgent, search-driven matters belong on Google, while family law, immigration and wills can work on Meta, which I set out in [how law firms can use Facebook ads](/blog/facebook-ads-for-lawyers).
 
 Across my accounts, I've run {{metaAccounts}} Meta accounts ({{metaSpend}}, {{metaLeads}} form leads) and {{googleAccounts}} Google accounts ({{googleSpend}}, {{googleConversions}} conversions such as calls, direction requests and form fills). I'm comfortable on both, so I'm not pushing you toward the one I like.
 

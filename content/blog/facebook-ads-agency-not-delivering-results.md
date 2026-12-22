@@ -21,7 +21,7 @@ So if you're two weeks in with a thin budget, an agency isn't necessarily failin
 ## 7 signs your Facebook ads agency is the problem
 
 1. **Reports lead with vanity numbers.** Reach, likes and clicks are shown, but cost per lead, cost per sale or ROAS is missing or buried.
-2. **Nobody can explain the objective.** I've seen a venue campaign optimised for sales when it needed leads. Cost per lead was ₹21,691 (about $260). Rebuilt as an instant-form campaign, it landed at ₹45 (about $0.54). That's [how I set up Facebook lead ads](/blog/facebook-lead-ads) for most service businesses.
+2. **Nobody can explain the objective.** I've seen a venue campaign optimised for sales when it needed leads. Cost per lead was ₹21,691 (about $260). Rebuilt as an instant-form campaign, it landed at ₹45 (about $0.54). That's [how I set up Facebook lead ads](/blog/facebook-lead-ads) for most service businesses. Venues that sell dates or tickets need a different plan, which I cover in [Facebook ads for events and venues](/blog/facebook-ads-for-events).
 3. **No testing.** The same two ads run for months. Creative gets tired, and results slide with it.
 4. **Leads go nowhere.** Nobody checks whether the leads are called back or are any good. On my results page, one lead campaign had form leads that were never being called back.
 5. **You can't reach the person doing the work.** You met a senior person in the pitch, and now it's a ticket system. Who actually does the work is one of the trade-offs in [Facebook ads agency vs freelancer costs](/blog/facebook-ads-agency-or-freelancer-cost).

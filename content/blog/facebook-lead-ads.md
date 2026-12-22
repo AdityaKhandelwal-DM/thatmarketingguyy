@@ -89,7 +89,7 @@ These are examples to adapt, not real client ads.
 
 Judge a lead campaign by cost per lead, then by how many of those leads you reached and how many bought. These are my own Indian campaigns, shown to illustrate what different set-ups produced. They are not what you will pay abroad.
 
-- **Career institute:** video-first lead ads with creative made per course. {{eduLeads}} leads at {{eduCpl}} (about {{eduCplUsd}}) each, on {{eduSpend}} (about {{eduSpendUsd}}) of spend.
+- **Career institute:** video-first lead ads with creative made per course. {{eduLeads}} leads at {{eduCpl}} (about {{eduCplUsd}}) each, on {{eduSpend}} (about {{eduSpendUsd}}) of spend. The form questions and follow-up for admissions are in [how I'd run Facebook ads for a school or college](/blog/facebook-ads-for-schools).
 - **Boutique retreat:** instant-form booking ads with tight location and interest layers. 142 leads at ₹25 (about $0.30) each, with a 3.61% click-through rate.
 - **Rooftop lounge:** instant-form reservation ads. 382 leads at ₹38 (about $0.45) each.
 - **Restaurant party bookings:** instant-form enquiries built per outlet. 301 leads at ₹77 (about $0.92) each.
@@ -121,7 +121,7 @@ They are worth it for service businesses that sell through a conversation and ca
 
 ### Should I use "more volume" or "higher intent" lead forms?
 
-Volume forms give more leads at a lower cost per lead but include more casual submissions. Higher-intent forms add a review step, so you get fewer, more serious people. Choose volume when each lead is cheap to follow up, and higher intent when each call costs you real time.
+Volume forms give more leads at a lower cost per lead but include more casual submissions. Higher-intent forms add a review step, so you get fewer, more serious people. Choose volume when each lead is cheap to follow up, and higher intent when each call costs you real time. A law firm's intake team is a clear case for higher intent; I show the screening questions I'd use in [Facebook ads for lawyers](/blog/facebook-ads-for-lawyers).
 
 ### How do I get Facebook leads into WhatsApp or my CRM?
 

@@ -10,7 +10,7 @@ image: blog-google-ads-for-local-business
 
 A local shop doesn't need a click, it needs someone to walk through the door, and Google Ads for local business works when you set it up around that. The goal is a phone call, a "get directions" tap or a store visit, not traffic to a website nobody reads on the way to your street.
 
-Three stores of one retailer taught me this the hard way. They were spending on ads and had no idea which store the ads were filling. This guide shows how I fixed that, so you can run it yourself for a shop, a salon, a showroom or a service counter, or judge whoever you hire. If your team goes out to the customer instead, read my guide to [Google Ads for plumbers, HVAC and home services](/blog/google-ads-for-plumbers).
+Three stores of one retailer taught me this the hard way. They were spending on ads and had no idea which store the ads were filling. This guide shows how I fixed that, so you can run it yourself for a shop, a salon, a showroom or a service counter, or judge whoever you hire. If your team goes out to the customer instead, read my guide to [Google Ads for plumbers, HVAC and home services](/blog/google-ads-for-plumbers), or, for bigger jobs with a longer decision, [Google Ads for contractors and roofers](/blog/google-ads-for-contractors).
 
 The proof comes from Indian campaigns, where clicks cost far less than in the US, UK, UAE, Australia or Singapore. Take the method, not the prices.
 

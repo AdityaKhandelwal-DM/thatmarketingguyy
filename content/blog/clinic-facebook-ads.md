@@ -64,7 +64,7 @@ One specific, easy next step, such as a new-patient check-up or a free consultat
 
 ## Working with a clinic from India
 
-You might be wondering how this works when I'm in India and your clinic is in Dubai, Manchester or Sydney. Day to day it runs over WhatsApp and email, with a written report on a fixed schedule. Time zones matter less than people expect, because ad accounts don't need a call every day, and we agree one or two call windows a week.
+You might be wondering how this works when I'm in India and your clinic is in Dubai, Manchester or Sydney. Day to day it runs over WhatsApp and email, with a written report on a fixed schedule. Time zones matter less than people expect, because ad accounts don't need a call every day, and we agree one or two call windows a week. I answer the other common worries, such as access and price, in [hiring a Facebook ads expert based in India](/blog/hire-facebook-ads-expert-india).
 
 Your ad account stays yours. I work through partner access on your Meta business portfolio (formerly Business Manager), so your ads, audiences and data stay in your account if we stop working together.
 

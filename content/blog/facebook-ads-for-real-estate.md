@@ -34,7 +34,7 @@ This is the order I'd build it in for an agent or a small agency running Faceboo
 
 **Step 6: Send every lead to a phone.** Connect the form to email, a sheet, your CRM or WhatsApp, submit a test lead from your own phone, and agree who calls back and how fast.
 
-**Step 7: Judge by viewings and valuations booked.** Give the test two to four weeks before deciding anything, then compare cost per viewing, not cost per lead.
+**Step 7: Judge by viewings and valuations booked.** Give the test two to four weeks before deciding anything, then compare cost per viewing, not cost per lead. The [lead generation calculator](/free-digital-marketing-tools/lead-generation-calculator) follows your spend from lead to qualified lead to sale, so you can see what each stage costs.
 
 ![Facebook ads for real estate in seven steps: one offer, Leads objective, Housing category, city or radius, video first, leads to a phone, judge by viewings.](fbre-setup-steps)
 
@@ -144,7 +144,7 @@ Enough to test one offer properly, then judge by viewings and valuations booked,
 
 ## How I'd run it for an overseas owner
 
-I work through partner access on your Meta business portfolio (formerly Business Manager), so the ad account, audiences and data stay yours. We'd agree one or two call windows a week that fit your time zone, and everything else runs on WhatsApp or email. You'd get a written report on a set schedule that shows spend, leads, how many were called, and what changes next.
+I work through partner access on your Meta business portfolio (formerly Business Manager), so the ad account, audiences and data stay yours. We'd agree one or two call windows a week that fit your time zone, and everything else runs on WhatsApp or email. You'd get a written report on a set schedule that shows spend, leads, how many were called, and what changes next. I explain how that works across time zones in [what to expect from a Facebook ads specialist in India](/blog/hire-facebook-ads-expert-india).
 
 Across {{accounts}} ad accounts I've managed {{spend}} (about {{spendUsd}}) of ad spend, and my results page also lists the campaigns that failed and what I did about them. Real estate is on the list of businesses I take on, so I'd start with a small test and judge it by viewings, not clicks.
 

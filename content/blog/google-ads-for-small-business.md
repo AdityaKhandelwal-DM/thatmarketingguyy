@@ -76,10 +76,10 @@ One caution I'd add: all three are online shops with a basket and a clear revenu
 
 ## How to apply this to your business
 
-1. **Start with Search on the terms that mean "I want to buy".** Leave broad reach for later.
+1. **Start with Search on the terms that mean "I want to buy".** Leave broad reach for later. A [match type generator](/free-digital-marketing-tools/keyword-match-type-generator) turns your list into phrase and exact match in one go.
 2. **Add a small brand campaign** on your own name and keep it in a separate report.
 3. **Write down your margin.** Break-even ROAS is 1 divided by your profit margin. A 40% margin breaks even at 2.5x (a hypothetical example).
-4. **Track the real action**: a purchase, a call, a booking, not a page view.
+4. **Track the real action**: a purchase, a call, a booking, not a page view. It's the first check in [my 12-point Google Ads audit](/blog/google-ads-audit), because every other number depends on it.
 5. **Report new versus returning customers** if your platform can.
 6. **Add Performance Max only once Search tracking is clean**, and check it monthly. If you're not sure it is, raise it in [your first Google Ads consultation](/blog/google-ads-consultation).
 

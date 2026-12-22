@@ -94,7 +94,7 @@ I don't report clicks as the headline. For a restaurant I track:
 - Takeaway or delivery orders placed through your own site
 - Cost for each of those
 
-On my [results page](/results), a restaurant's Google Business Profile ads got 3,857 actions at ₹2.68 (about $0.03) each, from ₹10K (about $120) of spend, with a 6.05% click-through rate. The outlets were already showing on Maps, but the phone wasn't ringing. The fix was search ads on general local keywords, run per outlet, judged on calls and direction requests.
+On my [results page](/results), a restaurant's Google Business Profile ads got 3,857 actions at ₹2.68 (about $0.03) each, from ₹10K (about $120) of spend, with a 6.05% click-through rate. The outlets were already showing on Maps, but the phone wasn't ringing. The fix was search ads on general local keywords, run per outlet, judged on calls and direction requests. To compare your own click-through rate, enter clicks and impressions in the [click-through rate calculator](/free-digital-marketing-tools/ctr-calculator).
 
 Those prices are Indian prices. In the US, UK, UAE, Australia or Singapore, clicks and calls cost far more, so please don't expect those numbers in your market. What carries over is the method. It's one of {{accounts}} ad accounts I've managed, across {{spend}} (about {{spendUsd}}) of spend, and the results page also lists the campaigns that failed.
 

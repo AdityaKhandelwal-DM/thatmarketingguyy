@@ -88,7 +88,7 @@ Judge the campaign on cost per booking or enquiry, not on reach. These are my ow
 - **Banquet and restaurant, chats:** creator content into conversation ads. ₹9.92 (about $0.12) per chat, 4.5L (450,000) reach, ₹14K (about $168).
 - **New café, local awareness:** reach ads held at a frequency of 1.0, so each person saw the ad once. CPM of ₹1.61 and 2.1L (210,000) reach on just ₹336 (about $4).
 
-The café is the odd one out, and I want to be honest about that: it is a reach campaign. It told the neighbourhood the place existed, but I'm not claiming it filled tables on its own. Treat reach as the cheap first step and reservations or chats as the proof.
+The café is the odd one out, and I want to be honest about that: it is a reach campaign. It told the neighbourhood the place existed, but I'm not claiming it filled tables on its own. Treat reach as the cheap first step and reservations or chats as the proof. If you plan a reach campaign of your own, the [CPM calculator](/free-digital-marketing-tools/cpm-calculator) shows how many impressions a budget buys at your market's CPM.
 
 For the wider picture on what ad spend usually buys, read my post on [how much Facebook ads cost](/blog/facebook-ads-cost). If you're unsure whether Facebook or Google should come first for a local venue, see [Facebook ads vs Google ads for a local business](/blog/facebook-ads-vs-google-ads-for-local-business).
 

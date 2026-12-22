@@ -58,7 +58,7 @@ Across my accounts, the pattern isn't the industry. It's three traits: people wa
 Two campaigns that show the range:
 
 - **Home textiles brand (online store):** spend was growing, but ROAS was sliding below break-even. More budget would only have lost money faster. I restructured the campaigns, split cities by tier so the bigger markets stopped eating the budget, and built lookalike audiences from the best buyers. It now runs at 4.26× ROAS on ₹2.6L (about $3,100) of spend. If you sell online, [calculate your return on ad spend](/free-digital-marketing-tools/roas-calculator) before deciding whether more budget would help.
-- **Boutique retreat:** a new property with no booking pipeline at all. Instant-form booking ads with tight location targeting brought 142 leads at ₹25 (about $0.30) each, on ₹3.5K (about $42) of spend.
+- **Boutique retreat:** a new property with no booking pipeline at all. Instant-form booking ads with tight location targeting brought 142 leads at ₹25 (about $0.30) each, on ₹3.5K (about $42) of spend. The full setup for a property like this is in my guide to [hotel and resort ads on Facebook](/blog/facebook-ads-for-hotels).
 
 And where it didn't work: a low-ticket webinar funnel returned 0.07× ROAS, and I killed it at ₹4.2K (about $50). The price point could not carry paid ads at all. If one sale earns you $20 and customers don't come back, Facebook ads rarely add up, however good the ads are.
 
@@ -74,7 +74,7 @@ This is the order I set up a new account in. Each step is there because skipping
 
 1. **Own the accounts.** A Facebook Page, your Instagram account, and a Meta business account (Business Manager) in your name, with you as admin. Anyone you hire gets added as a partner, never the owner.
 2. **Install tracking before the first ad.** The Meta Pixel on your website, plus the Conversions API if your site supports it, so Meta can see who enquired or bought. If enquiries come by phone or WhatsApp, decide how you'll count them now, not after the money is spent.
-3. **Pick one objective.** Leads for enquiries, Sales for an online shop, or a messaging goal if your customers prefer to chat on WhatsApp or Messenger.
+3. **Pick one objective.** Leads for enquiries, Sales for an online shop, or a messaging goal if your customers prefer to chat on WhatsApp or Messenger. For WhatsApp, a [click-to-chat link](/free-digital-marketing-tools/whatsapp-link-generator) on your website and Instagram bio lets people start the same chat in one tap.
 4. **One offer, one audience, three ads.** Make the offer specific ("a first consultation this week", not "quality care"). Photos and short videos shot on a phone at your business usually beat polished stock images.
 5. **Set a test budget and a stop rule.** Write it down before launch. A hypothetical example: "If cost per lead is still above $40 after $500 spent, we stop and change the offer."
 6. **Answer every enquiry the same day,** and note which ones became customers. That last number is the one that tells you whether ads are worth it.

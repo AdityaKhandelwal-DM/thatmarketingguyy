@@ -29,7 +29,7 @@ If you need enquiries within weeks, start with Google Ads. If you can wait and y
 
 Ads make sense first when:
 
-- You have a clear service people already search for, like a dentist, a [plumber or other home service](/blog/google-ads-for-plumbers), an [estate agent chasing seller valuations](/blog/google-ads-for-real-estate), or a [restaurant taking bookings](/blog/google-ads-for-restaurants).
+- You have a clear service people already search for, like a dentist, a [plumber or other home service](/blog/google-ads-for-plumbers), a [roofer or general contractor](/blog/google-ads-for-contractors), an [estate agent chasing seller valuations](/blog/google-ads-for-real-estate), or a [restaurant taking bookings](/blog/google-ads-for-restaurants).
 - You need leads soon, say to fill an [empty appointment book at a clinic](/blog/medical-practice-google-ads).
 - You want to test whether a service sells before investing in content.
 
