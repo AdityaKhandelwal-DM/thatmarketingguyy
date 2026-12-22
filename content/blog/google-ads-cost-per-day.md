@@ -23,7 +23,7 @@ On top of that, if you hire help, there's a management fee. I wrote about how th
 There's no price list, no setup fee and no minimum spend. You control three things, and the auction sets the rest:
 
 1. **Your budget.** You set an average daily budget and can change or pause it whenever you like.
-2. **How you pay.** On Search you usually pay per click. Video and Display campaigns can charge per view or per thousand impressions instead. Smart bidding that aims at a target cost per enquiry still charges you per click; it only changes how much it bids each time.
+2. **How you pay.** On Search you usually pay per click. Video and Display campaigns can charge per view or per thousand impressions instead; a [CPM calculator](/free-digital-marketing-tools/cpm-calculator) shows what a budget buys at a given cost per thousand. Smart bidding that aims at a target cost per enquiry still charges you per click; it only changes how much it bids each time.
 3. **Who sees the ad.** Your keywords, locations and hours decide which auctions you enter, and some auctions are far more crowded than others.
 
 What you pay for a click isn't simply your highest bid. Google weighs your bid against how relevant your ad and landing page are to the search, and you usually pay less than your maximum. That's why a tidy account with tight keywords can pay less per click than a competitor bidding more.
@@ -78,7 +78,7 @@ These come from Indian accounts, where clicks are far cheaper than in the US, UK
 
 The most expensive mistake in my portfolio was a Google call campaign for an education client. I spent ₹4.79L (about $5.7K) for 157 conversions, which is ₹3,043 (about $36) each. I'd used Max Clicks bidding on broad course keywords with no negative keyword list.
 
-The budget wasn't the problem. The setup was. A bigger budget would only have lost money faster. I publish this on my results page because you should see the failures, not just the wins. For the other side, these [Google Ads case studies from three small brands](/blog/google-ads-for-small-business) show what happens when the budget is matched to a setup that works.
+The budget wasn't the problem. The setup was. A bigger budget would only have lost money faster. If you suspect your own account has the same leak, the checks in [a Google Ads audit](/blog/google-ads-audit) show where to look before you add budget. I publish this on my results page because you should see the failures, not just the wins. For the other side, these [Google Ads case studies from three small brands](/blog/google-ads-for-small-business) show what happens when the budget is matched to a setup that works.
 
 ## Frequently asked questions
 

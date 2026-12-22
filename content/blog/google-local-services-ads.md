@@ -116,7 +116,7 @@ Ring the leads yourself, mark which became jobs, and dispute the ones that were 
 
 ## Running both: how I'd split the budget
 
-If Local Services Ads are open to you, I'd run both for a few months and let the numbers decide. Here is a hypothetical split for a plumber with **$1,500 a month** to spend. It's a worked example, not a client. (For the Search side of a trade like this, see my guide to [Google Ads for plumbers and home services](/blog/google-ads-for-plumbers).)
+If Local Services Ads are open to you, I'd run both for a few months and let the numbers decide. Here is a hypothetical split for a plumber with **$1,500 a month** to spend. It's a worked example, not a client. (For the Search side of a trade like this, see my guide to [Google Ads for plumbers and home services](/blog/google-ads-for-plumbers). For roofing and remodelling, where one job is worth far more, I compare the two formats in [Google Ads for roofers and contractors](/blog/google-ads-for-contractors).)
 
 - **$900 to Local Services Ads**, for the emergency jobs people book on trust.
 - **$600 to Search ads**, for the specific services LSA doesn't cover well, such as boiler installs or a full bathroom, where the ad can explain the offer.
@@ -125,7 +125,7 @@ Two rules keep you from wasting money.
 
 **You can't stop yourself showing in both places, so measure them apart.** Track calls from each source separately. Give Search its own tracked phone number or call conversion, and keep the Local Services lead log as its own list. Otherwise you can't tell which one brought the job.
 
-**Judge on cost per booked job, not cost per lead.** A $20 lead that books one time in six costs more than a $40 lead that books one in two. After 8 to 12 weeks, move money to whichever source has the lower cost per booked job.
+**Judge on cost per booked job, not cost per lead.** A $20 lead that books one time in six costs more than a $40 lead that books one in two. After 8 to 12 weeks, move money to whichever source has the lower cost per booked job. To see what your lead price and close rate mean per paying customer, the [lead generation calculator](/free-digital-marketing-tools/lead-generation-calculator) works it out from your spend, leads and booked jobs.
 
 For how I think about daily spend on Search, read [how much to spend on Google Ads per day](/blog/google-ads-cost-per-day).
 

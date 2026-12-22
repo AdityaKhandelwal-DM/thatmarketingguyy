@@ -74,7 +74,7 @@ Owners usually skip this step and go straight to changing the audience. That's l
 
 **What I check:** stacked interests ("yoga AND organic food AND 30 to 45 AND…"), tiny locations and overlapping ad sets competing for the same people. To see whether your CPM really has climbed, [work out cost per 1,000 impressions](/free-digital-marketing-tools/cpm-calculator) for this month and last.
 
-**From my accounts:** my best lead campaign, {{eduLeads}} leads at {{eduCpl}} (~{{eduCplUsd}}) each for a career institute, ran on broad targeting with strong video creative. The algorithm is better at finding your buyer than an interest stack is, as long as the creative tells it who the ad is for.
+**From my accounts:** my best lead campaign, {{eduLeads}} leads at {{eduCpl}} (~{{eduCplUsd}}) each for a career institute, ran on broad targeting with strong video creative. The algorithm is better at finding your buyer than an interest stack is, as long as the creative tells it who the ad is for. I break that campaign down in [Facebook ads for school and college admissions](/blog/facebook-ads-for-schools).
 
 ### 6. Results are being judged in the wrong window
 
@@ -98,7 +98,7 @@ Owners usually skip this step and go straight to changing the audience. That's l
 
 **What I check:** how long it takes for a lead to get a reply, who receives the notification, and how many leads were never contacted at all. Leads go cold by the hour. If you sell to other businesses, the filter belongs in the form itself, which I cover in [how to qualify B2B leads on Facebook](/blog/facebook-ads-for-b2b).
 
-**From my accounts:** a nightlife venue was paying ₹2,264 (~$27) per lead, which is poor, but the deeper problem was that nobody called the forms back. We moved to conversation ads so enquiries landed in the WhatsApp inbox where staff already replied. For a family entertainment centre, always-on WhatsApp ads now run at ₹18 (~$0.22) per conversation for the same reason.
+**From my accounts:** a nightlife venue was paying ₹2,264 (~$27) per lead, which is poor, but the deeper problem was that nobody called the forms back. We moved to conversation ads so enquiries landed in the WhatsApp inbox where staff already replied. For a family entertainment centre, always-on WhatsApp ads now run at ₹18 (~$0.22) per conversation for the same reason. The same inbox can take enquiries from your website and Instagram bio if you add a [WhatsApp click-to-chat link](/free-digital-marketing-tools/whatsapp-link-generator) there.
 
 ### 9. Losing campaigns are never switched off
 

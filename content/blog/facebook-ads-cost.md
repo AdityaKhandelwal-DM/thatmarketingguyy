@@ -33,7 +33,7 @@ Here are some Facebook and Instagram campaigns from it. Each is one campaign, no
 - **Farm stay:** 1,442 leads at ₹45 each (about $0.54).
 - **Wedding resort:** 562 leads at ₹138 each (about $1.64), on ₹78K of spend.
 
-Same platform, very different costs: a wedding enquiry is worth far more than a restaurant booking, and the price per lead reflects that.
+Same platform, very different costs: a wedding enquiry is worth far more than a restaurant booking, and the price per lead reflects that. The farm stay and wedding resort setups, and how I'd adapt them for a hotel, are in [Facebook ads for hotels and resorts](/blog/facebook-ads-for-hotels).
 
 ## How much do Facebook ads cost per 1,000 impressions?
 
@@ -49,7 +49,7 @@ Whatever you set. Your monthly cost is your daily budget times about 30, plus an
 
 Spend enough to collect results you can judge, and no more than you can afford to lose while testing.
 
-A simple way to think about it: decide what one lead or sale is worth to you, then ask how many you need to see before you trust the data. Meta's system needs a steady flow of results to settle, so very thin budgets take longer to teach you anything.
+A simple way to think about it: decide what one lead or sale is worth to you, then ask how many you need to see before you trust the data. If you sell online, put a month's spend and the revenue it brought into the [ROAS calculator](/free-digital-marketing-tools/roas-calculator) to see whether the ads paid for themselves. Meta's system needs a steady flow of results to settle, so very thin budgets take longer to teach you anything.
 
 Here is a hypothetical example, not a quote. If a lead in your market cost $10 and you wanted to see 30 of them in a month, you'd need around $300 of ad spend, or about $10 a day. If a lead cost $40, the same test would need about $1,200, or $40 a day.
 

@@ -36,7 +36,7 @@ The check is simple. After the campaign has collected results, I open the breakd
 Instagram suits businesses where the picture does a lot of the selling:
 
 - **Food and drink:** a dish, a drink or a room people want to be in.
-- **Hospitality:** venues, stays and event spaces that sell a feeling.
+- **Hospitality:** venues, stays and event spaces that sell a feeling. For a hotel or resort, my guide to [getting direct bookings with Facebook and Instagram ads](/blog/facebook-ads-for-hotels) covers the setup.
 - **Beauty and wellness:** before-and-after style results and the people who deliver them.
 - **D2C products:** clothes, skincare and anything people like to look at before they buy.
 - **Events:** a date, a line-up and a place, all of which show well in a short video. My guide to [selling tickets with Facebook and Instagram ads](/blog/facebook-ads-for-events) plans the budget around the date.
@@ -58,7 +58,7 @@ I've already covered the mechanics in [how much Facebook ads cost](/blog/faceboo
 Across {{accounts}} ad accounts I've managed, Meta campaigns account for {{metaSpend}} (about {{metaSpendUsd}}) of spend. Here are three single campaigns, all from my [results page](/results), that ran across Facebook and Instagram placements. I can't split them into Instagram-only numbers, so I won't pretend to:
 
 - **Rooftop lounge:** instant-form reservation ads brought 382 leads at ₹38 each (about $0.45), on ₹15K of spend (about $180). The lounge had been relying on walk-ins, and this replaced generic traffic pushes.
-- **Farm stay:** creator-led video lead ads brought 1,442 leads at ₹45 each (about $0.54). The 1.79% click-through rate and 3.4L (340,000) reach gave the system plenty to learn from.
+- **Farm stay:** creator-led video lead ads brought 1,442 leads at ₹45 each (about $0.54). The 1.79% click-through rate and 3.4L (340,000) reach gave the system plenty to learn from. To work out the same rate for your own ads, enter clicks and impressions in the [CTR calculator](/free-digital-marketing-tools/ctr-calculator).
 - **Banquet and restaurant:** creator content went into conversation ads at ₹9.92 per chat (about $0.12), reaching 4.5L (450,000) people on ₹14K of spend (about $168).
 
 ![Three Meta campaigns of mine, each with a different unit cost: ₹38 per lead, ₹45 per lead and ₹9.92 per chat.](ig-cost-real-campaigns)
@@ -95,7 +95,7 @@ Across my accounts, Meta campaigns have started {{conversations}} WhatsApp, Mess
 
 ## How to tell if Instagram ads are paying off
 
-Judge them on cost per lead, cost per booking or return on ad spend. Not followers, likes or reach.
+Judge them on cost per lead, cost per booking or [return on ad spend](/free-digital-marketing-tools/roas-calculator). Not followers, likes or reach.
 
 Followers and likes feel like progress, and they're the easiest numbers to inflate. They don't pay your rent. Here is the order I read a report in:
 

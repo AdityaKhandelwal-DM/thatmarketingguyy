@@ -69,7 +69,7 @@ On my [results page](/results) you can see what Google campaigns looked like in 
 
 The main downsides are cost, speed and control. You pay for clicks whether or not they become customers, and a badly set up campaign can burn money fast.
 
-I've done this myself. On my results page I list a Google call campaign for an education client where ₹4.79L was spent for 157 conversions, because I used Max Clicks bidding on broad keywords with no negative keyword list. I'd rather you hear that from me than discover it from someone else. It's the reason I now check search terms regularly.
+I've done this myself. On my results page I list a Google call campaign for an education client where ₹4.79L was spent for 157 conversions, because I used Max Clicks bidding on broad keywords with no negative keyword list. I'd rather you hear that from me than discover it from someone else. It's the reason I now check search terms regularly, and why search terms and negative keywords are checks 4 and 5 in [the Google Ads audit I run](/blog/google-ads-audit).
 
 Other downsides to know about:
 
@@ -112,7 +112,7 @@ A Google Ads certification shows someone passed Google's free exams. It doesn't 
 
 I'm based in India and work remotely with owners overseas. So far I've run Google Ads for a business in Ontario, Canada and for a film production company in the UK, both through a third party. I'm now taking on direct clients in the US, UK, UAE, Australia and Singapore.
 
-In practice, day-to-day runs over WhatsApp and email, you get a written report on a set schedule, and urgent changes are flagged straight away. The time gap matters less than people expect, because ad accounts don't need a call every day.
+In practice, day-to-day runs over WhatsApp and email, you get a written report on a set schedule, and urgent changes are flagged straight away. The time gap matters less than people expect, because ad accounts don't need a call every day. I cover reports, account access and the real catch of a lower fee in [what to expect from a remote ads specialist in India](/blog/hire-facebook-ads-expert-india).
 
 ## How I'd choose
 
