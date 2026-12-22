@@ -42,13 +42,13 @@ I think of a local campaign as a chain of five links: **area, offer, contact met
 
 ### A tight radius and a real local offer
 
-Draw the location around the area you would actually drive or walk to, plus a little. Not the whole county, and not "everyone in the country". Start with one town or a set of postcodes, and expand only once you can serve the leads you already get.
+Draw the location around the area you would actually drive or walk to, plus a little. Not the whole county, and not "everyone in the country". Start with one town or a set of postcodes, and expand only once you can serve the leads you already get. When you pick a city or region, Meta may tick "reach more people likely to respond to your ads" by default, which can show the ad beyond the area you chose. Untick it if you only serve that area ([Meta: how to choose locations for your ad](https://www.facebook.com/business/help/365561350785642)).
 
 A tight radius does two things. It stops you paying to reach people you will turn away. It also lets the ad speak about the place itself: the neighbourhood, the school run, the high street. That detail is what makes a stranger think "this is for me".
 
 The offer matters as much as the radius. "Best cleaning company" is not an offer. "Deep clean for a two-bedroom flat, booked this week, fixed price" is one. A good local offer has a clear service, a clear price or price range, a time limit that is true, and one obvious next step.
 
-If you don't have a first-time offer, make one. A low-risk starting point, such as a site visit, a free quote, a trial session or a first-visit price, is what turns a cold scroller into a lead. I explain how that works for clinics in [my post on Facebook ads for dentists and clinics](/blog/clinic-facebook-ads), where a skin clinic grew walk-ins by 78% at 5.0× ROAS over 90 days.
+If you don't have a first-time offer, make one. A low-risk starting point, such as a site visit, a free quote, a trial session or a first-visit price, is what turns a cold scroller into a lead. I explain how that works for clinics in [my post on Facebook ads for dentists and clinics](/blog/clinic-facebook-ads), where a skin clinic grew walk-ins by 78% at 5.0× ROAS over 90 days, on Meta lead ads plus its Google map listing.
 
 ### Lead forms or WhatsApp and Messenger chats?
 
@@ -130,7 +130,7 @@ If you'd like a deeper checklist for the hiring side, my guide to [how to hire a
 
 ## What I would not do first
 
-- **Boost a post.** It is built for likes and reach, not for booked jobs.
+- **Boost a post and call it a campaign.** A boost can aim for messages or leads now, but it has fewer targeting and form controls than Ads Manager, and an engagement goal buys likes, not booked jobs ([Meta: boosted posts vs ads](https://www.facebook.com/business/help/317083072148603)).
 - **Widen the radius to "get more leads".** It gets you more leads you can't serve.
 - **Run five offers at once.** You can't tell which one worked, and each gets too little budget.
 - **Judge it in three days.** The first days are for learning, not for verdicts.
