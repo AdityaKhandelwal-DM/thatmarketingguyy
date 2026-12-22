@@ -1,0 +1,13 @@
+{
+  "type": "banner",
+  "eyebrow": "Meta ads",
+  "title": "Facebook Ads for Local Services",
+  "highlight": "Local Services",
+  "platforms": ["meta"],
+  "side": {
+    "kind": "stat",
+    "value": "₹37",
+    "label": "per chat, showroom in two cities",
+    "note": "About $0.44. Brand-partner-led conversation ads, India"
+  }
+}
