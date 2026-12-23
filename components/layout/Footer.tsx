@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { CONTACT_EMAIL, mailtoUrl, whatsappUrl } from "@/lib/contact";
 import DesignRushBadge from "@/components/ui/DesignRushBadge";
@@ -8,9 +9,14 @@ export default function Footer() {
       <div className="w-full max-w-site mx-auto px-4 sm:px-6 lg:px-10">
         {/* Brand row on mobile — full width */}
         <div className="mb-8">
-          <div className="font-sans font-bold text-xl text-white mb-2">
-            thatmarketing<b className="text-primary">guy</b>
-          </div>
+          <Image
+            src="/logo-white.svg"
+            alt="That Marketing Guy | Aditya Khandelwal"
+            width={2028}
+            height={780}
+            unoptimized
+            className="h-[52px] w-auto mb-4"
+          />
           <p className="text-sm max-w-[300px] mb-2">
             Marketing, finally made clear. Performance marketing for SME owners. No agency required.
           </p>
