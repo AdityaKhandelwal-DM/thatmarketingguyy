@@ -20,7 +20,6 @@ export default function Footer() {
           <p className="text-sm max-w-[300px] mb-2">
             Marketing, finally made clear. Performance marketing for SME owners. No agency required.
           </p>
-          <p className="text-[13px] text-primary">Aditya Khandelwal</p>
           <a href={mailtoUrl("Enquiry from thatmarketingguyy.com")} className="text-[13px] text-white/80 hover:text-white transition-colors duration-[250ms] break-all">
             {CONTACT_EMAIL}
           </a>
