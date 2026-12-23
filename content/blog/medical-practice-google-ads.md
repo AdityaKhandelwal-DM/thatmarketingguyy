@@ -58,6 +58,8 @@ A Google Business Profile is the free listing that shows your clinic on Maps and
 
 One skin clinic client in Jaipur combined Meta lead ads with a Google Map Pack push and saw 78% more walk-ins and 5.0× ROAS over 90 days on ₹8L+ (about $9.6K) of spend. That was one Jaipur clinic using both channels, not a promise for your city. I break down [the Meta side of that clinic campaign](/blog/clinic-facebook-ads) separately.
 
+If you run a counselling or therapy practice, the privacy side needs extra care, which I cover in [Google Ads for therapists and counselors](/blog/google-ads-for-therapists).
+
 One caution: healthcare ads and listings have their own rules, and they differ by country and treatment. Check Google's current policy for your location before launching anything, and have your ads reviewed against it.
 
 ![A good report should show cost per enquiry, not just clicks.](work_charts)

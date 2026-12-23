@@ -1,0 +1,13 @@
+{
+  "type": "banner",
+  "eyebrow": "Guide",
+  "title": "Google Ads for Therapists",
+  "highlight": "Therapists",
+  "platforms": ["google-ads"],
+  "side": {
+    "kind": "stat",
+    "label": "ROAS on a physio clinic's YouTube campaign",
+    "value": "18.6×",
+    "note": "An Indian clinic campaign, optimised to conversions."
+  }
+}
