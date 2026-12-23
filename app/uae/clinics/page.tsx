@@ -185,9 +185,15 @@ export default function UaeClinicsLanding() {
       {/* ══ HEADER — logo only. No nav: nothing on this page competes with the CTA ══ */}
       <header className="border-b border-border">
         <div className="w-full max-w-site mx-auto px-4 sm:px-6 lg:px-10 h-[68px] flex items-center justify-between">
-          <span className="font-bold text-[18px] text-text-primary">
-            thatmarketing<b className="text-primary">guy</b>
-          </span>
+          <Image
+            src="/logo.svg"
+            alt="That Marketing Guy | Aditya Khandelwal"
+            width={2028}
+            height={780}
+            priority
+            unoptimized
+            className="h-[40px] sm:h-[46px] w-auto"
+          />
           <a
             href={BOOKING_URL}
             target="_blank"
