@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import { ImageResponse } from "next/og";
 
 /*
@@ -8,6 +10,9 @@ import { ImageResponse } from "next/og";
  */
 
 export const ogSize = { width: 1200, height: 630 };
+
+// The brand logo (public/logo.svg), inlined so the renderer needs no network.
+const logoSrc = `data:image/svg+xml;base64,${readFileSync(join(process.cwd(), "public/logo.svg")).toString("base64")}`;
 
 async function montserrat(weight: 600 | 700): Promise<ArrayBuffer | null> {
   try {
@@ -63,10 +68,8 @@ export async function serviceOgImage(opts: {
       >
         <div style={{ display: "flex", flex: 1, padding: "64px 72px 0", alignItems: "center" }}>
           <div style={{ display: "flex", flexDirection: "column", flex: 1, paddingRight: 40 }}>
-            <div style={{ display: "flex", alignItems: "center", fontSize: 22, fontWeight: 600, color: "#036D9A", letterSpacing: 2 }}>
-              <div style={{ width: 36, height: 3, background: "#036D9A", marginRight: 14 }} />
-              THATMARKETINGGUYY.COM
-            </div>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={logoSrc} width={182} height={70} alt="" style={{ marginBottom: 14 }} />
             <div style={{ fontSize: 68, fontWeight: 700, color: "#0F172A", lineHeight: 1.08, marginTop: 26 }}>
               {opts.headline}
             </div>
