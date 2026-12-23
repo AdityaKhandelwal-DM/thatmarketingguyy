@@ -110,9 +110,15 @@ export default async function HirePage({
 
       <header className="border-b border-border bg-white">
         <div className="max-w-site mx-auto px-4 sm:px-6 lg:px-10 h-[64px] flex items-center justify-between">
-          <span className="font-bold text-[18px] text-text-primary">
-            thatmarketing<span className="text-primary">guy</span>
-          </span>
+          <Image
+            src="/logo.svg"
+            alt="That Marketing Guy | Aditya Khandelwal"
+            width={2028}
+            height={780}
+            priority
+            unoptimized
+            className="h-[40px] sm:h-[46px] w-auto"
+          />
           <AuditButton
             id="header-audit"
             className="hidden sm:inline-flex font-semibold text-[14px] px-5 py-2.5 rounded-btn bg-primary text-white hover:bg-primary-dark transition-colors"
