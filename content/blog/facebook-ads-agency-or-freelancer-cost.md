@@ -79,7 +79,7 @@ With an agency, part of your fee pays for the team, office and sales process. Yo
 
 With a freelancer, more of the fee pays for the person who builds your campaigns. The catch is that one person can be busy or ill, so ask how they handle that. The same trade-off applies on Google, which I cover in [Google Ads specialist vs agency](/blog/google-ads-expert-vs-agency).
 
-An India-based freelancer like me usually costs a fraction of a US or UK freelancer for similar work. That's the draw. The catch is that you have to be comfortable with a time-zone gap, so I run the day-to-day over WhatsApp and email, and you get a written report on a fixed schedule. More on that in [hiring a Facebook ads specialist based in India](/blog/hire-facebook-ads-expert-india).
+An India-based freelancer like me usually costs a fraction of a US or UK freelancer for similar work. That's the draw. The catch is that you have to be comfortable with a time-zone gap, so I run the day-to-day over WhatsApp and email, and you get a written report on a fixed schedule. More on that in [hiring a Facebook ads specialist based in India](/blog/hire-facebook-ads-expert-india). If you run an online store, [Facebook ads for ecommerce brands](/blog/facebook-ads-for-ecommerce) compares agency, freelancer and in-house by revenue stage.
 
 ## How to choose a Facebook ads agency
 

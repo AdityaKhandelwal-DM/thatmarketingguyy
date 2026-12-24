@@ -1,0 +1,14 @@
+{
+  "type": "map",
+  "eyebrow": "Who runs your ads",
+  "title": "Agency, freelancer or in-house",
+  "highlight": "in-house",
+  "platforms": ["meta"],
+  "columns": ["Option", "Suits", "Watch out for"],
+  "rows": [
+    { "name": "Agency", "cells": ["Brands needing creative and strategy together", "A junior on your account"] },
+    { "name": "Freelancer", "cells": ["Growing stores, one steady owner", "Absence cover, thin creative"] },
+    { "name": "In-house", "cells": ["Ads as the main channel", "Hiring and one set of blind spots"] }
+  ],
+  "takeaway": "Rule of thumb, not a benchmark: match the option to who owns tracking, creative and weekly decisions."
+}
