@@ -1,0 +1,17 @@
+{
+  "type": "steps",
+  "eyebrow": "Set-up order",
+  "title": "Google Ads for ecommerce in seven moves",
+  "highlight": "seven moves",
+  "platforms": ["google-ads"],
+  "steps": [
+    { "title": "Break-even ROAS", "detail": "1 divided by your margin" },
+    { "title": "Fix the feed", "detail": "Titles, images, prices, stock" },
+    { "title": "Track real values", "detail": "Purchases with order value" },
+    { "title": "Brand and Search", "detail": "Separate campaigns" },
+    { "title": "Add Shopping", "detail": "Best-margin products first" },
+    { "title": "Test Performance Max", "detail": "After tracking holds" },
+    { "title": "Budget from margin", "detail": "Not from hope" }
+  ],
+  "takeaway": "Change one thing at a time, after a few weeks."
+}

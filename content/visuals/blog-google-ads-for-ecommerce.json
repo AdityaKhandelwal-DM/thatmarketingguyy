@@ -1,0 +1,13 @@
+{
+  "type": "banner",
+  "eyebrow": "Google Ads guide",
+  "title": "Google Ads for ecommerce stores",
+  "highlight": "ecommerce stores",
+  "platforms": ["google-ads"],
+  "side": {
+    "kind": "stat",
+    "label": "ROAS, textile D2C on Meta",
+    "value": "8.2×",
+    "note": "An Indian Meta campaign, not a Google store."
+  }
+}
