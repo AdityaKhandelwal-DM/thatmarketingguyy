@@ -189,8 +189,8 @@ export const getTool = (slug: string) => TOOLS.find((t) => t.slug === slug);
  * blog column gets. `label` is the anchor text of the credit link.
  */
 export const EMBEDS: Record<string, { label: string; height: number }> = {
-  "roas-calculator": { label: "ROAS calculator", height: 1000 },
-  "google-ads-budget-calculator": { label: "Google Ads budget calculator", height: 1100 },
+  "roas-calculator": { label: "ROAS calculator", height: 1080 },
+  "google-ads-budget-calculator": { label: "Google Ads budget calculator", height: 1170 },
 };
 
 export const SITE = "https://www.thatmarketingguyy.com";
