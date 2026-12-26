@@ -180,3 +180,18 @@ export const TOOLS: ToolMeta[] = [
 
 export const toolPath = (slug: string) => `${HUB.path}/${slug}`;
 export const getTool = (slug: string) => TOOLS.find((t) => t.slug === slug);
+
+/**
+ * Tools other sites can embed with an iframe (/embed/<slug>). Each embed is
+ * noindex with a canonical to the tool page, stays out of the sitemap, and
+ * carries a followed credit link back to the tool page. `height` is the
+ * iframe height in the copy-paste snippet, sized for the stacked layout a
+ * blog column gets. `label` is the anchor text of the credit link.
+ */
+export const EMBEDS: Record<string, { label: string; height: number }> = {
+  "roas-calculator": { label: "ROAS calculator", height: 1000 },
+  "google-ads-budget-calculator": { label: "Google Ads budget calculator", height: 1100 },
+};
+
+export const SITE = "https://www.thatmarketingguyy.com";
+export const embedPath = (slug: string) => `/embed/${slug}`;

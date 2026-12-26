@@ -22,6 +22,8 @@ import { OPEN_LEAD_FORM_EVENT, whatsappUrl } from "@/lib/contact";
  *
  * 2. Floating WhatsApp button, bottom-right on every page (except /uae
  *    landing pages, which already have their own sticky WhatsApp bar).
+ *
+ * Nothing at all on /embed/* (calculators iframed on other sites).
  */
 
 function interceptAllowed(path: string) {
@@ -76,6 +78,8 @@ export default function LeadPopup() {
       document.body.style.overflow = prev;
     };
   }, [open, close]);
+
+  if (pathname.startsWith("/embed/")) return null;
 
   return (
     <>
