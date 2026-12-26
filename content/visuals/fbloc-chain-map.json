@@ -1,0 +1,16 @@
+{
+  "type": "map",
+  "eyebrow": "The Local Ad Chain",
+  "title": "Five links that set your cost per customer",
+  "highlight": "cost per customer",
+  "platforms": ["meta"],
+  "columns": ["Link", "Signal it is weak", "First move"],
+  "rows": [
+    { "name": "Area", "cells": ["Leads from places you can't serve", "Shrink the radius"] },
+    { "name": "Offer", "cells": ["Clicks, but few enquiries", "One service, one clear price"] },
+    { "name": "Contact method", "cells": ["Form fills, no replies", "Try a WhatsApp or Messenger chat"] },
+    { "name": "Creative", "cells": ["Low click rate, stock look", "Use your own team and jobs"] },
+    { "name": "Follow-up", "cells": ["Leads, but few booked jobs", "Call back within the hour"] }
+  ],
+  "takeaway": "The weakest link sets the cost per customer."
+}

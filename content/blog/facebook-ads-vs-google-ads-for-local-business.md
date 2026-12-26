@@ -73,6 +73,8 @@ I'm based in India and work remotely with owners overseas. Day-to-day runs over 
 
 You own the ad account and I'm given access. If we part ways, your campaigns and conversion data stay with you.
 
+If you've decided Meta fits, my post on [Facebook ads for local business](/blog/facebook-ads-for-local-business) covers the setup, the follow-up and what a lead should cost.
+
 ## How I'd decide
 
 Ask three questions. Do people search for what I sell? Can I answer every enquiry quickly? Do I know what a customer is worth? If the first answer is yes, start with a [Google Ads expert](/google-ads-expert). If people need convincing first, start with a [Facebook ads expert](/facebook-ads-expert).
