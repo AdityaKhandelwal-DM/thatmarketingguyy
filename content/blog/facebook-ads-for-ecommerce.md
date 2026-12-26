@@ -16,7 +16,7 @@ My background here is D2C. Before most of my local-business work, I ran Meta cam
 
 Under roughly $10,000 a month in revenue, hire a freelancer or consultant, or run it yourself with a paid audit. Between roughly $10,000 and $200,000 a month, a freelancer or a small agency fits, depending on how much creative you need. Above that, or when ads are your main channel, an in-house buyer with outside help becomes worth it.
 
-Those revenue lines are my rule of thumb, not a published benchmark. The honest deciding factor is not size. It is who will own three things: the creative pipeline, the tracking and the weekly decisions.
+Those revenue lines are my rule of thumb, not a published benchmark. The real deciding factor is not size. It is who will own three things: the creative pipeline, the tracking and the weekly decisions.
 
 ## Agency, freelancer or in-house: how they compare
 
@@ -45,7 +45,7 @@ Most stores that go in-house still use an outside specialist for audits or a sec
 Whoever runs it, a healthy ecommerce account has the same parts. If you are checking someone's work, this is the list.
 
 - **Tracking first.** The Meta pixel and the Conversions API both send purchase events, with value, back to Meta. Place a test order and check that it appears. Without this, every number after it is guesswork.
-- **A catalogue.** Your products feed into Meta so you can show the right item to the right person, and so retargeting can show what someone actually viewed. Meta describes its catalogue-based formats, including Advantage+ shopping campaigns, in its [Business Help Centre](https://www.facebook.com/business/help). Formats and names change, so read the current page before you copy any settings.
+- **A catalogue.** Your products feed into Meta so ads can show each person the items most relevant to them, and so retargeting can show what someone viewed but didn't buy. Meta now calls these [ads showing product media](https://www.facebook.com/business/help/397103717129942) (previously Advantage+ catalog ads), and its [Advantage+ sales campaigns](https://www.facebook.com/business/help/1362234537597370), which replaced Advantage+ shopping campaigns, can use the catalogue across a whole sales campaign. Names change often, so read the current page before you copy any settings.
 - **Prospecting and retargeting kept apart.** Prospecting finds people who have never bought. Retargeting reaches people who visited, added to basket or bought before. Mixing the two makes the account look better than it is, because retargeting gets credit for people who were coming back anyway.
 - **A creative testing rhythm.** A small number of new ads each week, each testing one idea: a different hook, product shot, offer or customer quote. Not a new campaign every time something dips.
 - **First-party audiences.** Your customer list, your best buyers and your email subscribers, used to build lookalikes and to exclude people who already bought.
@@ -76,7 +76,7 @@ These are all real campaigns from [my results page](/results), run in India. The
 
 - **Textile exporter (Jaipur):** an export-led business with no direct-to-consumer channel. I built a full Meta funnel: cold prospecting, catalogue retargeting and continuous creative testing. The result was 8.2× ROAS, ₹98L (about $117,000) of revenue on ₹12L (about $14,400) of spend.
 - **Block-print D2C label:** a handblock brand that sold only through resellers. I used catalogue ads and lookalikes built from first-party purchase data. The result was 5.4× ROAS, ₹27L (about $32,000) of revenue on ₹5L (about $6,000) of spend.
-- **D2C home textiles:** spend was growing while ROAS was sliding under break-even. I restructured the campaigns, split cities by tier and built lookalikes from the top buyers. It now runs at 4.26× ROAS across 8 campaigns, with an 8.42% CTR on ₹2.6L (about $3,100) of spend.
+- **D2C home textiles:** spend was growing while ROAS was sliding under break-even. I restructured the campaigns, split cities by tier and built lookalikes from the top buyers. The result was 4.26× ROAS across 8 campaigns, with an 8.42% CTR on ₹2.6L (about $3,100) of spend.
 
 The pattern across the three is not a trick. Each one got tracking and the catalogue right, kept retargeting separate, and had one person making the weekly decisions. Those are the same three jobs you are choosing someone to own.
 
@@ -114,13 +114,13 @@ One above your break-even ROAS, which is 1 divided by your gross margin after co
 
 Enough to give the account purchases to learn from, which usually means a test budget you can afford to lose for a few weeks. Start small, check that purchases are tracked, and scale only what returns above break-even.
 
-### Should I hire a Facebook ads agency or run ads myself?
+### When should an online store stop running its own Facebook ads?
 
 Run them yourself while the account is small and you have time to learn. Hire help when ads are a meaningful share of revenue and your time is better spent on products, stock and customers.
 
 ### Do I need the Conversions API as well as the Meta pixel?
 
-It is worth setting up, because it sends purchases to Meta even when a browser blocks the pixel. Check what your store platform supports, then test with a real order.
+It is worth setting up. Meta says [Conversions API data](https://www.facebook.com/business/help/2041148702652965) is less affected than the pixel by ad blockers, browser loading errors and connectivity issues, and the two work best together. Check what your store platform supports, then test with a real order.
 
 ### Does it matter if I sell on Shopify or another platform?
 
