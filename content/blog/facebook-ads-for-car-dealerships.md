@@ -20,8 +20,8 @@ Yes, when each ad points at a specific car or offer and someone calls the lead t
 
 Three things change how I would build the campaign compared with a shop or a restaurant.
 
-- **Your stock changes daily.** A catalog of your vehicles can feed dynamic ads that show the cars someone viewed on your site. Meta has offered automotive inventory ads in some markets, and availability varies by country, so check what your account can use before you plan around it.
-- **Finance and price claims are regulated.** Many countries require ads to show certain terms, and an inaccurate monthly price can cause real trouble. Keep every claim accurate and let your compliance contact approve the wording.
+- **Your stock changes daily.** A catalog of your vehicles can feed dynamic ads that show the cars someone viewed on your site. Meta calls these [automotive inventory ads](https://www.facebook.com/business/help/1510143265745613): you upload a vehicle catalog (VIN, make, model, year, mileage, price, dealership address), run it as an Advantage+ catalog ad under the Sales objective, and Meta picks which car to show each person. They promote vehicles, not offers; finance, lease or cash-back offers belong in a separate catalog type Meta calls automotive model ads. Check what your account can use in Ads Manager before you plan around it.
+- **Finance and price claims are regulated.** Many countries require ads to show certain terms, and an inaccurate monthly price can cause real trouble. Keep every claim accurate and let your compliance contact approve the wording. Meta adds its own rule: an ad for car loans or long-term financing counts as credit, so it must run under the [Financial products and services special ad category](https://www.facebook.com/business/help/567423788405762) if you advertise in, or to people in, the US, Canada, the UK or much of Europe. That category restricts targeting: the age range is fixed at 18 to 65+, you cannot pick a gender, the location radius has a minimum and lookalike audiences are switched off. Keep finance offers in their own campaign so your vehicle and test-drive ads keep their normal targeting.
 - **The goal is a visit, not a click.** A lead is only worth something if it becomes a test drive. That means a same-day call and a booked slot, which is more like running a showroom than running a webshop.
 
 ![The path from a dealership ad to a test drive, with a hypothetical drop-off at each stage and the leak at the unanswered lead.](cars-lead-to-drive-flow)
@@ -44,7 +44,7 @@ Run separate ads for separate jobs:
 
 - **A featured vehicle:** one car, the real price, the real photos.
 - **A test-drive offer:** a weekend slot with a clear reason to come now.
-- **A trade-in or finance offer:** with every required term shown.
+- **A trade-in or finance offer:** with every required term shown, and a finance offer in its own special-ad-category campaign.
 - **A service or used-car event:** for the people who already own from you.
 
 "Visit our showroom" gives nobody a reason to act this week. "This SUV, 21,000 miles, test drive Saturday" does.
@@ -57,7 +57,7 @@ Real photos of the actual vehicle on your lot beat a manufacturer's studio image
 
 ### 5. Make the form ask for a time, not a life story
 
-If you use an instant form, ask for name, phone number, the model they are interested in and a preferred test-drive day. Keep it to four or five fields. A form that asks for a budget, a trade-in and a credit history will cut leads sharply, and you can ask those on the call. I cover the form side in [how to set up Facebook lead ads](/blog/facebook-lead-ads).
+If you use an instant form, ask for name, phone number, the model they are interested in and a preferred test-drive day. Keep it to four or five fields. Meta's own [suggested questions for a test-drive form](https://www.facebook.com/business/help/1607931762802448) are close to this: the model, when they plan to buy, and whether they would lease or buy. A form that asks for a budget, a trade-in and a credit history will cut leads sharply, and you can ask those on the call. I cover the form side in [how to set up Facebook lead ads](/blog/facebook-lead-ads).
 
 If you send people to a website instead, send them to the page for that car, not the homepage, with a phone number and a booking button visible without scrolling.
 
@@ -112,7 +112,7 @@ Yes, for inventory and test-drive offers when someone follows up the same day. T
 
 ### What are automotive inventory ads?
 
-They are catalog-based dynamic ads: you upload your vehicle inventory and Meta shows people the cars that match what they looked at. Availability varies by country and account, so check Meta's [Business Help Centre](https://www.facebook.com/business/help) for what your account can use today.
+They are catalog-based dynamic ads: you upload your vehicle inventory and Meta shows people the cars that match what they looked at. Availability varies by country and account, so see Meta's page [about automotive inventory ads](https://www.facebook.com/business/help/1510143265745613) for the setup and check what your account can use today.
 
 ### How should a dealership follow up Facebook leads?
 
