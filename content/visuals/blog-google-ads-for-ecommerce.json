@@ -3,11 +3,13 @@
   "eyebrow": "Google Ads guide",
   "title": "Google Ads for ecommerce stores",
   "highlight": "ecommerce stores",
-  "platforms": ["google-ads"],
+  "platforms": [
+    "google-ads"
+  ],
   "side": {
     "kind": "stat",
-    "label": "ROAS, textile D2C on Meta",
-    "value": "8.2×",
-    "note": "An Indian Meta campaign, not a Google store."
+    "label": "ROAS, block-print D2C on Meta",
+    "value": "5.4×",
+    "note": "₹27L revenue from ₹5L spend. A Meta campaign, not Google."
   }
 }
