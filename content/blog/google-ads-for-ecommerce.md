@@ -44,18 +44,20 @@ This is the first number I ask for on any store. Without it, "3x ROAS" is a scre
 
 ### Step 2: Fix the product feed in Merchant Center
 
-Connect your store to Google Merchant Center. On Shopify this is done through Google's own channel app, and other platforms have feed plugins. Then clean the data:
+Connect your store to Google Merchant Center. On Shopify this is done through Google's own Google & YouTube app, which syncs your products to Merchant Center; other platforms have feed plugins. Then clean the data:
 
 - **Titles:** put what shoppers type first (product type, brand, colour, size, material), not an internal code.
-- **Images:** a clear product shot on a plain background, no text over it.
+- **Images:** a clear shot that shows the product accurately, with no promotional text, watermarks or borders.
 - **Prices and stock:** must match your product page, or products get disapproved.
-- **Product types and categories:** filled in properly, so Google knows where each item belongs.
+- **Product type:** optional, but filling it in with your own categories ("Shirts > Linen") makes it easy to group products into campaigns later. Google assigns its own product category automatically.
 
-Google lists every field in its [Merchant Center help](https://support.google.com/merchants/). Read the product data specification there, because requirements change.
+Google lists every field in its [product data specification](https://support.google.com/merchants/answer/7052112). Check it when you set up, because requirements change.
+
+Once products are approved, they can also show in [free listings](https://support.google.com/merchants/answer/13889434) on Google at no cost. Free listings are usually on by default, so they are a useful early check that the feed works before you pay for a click.
 
 ### Step 3: Track purchases with their real value
 
-In Google Ads, set a purchase as your conversion action and send the actual order value, not a flat number. Without values, Performance Max and Shopping are guessing which products matter. Place a test order and check it appears. Check that refunds and test orders are not inflating the count.
+In Google Ads, set a purchase as your conversion action and send the [actual order value](https://support.google.com/google-ads/answer/6095947), not a flat number. On Shopify, the [Google & YouTube app can set up purchase tracking](https://support.google.com/google-ads/answer/13494537) for you. Without values, Performance Max and Shopping are guessing which products matter. Place a test order and check it appears. Check that refunds and test orders are not inflating the count.
 
 If tracking is wrong, stop here and fix it before spending more. Everything later depends on it.
 
@@ -73,9 +75,9 @@ Check the search terms weekly and add negatives. Shopping can match to searches 
 
 ### Step 6: Test Performance Max once the basics hold
 
-Performance Max uses your feed, images and text to show across Search, Shopping, YouTube, Display and Gmail from one campaign. It can find customers you wouldn't reach by keyword, but it gives you less visibility into where money went.
+Performance Max uses your feed, images and text to show across Search (including Shopping ads), YouTube, Display, Discover, Gmail and Maps from one campaign. It can find customers you wouldn't reach by keyword. Google now shows a [channel performance report](https://support.google.com/google-ads/answer/16260130) and a [search terms report](https://support.google.com/google-ads/answer/16327396) for it, but you still steer it less directly than a Search or Shopping campaign.
 
-I would switch it on only when purchase tracking is right, brand is separated and Shopping has produced enough sales to learn from. Give it a clear ROAS target based on step 1, and exclude brand terms where the account allows, so Performance Max doesn't take credit for customers who were already yours.
+I would switch it on only when purchase tracking is right, brand is separated and Shopping has produced enough sales to learn from. Give it a clear ROAS target based on step 1, and add your store name as a brand exclusion, so Performance Max doesn't take credit for customers who were already yours. Read its search terms and channel reports each week, the same way you read Shopping's.
 
 ### Step 7: Set a budget from margin, not hope
 
@@ -111,7 +113,7 @@ Here is what three UK brands reported themselves. These figures come from Google
 - **Lucy & Yak** (clothing): moving to Performance Max drove a 32% uplift in revenue. See the [Lucy & Yak story](https://business.google.com/uk/resources/success-stories/lucy-and-yak/).
 - **Bird & Blend Tea Co.**, the third brand in my breakdown, is covered in [Google Ads for small business: how 3 small brands grew](/blog/google-ads-for-small-business).
 
-Notice the gap inside Specscart's own numbers: 8.5x on brand, 3.8x on sales campaigns. A blended figure would have hidden that. All of them started with Search and moved to Performance Max later.
+Notice the gap inside Specscart's own numbers: 8.5x on brand, 3.8x on sales campaigns. A blended figure would have hidden that. Specscart and Lucy & Yak both ran Search first (Lucy & Yak alongside Shopping) and added Performance Max later; Bird & Blend paired Performance Max with more Search spend.
 
 From my own accounts (Meta, Indian campaigns, so costs differ in your market):
 
