@@ -71,7 +71,7 @@ H2/H3 in the searcher's wording.
 | 43 | done 2026-12-19 | Google | Google Ads for Contractors and Roofers: High-Ticket Jobs Without the Waste | google ads for contractors (170) + roofers (110) + landscaping (90) · guide | [brief](blog-briefs/google-ads-for-contractors.md) |
 | 50 | done 2026-12-20 | Meta | Facebook Ads for Lawyers and Law Firms: Getting Cases Without Breaking the Rules | facebook ads for lawyers (390) + law firms (320) · guide | [brief](blog-briefs/facebook-ads-for-lawyers.md) |
 | 51 | done 2026-12-21 | Google | Google Ads Audit: The 12 Things I Check First (and What You Should Get) | google ads audit (320) · post | [brief](blog-briefs/google-ads-audit.md) |
-| 19 | todo | Meta | Facebook Ads for Ecommerce Brands: Agency, Freelancer or In-House? | facebook ads for ecommerce (210) · post | [brief](blog-briefs/facebook-ads-for-ecommerce.md) |
+| 19 | done 2026-12-24 | Meta | Facebook Ads for Ecommerce Brands: Agency, Freelancer or In-House? | facebook ads for ecommerce (210) · post | [brief](blog-briefs/facebook-ads-for-ecommerce.md) |
 | 44 | todo | Google | Google Ads for Therapists and Counselors: Getting Clients, Within the Rules | google ads for therapists (210) · guide | [brief](blog-briefs/google-ads-for-therapists.md) |
 | 23 | todo | Meta | Facebook Ads Agency Near Me, or a Remote Specialist? How to Choose | facebook ads agency near me (720) · post | [brief](blog-briefs/facebook-ads-agency-near-me.md) |
 | 52 | todo | Google | Google Ads for Ecommerce and Shopify Stores: Shopping, Search and Performance Max | google ads for ecommerce (390) + shopify (390) · guide | [brief](blog-briefs/google-ads-for-ecommerce.md) |
