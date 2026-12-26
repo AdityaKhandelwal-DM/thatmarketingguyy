@@ -1,0 +1,13 @@
+{
+  "type": "banner",
+  "eyebrow": "Meta ads",
+  "title": "Facebook Ads for Car Dealerships",
+  "highlight": "Car Dealerships",
+  "platforms": ["meta"],
+  "side": {
+    "kind": "stat",
+    "value": "₹37",
+    "label": "per chat, about $0.44",
+    "note": "Tiles showroom, two cities, India: the closest showroom campaign I've run"
+  }
+}

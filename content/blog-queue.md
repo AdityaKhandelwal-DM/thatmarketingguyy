@@ -75,7 +75,7 @@ H2/H3 in the searcher's wording.
 | 44 | todo | Google | Google Ads for Therapists and Counselors: Getting Clients, Within the Rules | google ads for therapists (210) · guide | [brief](blog-briefs/google-ads-for-therapists.md) |
 | 23 | todo | Meta | Facebook Ads Agency Near Me, or a Remote Specialist? How to Choose | facebook ads agency near me (720) · post | [brief](blog-briefs/facebook-ads-agency-near-me.md) |
 | 52 | todo | Google | Google Ads for Ecommerce and Shopify Stores: Shopping, Search and Performance Max | google ads for ecommerce (390) + shopify (390) · guide | [brief](blog-briefs/google-ads-for-ecommerce.md) |
-| 53 | todo | Meta | Facebook Ads for Car Dealerships: Inventory, Test Drives and Leads That Show Up | facebook ads for car dealerships (260) · guide | [brief](blog-briefs/facebook-ads-for-car-dealerships.md) |
+| 53 | done 2026-12-26 | Meta | Facebook Ads for Car Dealerships: Inventory, Test Drives and Leads That Show Up | facebook ads for car dealerships (260) · guide | [brief](blog-briefs/facebook-ads-for-car-dealerships.md) |
 | 26 | todo | Google | Why Are My Google Ads Not Working? 9 Things I Check First | google ads not working (90) + Search Console cluster · post | [brief](blog-briefs/why-are-my-google-ads-not-working.md) |
 | 36 | todo | Meta | Facebook Ads for Contractors: Roofing, Remodeling and Painting Leads That Close | facebook ads for contractors (210) + roofers (90) · guide | [brief](blog-briefs/facebook-ads-for-contractors.md) |
 | 46 | todo | Google | Google Ads for Chiropractors: Get Found When Patients Search Nearby | google ads for chiropractors (170) · guide | [brief](blog-briefs/google-ads-for-chiropractors.md) |
