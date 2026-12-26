@@ -3,22 +3,28 @@ title: How to Hire a Google Ads Consultant: 7 Red Flags That Cost You Money
 metaTitle: "Google Ads Consultant: How to Hire One (7 Red Flags)"
 description: How to hire a Google Ads consultant: what they do, what they cost, 7 red flags to spot before you pay, and what your account and reports should look like.
 date: 2026-10-13
-updated: 2026-11-20
+updated: 2026-12-26
 keyword: google ads consultant
 image: blog-how-to-hire-a-google-ads-consultant
 ---
 
 If you're looking for a Google Ads consultant for a small business, you'll find plenty of confident profiles and very few ways to tell the good ones from the expensive ones. I'm Aditya, a solo Google Ads and Meta Ads consultant based in India, working remotely with owners overseas. I've managed {{accounts}} ad accounts and {{spend}} (~{{spendUsd}}) of spend, {{googleSpend}} (about {{googleSpendUsd}}) of it on Google.
 
-I've also made the mistakes a bad consultant makes, and I publish them. These are the seven red flags I'd check for if I were hiring.
+I've also made the mistakes a bad consultant makes, and I publish them. This post is about choosing who to hire: the seven red flags I'd check for, how to vet someone, the questions to ask, the pricing models and what the contract should say.
 
 ## What does a Google Ads consultant do?
 
-A Google Ads consultant reviews and runs your account: choosing the searches you pay for, writing ads, setting bids and budgets, making sure calls and forms are tracked, blocking wasted searches every week, and reporting cost per enquiry. Some only audit and advise; others manage the account month to month. Ask which one you're getting. Most hiring starts with a first call, so it helps to know [what a good Google Ads consultation should cover](/blog/google-ads-consultation) before you book one.
+A Google Ads consultant reviews and runs your account: choosing the searches you pay for, writing ads, setting bids and budgets, making sure calls and forms are tracked, blocking wasted searches every week, and reporting cost per enquiry. Some only audit and advise; others manage the account month to month. Ask which one you're getting. Most hiring starts with a first call; I've written up [what a Google Ads consultation covers](/blog/google-ads-consultation) separately, so this post sticks to the hiring decision.
 
 ## How much does a Google Ads consultant cost?
 
-Consultants usually charge for a one-off audit, a monthly retainer, or a percentage of ad spend. The right number depends on your spend and how much work the account needs. I explain the models in [what freelancers and agencies charge](/blog/facebook-ads-agency-or-freelancer-cost).
+It depends on the pricing model, so ask which one you're being quoted before you compare prices. There are three common ones:
+
+- **One-off audit fee.** You pay once for a written review and a list of fixes, then decide who makes them. Good when you want a second opinion before committing to anyone.
+- **Monthly retainer.** A fixed fee for running the account. Easy to budget, and the consultant has no reason to push your spend up. Check what the fee covers each week.
+- **Percentage of ad spend.** The fee grows with your budget. It can work for a growing account, but it rewards spending more, so pair it with a cost-per-lead target you both agree on.
+
+Whichever model you pick, the ad spend itself should be billed by Google to your own card, separate from the consultant's fee. I don't quote fees in a blog post because they depend on the account, but I explain each model with hypothetical examples in [what freelancers and agencies charge](/blog/facebook-ads-agency-or-freelancer-cost). For the weekly and monthly work a retainer should pay for, see [what Google Ads management includes](/blog/google-ads-management).
 
 ## The 7 red flags
 
@@ -29,6 +35,36 @@ Consultants usually charge for a one-off audit, a monthly retainer, or a percent
 5. **They run Smart campaigns or Max Clicks by default.** Both can be fine in the right hands. Both can also quietly burn your budget, as you'll see below.
 6. **Nobody checks search terms.** If your consultant never mentions the actual searches that triggered your ads, you're probably paying for irrelevant clicks.
 7. **They can't explain the plan in plain words.** If you can't repeat it back to a colleague, you can't judge it.
+
+## How to vet a Google Ads consultant before you hire
+
+A reliable consultant shows real numbers including failures, asks about your margins before your budget, leaves the account in your name, and explains everything in plain words. Here is how I'd test for those four things:
+
+1. **Read their results, then look for the cuts.** A page with only wins tells you nothing. Look for campaigns they stopped and the reason.
+2. **Give read-only access and ask what they'd fix first.** A good consultant can name two or three specific problems from your search terms and tracking. A vague answer ("we'd optimise everything") is a warning.
+3. **Ask for one account like yours.** Same kind of business, or the same goal (calls, bookings, online sales). Then ask what went wrong in it.
+4. **Check who does the work.** With an agency, the person on the sales call is often not the person in your account. Get a name.
+5. **Start with a short commitment.** A first month or a fixed audit shows you how they report and how fast they reply before you sign anything long.
+
+## What questions should I ask a Google Ads consultant before hiring?
+
+- **"Who will log into my account each week?"** You want a named person, not "the team".
+- **"What would you check first in my account?"** Listen for search terms and conversion tracking.
+- **"What will the report show?"** It should lead with cost per enquiry or sale, not clicks.
+- **"Show me a campaign that didn't work. What did you change?"** Everyone has one. Anyone who says they don't is hiding it.
+- **"How do I end the arrangement?"** The answer should be short and include you keeping the account.
+- **"What do you need from me?"** Fast replies on leads, access to the website, and what a customer is worth are fair asks.
+
+## What should a Google Ads consultant contract include?
+
+Keep it simple, but get these in writing:
+
+- **Account ownership.** The account is yours; the consultant has user or manager access that you can remove.
+- **Billing.** Google bills ad spend to your card. The fee is invoiced separately.
+- **Scope.** What's included: search terms reviews, new ads, landing page advice, call tracking. What costs extra.
+- **Reporting.** How often, what's in it, and who you can ask about it.
+- **Notice period.** A month is normal for small accounts. Be careful with long lock-ins before you've seen a single report.
+- **Handover.** When the work ends, access is removed and nothing in the account is deleted.
 
 ## Who should own my Google Ads account?
 
@@ -88,10 +124,8 @@ Yes. The account stays in your name and the consultant gets manager access, so l
 
 ## Before you hire anyone
 
-Ask three things. Who will log into my account each week? Who owns the account? What will the report show? Then ask to see what they've stopped.
+Ask three things. Who will log into my account each week? Who owns the account? What will the report show? Then ask to see what they've stopped, and get the ownership, billing and notice period in writing.
 
 If you want to [hire a Google Ads expert](/google-ads-expert) who works on your account personally, look through the [results](/results) first, including the cuts. Then [get in touch](/contact) with your business, your budget and what you've tried. I'll tell you honestly whether Google Ads makes sense yet.
 
 If you're still deciding between a specialist and a larger firm, read [Google Ads expert vs agency](/blog/google-ads-expert-vs-agency).
-
-If you're about to book a call, here's what a good [Google Ads consultation](/blog/google-ads-consultation) should cover.
