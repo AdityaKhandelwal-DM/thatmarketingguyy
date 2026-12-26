@@ -1,0 +1,19 @@
+{
+  "type": "compare",
+  "eyebrow": "Tracking setup",
+  "title": "Risky tracking or privacy-safe tracking",
+  "highlight": "privacy-safe tracking",
+  "platforms": ["google-ads"],
+  "left": {
+    "name": "Risky",
+    "rows": [["Conversion name", "Anxiety enquiry"], ["Thank-you page", "/thanks-depression"], ["Form answers", "Sent to ad platform"]],
+    "verdict": "Health details leave your hands"
+  },
+  "right": {
+    "name": "Privacy-safe",
+    "rows": [["Conversion name", "Enquiry submitted"], ["Thank-you page", "/thanks"], ["Form answers", "Stay with you"]],
+    "verdict": "Counts the enquiry, nothing more",
+    "good": true
+  },
+  "takeaway": "Check the privacy rules where you practise."
+}
