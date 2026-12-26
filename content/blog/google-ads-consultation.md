@@ -56,6 +56,24 @@ On my [results page](/results) I list a mistake I'd rather you hear from me. An 
 
 The account should belong to you, with the consultant added as a user. If an agency created it under their own manager account and won't hand it over, that's a problem. If you're unsure, ask who the owner is before the call ends. It's one of the questions in my comparison of [a Google Ads expert and an agency](/blog/google-ads-expert-vs-agency).
 
+## What a good consultation report looks like
+
+A consultation should leave something in writing, even if it's one page. If you only have your own notes from the call, ask for a summary. A useful one has three parts:
+
+- **Account findings.** What the consultant actually saw: which search terms are wasting money, what is being counted as a conversion, where the ads are showing, and who owns the account. Each finding should point to something in your account, not a general tip.
+- **Priority fixes.** Three to five changes, in order, with the reason for each. The first is usually tracking or search terms, because every other decision depends on them. A list of twenty equal-weight "opportunities" is a sign nobody chose.
+- **The first 30 days.** What happens in week one, what gets checked after two weeks, and the budget for the month. It should also say what result would count as working, such as a cost per enquiry you can afford, so you can judge it later.
+
+If the report is mostly charts of clicks and impressions, it doesn't tell you what to do. Ask what the consultant would change first, and why.
+
+## Free vs paid consultation: what you get
+
+A free consultation is usually a first look: a call, a quick read of the search terms and tracking, and a short list of what stands out. It answers "is anything obviously wrong, and is this person worth talking to again?"
+
+A paid consultation buys time. The consultant goes through the account before the call, and you get the written findings, priority fixes and 30-day plan above in more detail. It suits owners who want to fix things themselves, or who want a second opinion before handing the account to anyone.
+
+Either way, the test is the same: after the call, could you act on what you were told without paying for anything else? If yes, the consultation did its job.
+
 ## What happens after a Google Ads consultation?
 
 You should leave with a short written summary: the top problems found, what to fix first, and a suggested budget for the first 30 days. From there, there are usually three ways forward:
@@ -118,6 +136,10 @@ Read-only access is enough for a first look, and you should never hand over owne
 ### What questions should I ask in a Google Ads consultation?
 
 Ask what they'd check first in your account, who will actually work on it, who will own the account, and what the report will show each week. Then ask for one campaign of theirs that didn't work and what they changed.
+
+### Is a Google Ads consultation worth it if my account is new?
+
+Yes, and it's often the cheapest time to have one. A new account has no history to fix, so the call can focus on setting up conversion tracking correctly, choosing a small set of keywords and a location setting that match where you work, and a starting budget. Getting those right before you spend saves the money you'd otherwise lose learning them.
 
 ### What's the difference between a Google Ads consultation and an audit?
 
