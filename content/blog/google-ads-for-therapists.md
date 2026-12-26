@@ -16,7 +16,7 @@ This guide is for a therapist, counsellor or small group practice in the US, UK,
 
 ## Can therapists advertise on Google Ads?
 
-Yes, in most cases, but healthcare is a restricted area and the rules differ by country and by service. Google limits personalised advertising for health topics, and some treatments need certification before ads can run. Read Google's current [Advertising Policies Help](https://support.google.com/adspolicy) for your country before you build anything, and check that each ad matches it.
+Yes, in most cases, but healthcare is a restricted area and the rules differ by country and by service. Google's [Health in personalized advertising](https://support.google.com/adspolicy/answer/16701855) policy names counselling for depression, anxiety and addiction as a sensitive category, so you can't use your own remarketing lists or upload client lists for these services. Recovery-oriented drug and alcohol [addiction services](https://support.google.com/adspolicy/answer/15598649) need Google's approval before ads can run, and only in some countries. Read Google's [Healthcare and medicines policy](https://support.google.com/adspolicy/answer/176031) for your country before you build anything, and check that each ad matches it.
 
 I keep policy points general on purpose, because they change. If an ad is disapproved, I fix the wording instead of arguing the decision.
 
@@ -24,7 +24,7 @@ I keep policy points general on purpose, because they change. If an ad is disapp
 
 A therapy practice is not a dental clinic with a nicer waiting room. Three differences change how I would build the account.
 
-- **A sensitive category with its own ad rules.** Google restricts how health-related audiences can be targeted, and some services, addiction treatment in certain countries for one, need certification. That means search keywords carry most of the work. You reach people because of what they type, not because of an audience profile built from their health.
+- **A sensitive category with its own ad rules.** Google restricts how health-related audiences can be targeted, and drug and alcohol addiction services need Google's approval and are allowed only in some countries. That means search keywords carry most of the work. You reach people because of what they type, not because of an audience profile built from their health.
 - **Privacy shapes the tracking.** An enquiry can say a great deal about a person. Conversion tracking should record that an enquiry happened, and nothing about what the person was seeking help for. The name of a conversion, the address of a thank-you page and any data passed to an ad platform should all be free of health details.
 - **The search is specific, and wording decides who clicks.** "Couples counselling [city]", "online therapy", "trauma therapist near me" and "affordable therapy" each attract a different person. Whether you take insurance or are cash-pay changes who clicks and who is disappointed.
 
@@ -121,7 +121,7 @@ The physio campaign is the closest I have to a health practice, and it is a vide
 
 Judge your own account in this order. Give it three to four weeks of data before changing much. Look first at whether enquiries are arriving and are what you expected. Then look at cost per enquiry, and only later at cost per client. In a therapy practice the gap between an enquiry and a first session is where most of the money disappears, as in the example below.
 
-![A hypothetical therapy enquiry path from 40 enquiries to 8 new clients, with the biggest drop between enquiries and answered calls.](gadst-enquiry-flow)
+![A hypothetical therapy enquiry path from 40 enquiries to 8 new clients, with 12 enquiries going cold because nobody replied within a day.](gadst-enquiry-flow)
 
 For the same reason, I'd rather see a practice answer 28 of 40 enquiries within a day than add budget. Fix the reply speed before you raise spend.
 

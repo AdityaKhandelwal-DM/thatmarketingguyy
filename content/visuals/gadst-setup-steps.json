@@ -11,7 +11,7 @@
     { "title": "Calm, plain ads", "detail": "Describe the service, not the reader." },
     { "title": "Short form or number", "detail": "No box asking what is wrong." },
     { "title": "Privacy-safe tracking", "detail": "Count the enquiry, not the reason." },
-    { "title": "Budget from client value", "detail": "Value x booking rate sets the ceiling." }
+    { "title": "Budget from client value", "detail": "Value × booking rate sets the ceiling." }
   ],
   "takeaway": "Start with one service in one area."
 }
