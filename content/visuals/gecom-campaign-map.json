@@ -1,0 +1,15 @@
+{
+  "type": "map",
+  "eyebrow": "Campaign roles",
+  "title": "Which campaign does which job",
+  "highlight": "which job",
+  "platforms": ["google-ads"],
+  "columns": ["Campaign", "What it catches", "Judge it by"],
+  "rows": [
+    { "name": "Brand Search", "cells": ["People typing your store name", "Own ROAS, kept separate"] },
+    { "name": "Product Search", "cells": ["Buying searches for what you sell", "ROAS against break-even"] },
+    { "name": "Shopping", "cells": ["Shoppers comparing products and prices", "Feed quality, then ROAS"] },
+    { "name": "Performance Max", "cells": ["Extra reach across Google", "Added sales, brand excluded"] }
+  ],
+  "takeaway": "Blend brand into the rest and the account looks better than it is."
+}
