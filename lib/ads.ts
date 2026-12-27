@@ -1,42 +1,35 @@
 /*
- * Google Ads conversion tracking for the paid landing pages (/uae/*).
+ * Google Tag Manager + Google Ads conversion signals.
  *
- * Nothing loads until the IDs exist. When Aditya's own Google Ads account is
- * set up, add these in Vercel → Settings → Environment Variables:
- *   NEXT_PUBLIC_GADS_ID           e.g. AW-123456789   (Google tag ID)
- *   NEXT_PUBLIC_GADS_LEAD_LABEL   label of the "Lead – Form submit" action (Primary)
- *   NEXT_PUBLIC_GADS_WA_LABEL     label of the "Lead – WhatsApp click" action (Secondary)
- * then redeploy. Until then every call below is a no-op.
+ * GTM container GTM-K65FWLMV loads on every page. The site only pushes events
+ * to the dataLayer; the Google Ads tags inside GTM listen for them:
+ *   lead_submit     → "Lead – Form submit"   (Primary; carries user_data for enhanced conversions)
+ *   whatsapp_click  → "Lead – WhatsApp click" (Secondary)
+ * Google Ads account 589-465-0900, conversion ID AW-18651605392.
  */
 
-export const GADS_ID = process.env.NEXT_PUBLIC_GADS_ID || "";
-const LEAD_LABEL = process.env.NEXT_PUBLIC_GADS_LEAD_LABEL || "";
-const WA_LABEL = process.env.NEXT_PUBLIC_GADS_WA_LABEL || "";
+export const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID || "GTM-K65FWLMV";
 
-type Gtag = (...args: unknown[]) => void;
+type DataLayerWindow = Window & { dataLayer?: Record<string, unknown>[] };
 
-function gtag(): Gtag | null {
-  if (typeof window === "undefined") return null;
-  const g = (window as unknown as { gtag?: Gtag }).gtag;
-  return GADS_ID && typeof g === "function" ? g : null;
+function push(data: Record<string, unknown>) {
+  if (typeof window === "undefined") return;
+  const w = window as DataLayerWindow;
+  w.dataLayer = w.dataLayer || [];
+  w.dataLayer.push(data);
 }
 
 /** Primary conversion: the audit form was submitted. Sends enhanced-conversion data. */
 export function trackLead(user: { email?: string; phone?: string }) {
-  const g = gtag();
-  if (!g || !LEAD_LABEL) return;
   const user_data: Record<string, string> = {};
   if (user.email) user_data.email = user.email.trim().toLowerCase();
   if (user.phone) user_data.phone_number = user.phone.replace(/[^\d+]/g, "");
-  if (Object.keys(user_data).length) g("set", "user_data", user_data);
-  g("event", "conversion", { send_to: `${GADS_ID}/${LEAD_LABEL}` });
+  push({ event: "lead_submit", user_data });
 }
 
 /** Secondary conversion: a WhatsApp button was clicked. */
 export function trackWhatsAppClick() {
-  const g = gtag();
-  if (!g || !WA_LABEL) return;
-  g("event", "conversion", { send_to: `${GADS_ID}/${WA_LABEL}` });
+  push({ event: "whatsapp_click" });
 }
 
 const GCLID_KEY = "tmg_gclid";

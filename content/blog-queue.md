@@ -71,7 +71,7 @@ H2/H3 in the searcher's wording.
 | 43 | done 2026-12-19 | Google | Google Ads for Contractors and Roofers: High-Ticket Jobs Without the Waste | google ads for contractors (170) + roofers (110) + landscaping (90) · guide | [brief](blog-briefs/google-ads-for-contractors.md) |
 | 50 | done 2026-12-20 | Meta | Facebook Ads for Lawyers and Law Firms: Getting Cases Without Breaking the Rules | facebook ads for lawyers (390) + law firms (320) · guide | [brief](blog-briefs/facebook-ads-for-lawyers.md) |
 | 51 | done 2026-12-21 | Google | Google Ads Audit: The 12 Things I Check First (and What You Should Get) | google ads audit (320) · post | [brief](blog-briefs/google-ads-audit.md) |
-| 19 | todo | Meta | Facebook Ads for Ecommerce Brands: Agency, Freelancer or In-House? | facebook ads for ecommerce (210) · post | [brief](blog-briefs/facebook-ads-for-ecommerce.md) |
+| 19 | done 2026-12-27 | Meta | Facebook Ads for Ecommerce Brands: Agency, Freelancer or In-House? | facebook ads for ecommerce (210) · post | [brief](blog-briefs/facebook-ads-for-ecommerce.md) |
 | 44 | done 2026-12-23 | Google | Google Ads for Therapists and Counselors: Getting Clients, Within the Rules | google ads for therapists (210) · guide | [brief](blog-briefs/google-ads-for-therapists.md) |
 | 23 | todo | Meta | Facebook Ads Agency Near Me, or a Remote Specialist? How to Choose | facebook ads agency near me (720) · post | [brief](blog-briefs/facebook-ads-agency-near-me.md) |
 | 52 | todo | Google | Google Ads for Ecommerce and Shopify Stores: Shopping, Search and Performance Max | google ads for ecommerce (390) + shopify (390) · guide | [brief](blog-briefs/google-ads-for-ecommerce.md) |
@@ -162,6 +162,8 @@ add sections and FAQ for the bigger keyword, set `updated:`; never change the UR
 | /blog/google-ads-vs-seo | google ads and seo + google ads vs seo (976 words, no FAQ: add "Can Google Ads and SEO work together?" H2 + FAQ) | 390 + 170 | todo (checkup 2026-12-13) |
 | /blog/google-ads-for-restaurants | google ads for restaurants + restaurant google ads + adwords for restaurants (1,304 words; GSC 63 impressions at position 71, 29 Nov) | 90 + GSC | done 2026-12-20 (PR, guide 2,371 words; GSC 89 impr at 72.6, 28 d to 17 Dec) |
 | /blog/facebook-ads-for-real-estate | facebook ads for real estate (1,194 words, below post length; biggest keyword of any thin post) | 880 | done 2026-12-13 |
+| /blog/facebook-ads-cost | 2027 update: "2027" in title and description, current figures, clearer "how much do Facebook ads cost" answer first (GSC 26 Dec: 1 impression in 3 months) | 1,900 + 4,400 | todo (not before 2027-01-01) |
+| /blog/google-ads-cost-per-day | 2027 update: "2027" in title and description + the "average cost per click" H2 above (GSC 26 Dec: position 32.9 -> 46.4) | 5,400 | todo (not before 2027-01-01) |
 | /blog/facebook-ads-for-events | facebook ads for events (1,447 words, below guide length 1,800) | 590 | todo (checkup 2026-12-13) |
 | /blog/hire-facebook-ads-expert-india | re-angle to remote/offshore hiring so it stops competing with /blog/how-to-hire-a-facebook-ads-expert for "hire facebook ads expert"; 933 words, no FAQ; KP pending for "outsource facebook ads" | KP pending | todo (checkup 2026-12-13) |
 | /blog/google-ads-for-law-firms | google ads for lawyers + law firm google ads + attorney variants (GSC 28 d to 17 Dec: "google ads for lawyers" 108 impr pos 90, "google ads for law firms" 70 pos 85; 2,376 words) | 260 + 320 | done 2026-12-20 |

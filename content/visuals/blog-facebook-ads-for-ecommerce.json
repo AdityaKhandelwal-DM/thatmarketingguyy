@@ -1,0 +1,13 @@
+{
+  "type": "banner",
+  "eyebrow": "Meta ads",
+  "title": "Facebook Ads for Ecommerce Brands",
+  "highlight": "Ecommerce",
+  "platforms": ["meta"],
+  "side": {
+    "kind": "stat",
+    "value": "8.2×",
+    "label": "ROAS, textile D2C brand",
+    "note": "₹98L revenue on ₹12L spend, India"
+  }
+}

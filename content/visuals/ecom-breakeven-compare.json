@@ -1,0 +1,10 @@
+{
+  "type": "compare",
+  "eyebrow": "Hypothetical example",
+  "title": "Same 3× ROAS, different result",
+  "highlight": "different result",
+  "platforms": ["meta"],
+  "left": { "name": "Store A: 50% margin", "rows": [["Break-even ROAS", "2×"], ["Reported ROAS", "3×"], ["Per $1 of ads", "Profit"]], "verdict": "Healthy", "good": true },
+  "right": { "name": "Store B: 30% margin", "rows": [["Break-even ROAS", "3.3×"], ["Reported ROAS", "3×"], ["Per $1 of ads", "Loss"]], "verdict": "Loses money on every order" },
+  "takeaway": "Made-up numbers to show the maths. Break-even ROAS = 1 ÷ margin."
+}

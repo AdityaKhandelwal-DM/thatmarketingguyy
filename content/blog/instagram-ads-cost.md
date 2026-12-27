@@ -4,6 +4,7 @@ metaTitle: "Instagram Ads Cost: What You Pay and Is It Worth It?"
 description: How much Instagram ads cost, what pushes the price up or down, and whether they are worth it for a small business, with real costs per lead.
 date: 2026-12-05
 keyword: instagram ads cost
+updated: 2026-12-26
 image: blog-instagram-ads-cost
 ---
 
@@ -13,9 +14,16 @@ I'm Aditya, a solo consultant who runs Meta and Google ads from India for owners
 
 One warning first. My figures come from Indian campaigns, where a lead is far cheaper than in the US, UK, UAE, Australia or Singapore. They show how the maths works. They are not a price list for your market.
 
-## Is it worth paying for Instagram ads?
+## Are Instagram ads worth it?
 
 Instagram ads are worth it when your business sells something people choose with their eyes, you know what a customer is worth, and someone follows up quickly on every enquiry. They're not worth it as a way to collect followers, or when nobody answers the phone.
+
+Here is what that looks like in real numbers from my [results page](/results). These Meta campaigns ran across Instagram and Facebook placements together, so they show what the ads can return, not an Instagram-only figure:
+
+- **Worth it:** a block-print D2C label selling only through resellers ran catalogue ads and lookalikes built on its own buyers, and returned 5.4× ROAS: ₹27L (about $32K) of revenue on ₹5L (about $6K) of spend. A textile exporter's full-funnel build reached 8.2× ROAS, ₹98L (about $117K) of revenue on ₹12L (about $14K).
+- **Not worth it:** a skincare serum launch sat at 0.11× ROAS and I paused it at ₹4.7K (about $56), because the offer was wrong. A low-ticket webinar funnel returned 0.07× ROAS and I killed it at ₹4.2K (about $50); the price point couldn't carry paid ads at all.
+
+The difference wasn't the platform. The products that worked were easy to show and had a margin that could pay for the ads; the ones that failed didn't.
 
 That's the whole decision. The rest of this post helps you test it for your own business, cheaply, before you commit real money.
 
@@ -153,6 +161,10 @@ Not by default. Both use the same auction, so the price depends more on your aud
 ### How much should I spend a day on Instagram ads?
 
 Enough to collect results you can judge. Work backwards from the number of leads you need to trust the data and what a lead costs in your market. My Facebook ads cost post has worked examples at $10 and $50 a day.
+
+### Are Instagram ads worth it for a small business?
+
+They are when your product sells on looks, the margin can pay for the ads, and someone answers every enquiry fast. Two D2C accounts of mine returned 5.4× and 8.2× ROAS on Meta; a skincare launch with the wrong offer returned 0.11× and was paused.
 
 ## The short answer
 
