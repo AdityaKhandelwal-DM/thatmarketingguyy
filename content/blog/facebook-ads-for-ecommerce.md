@@ -2,7 +2,7 @@
 title: "Facebook Ads for Ecommerce Brands: Agency, Freelancer or In-House?"
 metaTitle: "Facebook Ads for Ecommerce: Agency, Freelancer or In-House?"
 description: Facebook ads for ecommerce brands: how agency, freelancer and in-house compare, what a good setup looks like, and real ROAS from D2C brands I have run.
-date: 2026-12-24
+date: 2026-12-27
 type: post
 keyword: facebook ads for ecommerce
 image: blog-facebook-ads-for-ecommerce
