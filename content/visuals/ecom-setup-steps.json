@@ -1,0 +1,15 @@
+{
+  "type": "steps",
+  "eyebrow": "Set-up order",
+  "title": "Ecommerce Facebook ads in five moves",
+  "highlight": "five moves",
+  "platforms": ["meta"],
+  "steps": [
+    { "title": "Track purchases", "detail": "Pixel and Conversions API, with value" },
+    { "title": "Connect the catalogue", "detail": "Products feed into Meta" },
+    { "title": "Prospect for new buyers", "detail": "Keep it apart from retargeting" },
+    { "title": "Retarget visitors", "detail": "Viewers, baskets, past buyers" },
+    { "title": "Test creative weekly", "detail": "One idea per test" }
+  ],
+  "takeaway": "Fix tracking first. Everything after it learns from it."
+}
