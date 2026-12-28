@@ -2,7 +2,7 @@
 title: "Google Ads for Therapists and Counselors: Getting Clients, Within the Rules"
 metaTitle: "Google Ads for Therapists: Get Clients Within the Rules"
 description: Google Ads for therapists, counselors and private practices: keywords clients use, privacy-safe tracking, Google's health ad rules and a budget that fits.
-date: 2026-12-23
+date: 2026-12-28
 type: guide
 keyword: google ads for therapists
 image: blog-google-ads-for-therapists
