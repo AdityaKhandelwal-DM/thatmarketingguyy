@@ -1,0 +1,16 @@
+{
+  "type": "checklist",
+  "eyebrow": "What to count",
+  "title": "Conversions for a nonprofit",
+  "highlight": "nonprofit",
+  "platforms": ["google-ads"],
+  "items": [
+    { "title": "Completed donation", "detail": "The main goal. Track it alone." },
+    { "title": "Volunteer sign-up", "detail": "Form submitted, not page seen." },
+    { "title": "Event registration", "detail": "One action per event." },
+    { "title": "Request for help", "detail": "A form or a call that counts." },
+    { "title": "Newsletter sign-up", "detail": "A smaller goal, kept separate." },
+    { "title": "Not page views", "detail": "Visits are not results." }
+  ],
+  "takeaway": "Test each one yourself before any ad runs."
+}

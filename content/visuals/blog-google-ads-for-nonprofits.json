@@ -1,0 +1,13 @@
+{
+  "type": "banner",
+  "eyebrow": "Google Ads guide",
+  "title": "Google Ads for Nonprofits and Ad Grants",
+  "highlight": "Ad Grants",
+  "platforms": ["google-ads"],
+  "side": {
+    "kind": "stat",
+    "label": "Per conversion, physio clinic on Google",
+    "value": "₹4.47",
+    "note": "About $0.05. A paid Indian campaign, not a grant account."
+  }
+}
