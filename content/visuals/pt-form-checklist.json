@@ -1,0 +1,14 @@
+{
+  "type": "checklist",
+  "eyebrow": "Fitness lead form",
+  "title": "What a trainer's lead form should ask",
+  "highlight": "lead form",
+  "platforms": ["meta"],
+  "items": [
+    { "title": "Name", "detail": "So you greet them properly" },
+    { "title": "Phone number", "detail": "Plus email if you use it" },
+    { "title": "One qualifying question", "detail": "What they want to work on, or when to start" },
+    { "title": "Leave out", "detail": "Weight, age and health details: collect at sign-up" }
+  ],
+  "takeaway": "Three fields sort the calls without losing people."
+}

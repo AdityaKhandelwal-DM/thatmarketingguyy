@@ -1,0 +1,17 @@
+{
+  "type": "steps",
+  "eyebrow": "Set-up order",
+  "title": "Trainer and gym ads in seven steps",
+  "highlight": "seven steps",
+  "platforms": ["meta"],
+  "steps": [
+    { "title": "Pick the objective", "detail": "Leads or messages, not clicks" },
+    { "title": "Set a tight radius", "detail": "A few kilometres around the studio" },
+    { "title": "Make one intro offer", "detail": "Free session, trial week or class" },
+    { "title": "Film real sessions", "detail": "Your room, your coach, with consent" },
+    { "title": "Check the wording", "detail": "Describe the session, not the viewer" },
+    { "title": "Keep the form short", "detail": "Name, phone, one question" },
+    { "title": "Track who joins", "detail": "Booked, attended, joined, still training" }
+  ],
+  "takeaway": "Judge it on members who stay, not leads."
+}
