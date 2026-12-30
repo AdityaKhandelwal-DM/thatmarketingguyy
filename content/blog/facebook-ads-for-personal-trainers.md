@@ -8,7 +8,7 @@ keyword: facebook ads for personal trainers
 image: blog-facebook-ads-for-personal-trainers
 ---
 
-A trainer with a half-empty week does not have an advertising problem first. They have a calendar problem: sessions that could be paid for, sitting unbooked. Facebook ads for personal trainers fix that only when the ad brings in local people who will actually turn up, and the studio keeps them past the first month.
+Half-empty weeks are the usual reason a personal trainer starts looking at ads. The real problem is the calendar: sessions that could be paid for, sitting unbooked. Facebook ads for personal trainers fix that only when the ad brings in local people who will actually turn up, and the studio keeps them past the first month.
 
 This guide covers the setup I would use for a personal trainer, a small studio or a gym: the intro offer, the tight local radius, the video, the wording Meta allows, the booking flow and the budget maths. You can run it yourself or use it to check whoever you hire.
 
