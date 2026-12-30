@@ -3,16 +3,52 @@
   "eyebrow": "Two kinds of account",
   "title": "Grant account vs paid account",
   "highlight": "vs",
-  "platforms": ["google-ads"],
+  "platforms": [
+    "google-ads"
+  ],
   "left": {
     "name": "Google Ad Grants",
-    "rows": [["Budget", "Set by Google"], ["Ad type", "Search text ads"], ["Rules", "Programme policies"], ["Best for", "Mission searches"]],
+    "rows": [
+      [
+        "Budget",
+        "Up to $10K a month"
+      ],
+      [
+        "Ad type",
+        "Search text ads"
+      ],
+      [
+        "Rules",
+        "5% CTR, tracking"
+      ],
+      [
+        "Best for",
+        "Mission searches"
+      ]
+    ],
     "verdict": "Free, but with conditions",
     "good": true
   },
   "right": {
     "name": "Paid Google Ads",
-    "rows": [["Budget", "Set by you"], ["Ad type", "More formats"], ["Rules", "Standard ad policies"], ["Best for", "Appeals and events"]],
+    "rows": [
+      [
+        "Budget",
+        "Set by you"
+      ],
+      [
+        "Ad type",
+        "More formats"
+      ],
+      [
+        "Rules",
+        "Standard ad policies"
+      ],
+      [
+        "Best for",
+        "Appeals and events"
+      ]
+    ],
     "verdict": "Costs money, fewer limits"
   },
   "takeaway": "Run both only if you keep them in separate accounts."
