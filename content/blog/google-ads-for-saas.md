@@ -1,16 +1,16 @@
 ---
 title: "Google Ads for SaaS: Getting Trials and Demos Without Paying for Every \"Free Tool\" Search"
 metaTitle: "Google Ads for SaaS: Trials and Demos, Step by Step"
-description: Google Ads for SaaS, step by step: keyword intent tiers, competitor and alternative terms, trial vs demo conversion tracking, and judging it on paid accounts.
+description: Google Ads for SaaS, step by step: keyword intent tiers, competitor and alternative terms, trial vs demo tracking, and judging it on paid accounts.
 date: 2026-12-30
 type: guide
 keyword: google ads for saas
 image: blog-google-ads-for-saas
 ---
 
-Google Ads for SaaS can look healthy on the dashboard and still lose money. You get 200 trial sign-ups at a cost that seems fair, and a month later 12 people are paying. The rest typed "free invoice template", took your trial for a PDF, and left.
+Google Ads for SaaS can look healthy on the dashboard and still lose money. Say you get 200 trial sign-ups at a cost that seems fair, and a month later 12 people are paying. The rest typed "free invoice template", took your trial for a PDF, and left.
 
-This guide is for a founder or marketer at a small software company selling to businesses in the US, UK, UAE, Australia or Singapore, who wants to run Google Ads personally or judge whoever does. I'll be straight about one limit: I have never run a SaaS account, and there isn't one on my [results page](/results). What I have is Search accounts for other kinds of business, where the same two problems appear (buying the wrong searches, and counting the wrong action), and I'll label which example is which.
+This guide is for a founder or marketer at a small software company selling to businesses in the US, UK, UAE, Australia or Singapore, who wants to run Google Ads personally or judge whoever does. One limit first: I have never run a SaaS account, and there isn't one on my [results page](/results). What I have is Search accounts for other kinds of business, where the same two problems appear (buying the wrong searches, and counting the wrong action), and I'll label which example is which.
 
 ## Do Google Ads work for SaaS?
 
@@ -42,7 +42,7 @@ Don't run trial and demo offers on the same keywords at the start. They attract 
 
 List the countries where you can legally sell, bill and support the product, and start with one or two. Support hours matter more than people admit. If your team is asleep when most sign-ups from a country arrive, the person finishes onboarding alone or not at all.
 
-A country list is also a cost control: a click from a market you can't serve can never convert. Check Google's location settings so you reach people in your chosen places, not only people interested in them.
+A country list is also a cost control: a click from a market you can't serve can never convert. In the campaign's [location options](https://support.google.com/google-ads/answer/1722043), choose "Presence" so you reach people in your chosen places, not also people elsewhere who are merely interested in them.
 
 ### Step 3: Build one keyword tier first
 
@@ -69,7 +69,9 @@ This is the biggest single difference between a SaaS account that works and one 
 - **jobs, careers, salary, internship, course, tutorial, certification:** job seekers and students
 - **what is, definition, meaning:** often curiosity, so test before you ban
 
-That last bullet is a judgement call: some "what is" searches become customers. I block "free" on day one and test "what is" after a month.
+Add plurals yourself ("templates" as well as "template"): Google's [negative keyword rules](https://support.google.com/google-ads/answer/2453972) cover misspellings automatically but not singular and plural forms.
+
+The last bullet is a judgement call: some "what is" searches become customers. I block "free" on day one and test "what is" after a month.
 
 Then read the search terms report every week for the first month, sorted by cost. Anything that cost money and isn't a real buyer goes on the list. My guide to [Google Ads for contractors](/blog/google-ads-for-contractors) makes the same point: you pay for every word a person types, so be picky.
 
@@ -77,7 +79,7 @@ Then read the search terms report every week for the first month, sorted by cost
 
 First, set up conversion tracking for the sign-up or the demo request, so you know the ads are bringing people through the door. Make sure it fires once per real sign-up and not when someone merely loads the thank-you page twice.
 
-Then do the step most small SaaS accounts skip. When a trial turns into a paying customer, tell Google Ads. Google lets you import conversions that happen outside the website, such as a payment recorded in your billing tool or CRM, by matching them to the click that started it. Google keeps the details, and the exact steps change, so use the help centre's article on importing offline conversions: start at the [Google Ads Help centre](https://support.google.com/google-ads) and search for it.
+Then do the step most small SaaS accounts skip. When a trial turns into a paying customer, tell Google Ads. Google lets you import conversions that happen outside the website, such as a payment recorded in your billing tool or CRM, by matching them to the click that started it. Google's article [About offline conversion imports](https://support.google.com/google-ads/answer/2998031) explains both routes: storing the click ID with the lead, or the newer enhanced conversions for leads, which matches a hashed email instead and which Google now recommends.
 
 Why it matters: without it, Google optimises for the cheapest sign-up. With it, Google can learn which clicks lead to people who pay. Tell the system about the outcome you want, not a stand-in for it.
 
@@ -103,11 +105,11 @@ Searches such as "[rival] alternative" or "[rival] vs [you]" are worth testing, 
 
 First, don't send them to your home page. Give them a page that compares honestly: what you do differently, who each product suits, and a clear next step. People searching an alternative are sceptical and will leave if they find a pitch.
 
-Second, be careful with a rival's name in your ad text. Google's trademark rules limit how you can use another company's brand in ads, and they differ by region and change over time. Keep the rival's name in your keywords and your landing page, write the ad about your own product, and read Google's current trademark policy before you launch. If an ad is disapproved, I fix the wording and don't argue the decision.
+Second, be careful with a rival's name in your ad text. Under Google's [trademark policy](https://support.google.com/adspolicy/answer/6118), using a brand name as a keyword isn't restricted, but a trademark owner can complain and have it restricted in competitors' ad text, in the countries where they hold the rights. Keep the rival's name in your keywords and your landing page, and write the ad about your own product. If an ad is disapproved, I fix the wording and don't argue the decision.
 
 ## Performance Max for SaaS: when not to use it
 
-Performance Max lets Google choose where your ads show across its networks, based on the goal and conversion data you give it. For a SaaS account that is both its promise and its risk.
+[Performance Max](https://support.google.com/google-ads/answer/10724817) is a goal-based campaign type that reaches all Google Ads inventory from one campaign, choosing placements from the goal and conversion data you give it. For a SaaS account that is both its promise and its risk.
 
 I would not start with it. A new account has little conversion data, and if the only goal is "sign-up", Google will find the cheapest sign-ups wherever they are, including audiences far from buyers. I'd run Search first, import paying customers, and only then test Performance Max with a small budget and a clear way to compare it against Search on paid customers.
 
@@ -152,7 +154,7 @@ They can be, when people already search for the kind of software you sell and yo
 
 ### Should a SaaS company bid on competitor names?
 
-Often yes, as a small, separate test. Use the rival's name as a keyword, send the click to an honest comparison page, and keep the name out of your ad text unless Google's current trademark policy allows it. Judge it on paid customers.
+Often yes, as a small, separate test. Use the rival's name as a keyword, send the click to an honest comparison page, and keep the name out of your ad text, where the owner can have it restricted. Judge it on paid customers.
 
 ### What's a good cost per trial on Google Ads?
 
