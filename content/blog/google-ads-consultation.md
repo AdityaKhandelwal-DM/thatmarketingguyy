@@ -3,7 +3,7 @@ title: "Google Ads Consultation: What You Should Get From the First Call"
 metaTitle: "Google Ads Consultation: What a Good First Call Covers"
 description: A Google Ads consultation should end with a clear plan, not a sales pitch. What to bring, what to ask, and what a good consultant checks first.
 date: 2026-11-19
-updated: 2026-11-29
+updated: 2026-12-26
 keyword: google ads consultation
 image: blog-google-ads-consultation
 ---
@@ -12,7 +12,7 @@ A good Google Ads consultation ends with a plan you can act on, not a sales pitc
 
 ## What happens in a Google Ads consultation?
 
-A useful Google Ads consultation moves through five steps in about 30 to 45 minutes. You should leave knowing what to fix first and roughly what it will cost.
+Whether you call it a Google Ads or an AdWords consultation (AdWords is the old name, dropped in 2018), a useful one moves through five steps in about 30 to 45 minutes. You should leave knowing what to fix first and roughly what it will cost.
 
 1. **Goals and margins.** What a customer is worth to you and what you can afford to pay for one.
 2. **Account access.** Read-only access, so the consultant can look without changing anything.
@@ -29,7 +29,7 @@ If a call skips steps 3 and 4, it was a pitch.
 You don't need to prepare much. These five things make the call far more useful:
 
 - What a new customer is worth to you, even as a rough number
-- Your current monthly ad spend (or what you plan to spend)
+- Your current monthly ad spend (or what you plan to spend; [how much to spend on Google Ads per day](/blog/google-ads-cost-per-day) helps if you're unsure)
 - Read-only access to your Google Ads account, if you already have one
 - Which enquiries actually turned into sales
 - Your service area, so the consultant knows where your ads should and shouldn't show
@@ -56,19 +56,33 @@ On my [results page](/results) I list a mistake I'd rather you hear from me. An 
 
 The account should belong to you, with the consultant added as a user. If an agency created it under their own manager account and won't hand it over, that's a problem. If you're unsure, ask who the owner is before the call ends. It's one of the questions in my comparison of [a Google Ads expert and an agency](/blog/google-ads-expert-vs-agency).
 
-## How do I find a reliable Google Ads consultant for a small business?
+## What a good consultation report looks like
 
-Look for four signals. A reliable consultant shows real numbers including failures, asks about your margins before your budget, gives you ownership of the account, and explains everything in plain words.
+A consultation should leave something in writing, even if it's one page. If you only have your own notes from the call, ask for a summary. A useful one has three parts:
 
-For the full checklist, read [how to hire a Google Ads consultant](/blog/how-to-hire-a-google-ads-consultant). If you want to [hire a Google Ads expert](/google-ads-expert) who works on your account personally, that page explains how I work.
+- **Account findings.** What the consultant actually saw: which search terms are wasting money, what is being counted as a conversion, where the ads are showing, and who owns the account. Each finding should point to something in your account, not a general tip.
+- **Priority fixes.** Three to five changes, in order, with the reason for each. The first is usually tracking or search terms, because every other decision depends on them. A list of twenty equal-weight "opportunities" is a sign nobody chose.
+- **The first 30 days.** What happens in week one, what gets checked after two weeks, and the budget for the month. It should also say what result would count as working, such as a cost per enquiry you can afford, so you can judge it later.
 
-A word of caution on proof. My numbers come from Indian campaigns, where clicks cost far less than in the US, UK or Australia. For example, a hotel campaign (Performance Max plus Search, tuned for calls and directions) got 1,170 actions at ₹9.87 (about $0.12) each, with a 47.9% conversion rate. Don't expect those costs abroad. Expect the method to carry over, not the price. The full setup is in my [hotel Google Ads guide](/blog/google-ads-for-hotels).
+If the report is mostly charts of clicks and impressions, it doesn't tell you what to do. Ask what the consultant would change first, and why.
 
-## How much does it cost to hire a Google Ads consultant?
+## Free vs paid consultation: what you get
 
-It depends on the pricing model, and you should ask which one is being quoted. The three common ones are an hourly or one-off audit fee, a monthly retainer, and a percentage of ad spend. Each suits a different stage of business.
+A free consultation is usually a first look: a call, a quick read of the search terms and tracking, and a short list of what stands out. It answers "is anything obviously wrong, and is this person worth talking to again?"
 
-I don't quote fees in a blog post because they depend on your account. I do explain how each model works, with hypothetical examples, in [what it costs to hire a Facebook or Google Ads freelancer](/blog/facebook-ads-agency-or-freelancer-cost). To think about the ad budget itself, read [how much to spend on Google Ads per day](/blog/google-ads-cost-per-day). If you're weighing an ongoing retainer rather than a one-off call, [what Google Ads management includes](/blog/google-ads-management) lists the weekly and monthly work the fee should cover.
+A paid consultation buys time. The consultant goes through the account before the call, and you get the written findings, priority fixes and 30-day plan above in more detail. It suits owners who want to fix things themselves, or who want a second opinion before handing the account to anyone.
+
+Either way, the test is the same: after the call, could you act on what you were told without paying for anything else? If yes, the consultation did its job.
+
+## What happens after a Google Ads consultation?
+
+You should leave with a short written summary: the top problems found, what to fix first, and a suggested budget for the first 30 days. From there, there are usually three ways forward:
+
+- **Fix it yourself.** If the problems are simple (a broken conversion action, a few wasted search terms), you may not need anyone.
+- **Order a full audit.** A slower, written review of the whole account, usually a separate piece of work from the call.
+- **Hand over management.** Someone runs the account week to week, priced as a monthly retainer or a percentage of spend. [What Google Ads management includes](/blog/google-ads-management) lists the work that fee should cover.
+
+None of these should be decided on the call itself. Give yourself a day to read the summary.
 
 ## A real consultation vs a sales call
 
@@ -103,6 +117,8 @@ Bringing one specific symptom makes the first call far more useful than a genera
 - A proposal before anyone has looked at the search terms
 - Jargon you can't get a plain answer to
 
+If the call went well and you're now deciding whether to hire that person, my checklist on [how to choose a Google Ads consultant](/blog/how-to-hire-a-google-ads-consultant) covers the questions, pricing models and contract terms to check before you sign.
+
 ## Frequently asked questions
 
 ### Is a Google Ads consultation free?
@@ -121,6 +137,10 @@ Read-only access is enough for a first look, and you should never hand over owne
 
 Ask what they'd check first in your account, who will actually work on it, who will own the account, and what the report will show each week. Then ask for one campaign of theirs that didn't work and what they changed.
 
+### Is a Google Ads consultation worth it if my account is new?
+
+Yes, and it's often the cheapest time to have one. A new account has no history to fix, so the call can focus on setting up conversion tracking correctly, choosing a small set of keywords and a location setting that match where you work, and a starting budget. Getting those right before you spend saves the money you'd otherwise lose learning them.
+
 ### What's the difference between a Google Ads consultation and an audit?
 
 A consultation is a first conversation and a quick look at the account. An audit is a slower, written review of tracking, search terms, structure and spend, ending with a prioritised list of fixes.
@@ -133,4 +153,4 @@ If your firm is a law practice, my guide to [Google Ads for law firms](/blog/goo
 
 ## The short version
 
-A good Google Ads consultation covers your margins, your search terms, your tracking and who owns the account, and ends with a plan. Look through my [results](/results) first, including the campaigns I cut. Then [get in touch](/contact) with your business, your budget and what you've tried. I'll tell you honestly whether Google Ads makes sense for you yet.
+A good Google Ads consultation covers your margins, your search terms, your tracking and who owns the account, and ends with a plan. If you'd like a [Google Ads expert](/google-ads-expert) who works on your account personally, look through my [results](/results) first, including the campaigns I cut. Then [get in touch](/contact) with your business, your budget and what you've tried. I'll tell you honestly whether Google Ads makes sense for you yet.

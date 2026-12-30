@@ -1,0 +1,15 @@
+{
+  "type": "flow",
+  "eyebrow": "Hypothetical, not a client",
+  "title": "From enquiry to new client",
+  "highlight": "new client",
+  "platforms": ["google-ads"],
+  "steps": [
+    { "label": "Enquiries", "value": "40", "note": "Forms and calls" },
+    { "label": "Answered in a day", "value": "28", "note": "12 went cold" },
+    { "label": "Booked a first session", "value": "12" },
+    { "label": "Became clients", "value": "8", "note": "One in five enquiries" }
+  ],
+  "leak": 1,
+  "takeaway": "Reply speed first, then more budget."
+}

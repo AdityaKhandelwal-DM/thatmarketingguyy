@@ -1,0 +1,17 @@
+{
+  "type": "steps",
+  "eyebrow": "Setup order",
+  "title": "Google Ads for therapists in 7 steps",
+  "highlight": "7 steps",
+  "platforms": ["google-ads"],
+  "steps": [
+    { "title": "One campaign per service", "detail": "Couples and individual never share." },
+    { "title": "Set your service area", "detail": "Only where you are licensed." },
+    { "title": "Specific keywords", "detail": "Plus negatives for jobs and free." },
+    { "title": "Calm, plain ads", "detail": "Describe the service, not the reader." },
+    { "title": "Short form or number", "detail": "No box asking what is wrong." },
+    { "title": "Privacy-safe tracking", "detail": "Count the enquiry, not the reason." },
+    { "title": "Budget from client value", "detail": "Value × booking rate sets the ceiling." }
+  ],
+  "takeaway": "Start with one service in one area."
+}

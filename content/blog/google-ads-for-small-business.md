@@ -1,7 +1,7 @@
 ---
 title: "Google Ads for Small Business: How 3 Small Brands Grew (Real Case Studies)"
-metaTitle: "Google Ads for Small Business: 3 Case Studies to Copy"
-description: Google Ads for small business, through three real case studies of small UK brands that grew with Search and Performance Max, and the steps to copy.
+metaTitle: "Google Ads Success Stories: Small Businesses, Real Numbers"
+description: "Google Ads success stories from three small UK brands that grew with Search and Performance Max: their published numbers and the steps you can copy."
 date: 2026-11-27
 updated: 2026-12-19
 type: case-study

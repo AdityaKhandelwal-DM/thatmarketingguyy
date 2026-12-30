@@ -1,6 +1,6 @@
 ---
 title: "Facebook Ads for Small Business: 3 Real Case Studies and What to Copy"
-metaTitle: "Facebook Ads for Small Business: 3 Real Case Studies"
+metaTitle: "Facebook Ads Case Study: 3 Small Businesses, Real Results"
 description: Facebook ads for small business, shown through three real case studies (a barbershop, a garden designer, an estate agency) and the steps you can copy.
 date: 2026-11-29
 type: case-study
