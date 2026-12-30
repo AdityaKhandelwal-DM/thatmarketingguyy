@@ -1,0 +1,13 @@
+{
+  "type": "banner",
+  "eyebrow": "Google Ads guide",
+  "title": "Google Ads for SaaS: Trials and Demos",
+  "highlight": "Trials and Demos",
+  "platforms": ["google-ads"],
+  "side": {
+    "kind": "stat",
+    "label": "Conversion rate on a hotel campaign tuned to the action that matters",
+    "value": "47.9%",
+    "note": "An Indian hotel campaign, optimised to calls and directions."
+  }
+}
