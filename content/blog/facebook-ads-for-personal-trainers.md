@@ -22,7 +22,7 @@ Yes, for a local business with a clear intro offer, a short booking step and som
 
 Four things change how I would build the campaign compared with an ordinary local business.
 
-- **Meta treats fitness copy carefully.** Its advertising standards restrict ads that imply you know something about the viewer's body or health, and weight-loss claims face extra scrutiny. "Are you overweight?" is the line that gets ads rejected. The ad describes your sessions, not the viewer.
+- **Meta treats fitness copy carefully.** Its advertising standards don't allow ads that assert or imply the viewer's personal attributes, including physical health, and weight-loss ads have their own restrictions. "Are you overweight?" is the line that gets ads rejected. The ad describes your sessions, not the viewer.
 - **The product is a trial, not a purchase.** Nobody buys a year of training from a Facebook ad. They book an intro session, a free class or a trial week. The ad sells that one step.
 - **The audience is a few kilometres wide.** People will not cross a city for a regular session. Your radius is closer to a neighbourhood than a metro area.
 - **Retention decides whether ads pay.** A first session is cheap to fill and easy to forget. What matters is how many people are still training three months later, so you track that, not the number of bookings.
@@ -31,9 +31,9 @@ That last point shapes everything. A gym with strong retention can afford to pay
 
 ## How do you run Facebook ads for a personal trainer or gym?
 
-You pick a lead or message objective, set a radius of a few kilometres, offer one low-risk intro session, show real footage of your sessions, keep the form short and follow up the same day.
+You pick the Leads objective, set a radius of a few kilometres, offer one low-risk intro session, show real footage of your sessions, keep the form short and follow up the same day.
 
-1. Choose a lead objective, or a message objective if you reply on WhatsApp or Messenger.
+1. Choose the Leads objective, with an instant form or a chat on WhatsApp or Messenger.
 2. Set a tight local radius around your studio.
 3. Make one intro offer with one clear next step.
 4. Show real sessions and the real trainer.
@@ -49,7 +49,7 @@ The sections below take each step in turn.
 
 ### 1. Choose the objective
 
-Pick the objective that asks for an enquiry or a booking: a lead form, or a message campaign if you reply faster on WhatsApp or Messenger than by phone. Don't optimise for clicks, video views or post engagement. Those are cheap and mostly come from people who will never walk in.
+Pick the Leads objective in Ads Manager, so Meta looks for people who enquire. For the conversion location, choose an instant form (Meta's name for the lead form), or a chat on WhatsApp or Messenger if you reply faster there than by phone. Don't optimise for clicks, video views or post engagement. Those are cheap and mostly come from people who will never walk in.
 
 If you use a lead form, remember what it does: the person never leaves Facebook, so you get more enquiries and less intent per enquiry. My [Facebook lead ads guide](/blog/facebook-lead-ads) covers the form settings and the follow-up.
 
@@ -96,10 +96,10 @@ Fitness copy runs close to Meta's rules on personal attributes and health. The s
 I would avoid:
 
 - Questions that name a trait, like "Struggling with your weight?"
-- Before-and-after photos, which Meta restricts. Check its current standards before using any.
+- Before-and-after photos. For weight-loss ads, Meta doesn't allow side-by-side transformation comparisons.
 - Guaranteed outcomes such as "lose 10 kg in 30 days".
 
-Meta's policies change, so read the current wording in the [Meta Business Help Centre](https://www.facebook.com/business/help) and its ad standards before you submit. If an ad is rejected, I fix the wording rather than appeal. Some countries also regulate health and fitness claims, so keep yours modest.
+Meta's policies change, so read the current wording before you submit: its [personal attributes policy](https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/) and its [health and wellness policy](https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness), which also says weight-loss ads must be targeted at people aged 18 or over. If an ad is rejected, I fix the wording rather than appeal. Some countries also regulate health and fitness claims, so keep yours modest.
 
 ### 6. Keep the form short, with one qualifying question
 
@@ -175,7 +175,7 @@ A free or discounted first session, a trial week for a gym, or a free consultati
 
 ### Can fitness ads show before-and-after photos?
 
-Meta restricts them, and they often get rejected because they imply something about the viewer's body. Check Meta's current ad standards before you use any, and consider showing the class or the coach instead.
+Not for weight loss: Meta's health and wellness policy doesn't allow side-by-side transformation comparisons in weight-loss ads, or ads that make people feel bad about how they look. Show the class or the coach instead, and check Meta's current ad standards before you submit.
 
 ### Should I use Facebook ads or Google Ads for my gym?
 
@@ -183,6 +183,6 @@ Facebook and Instagram reach people before they search, which suits an intro off
 
 ## The short version
 
-Choose a lead or message objective, set a tight radius, make one intro offer, film real sessions and watch Meta's wording. Reply within the hour and measure who joins, not just who enquires.
+Choose the Leads objective, set a tight radius, make one intro offer, film real sessions and watch Meta's wording. Reply within the hour and measure who joins, not just who enquires.
 
 If you'd rather hand this over, that's what I do as a [Facebook ads expert](/facebook-ads-expert), and my [results page](/results) shows the campaigns, including the ones that went wrong. Questions go through the [contact page](/contact).
