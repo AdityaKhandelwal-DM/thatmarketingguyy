@@ -2,7 +2,7 @@
 title: "Google Ads for Ecommerce and Shopify Stores: Shopping, Search and Performance Max"
 metaTitle: "Google Ads for Ecommerce and Shopify Stores: A Guide"
 description: Google Ads for ecommerce and Shopify stores: Shopping ads and the product feed, Search for brand and intent, Performance Max, budgets and ROAS targets.
-date: 2026-12-25
+date: 2026-12-30
 type: guide
 keyword: google ads for ecommerce
 image: blog-google-ads-for-ecommerce
