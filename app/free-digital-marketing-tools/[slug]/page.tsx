@@ -1,8 +1,9 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { HUB, TOOLS, getTool, toolPath } from "@/lib/tools";
+import { EMBEDS, HUB, SITE, TOOLS, embedPath, getTool, toolPath } from "@/lib/tools";
 import { ToolWidget } from "@/components/tools/calculators";
+import { EmbedSnippet } from "@/components/tools/EmbedSnippet";
 import { PlatformMarks, ToolCard, ToolsShell, faqLd, loadToolContent, toolAppLd } from "@/components/tools/ToolsLayout";
 
 // Setting openGraph here replaces the root layout's, so the share image is repeated.
@@ -31,6 +32,11 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
   const c = loadToolContent(t.slug);
   const faq = faqLd(c.faq);
   const related = TOOLS.filter((x) => x.slug !== t.slug).slice(0, 3);
+  const embed = EMBEDS[t.slug];
+  const embedCode = embed
+    ? `<iframe src="${SITE}${embedPath(t.slug)}" width="100%" height="${embed.height}" style="border:0" title="${embed.label[0].toUpperCase()}${embed.label.slice(1)}"></iframe>\n` +
+      `<p>Free <a href="${SITE}${toolPath(t.slug)}">${embed.label}</a> by That Marketing Guy</p>`
+    : null;
 
   return (
     <ToolsShell
@@ -55,6 +61,11 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
 
       <section className="pb-10 md:pb-16">
         <div className="prose-post w-full max-w-[760px] mx-auto px-4 sm:px-6 lg:px-10" dangerouslySetInnerHTML={{ __html: c.html }} />
+        {embedCode && (
+          <div className="w-full max-w-[760px] mx-auto px-4 sm:px-6 lg:px-10 mt-10">
+            <EmbedSnippet code={embedCode} />
+          </div>
+        )}
         <div className="w-full max-w-[760px] mx-auto px-4 sm:px-6 lg:px-10 mt-10">
           <p className="text-[14px] text-text-secondary leading-relaxed border-t border-border pt-6">
             If you&apos;d rather have someone look at the numbers behind your campaigns, I manage{" "}
