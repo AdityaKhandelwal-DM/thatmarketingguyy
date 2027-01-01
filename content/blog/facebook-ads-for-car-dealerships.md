@@ -2,7 +2,7 @@
 title: "Facebook Ads for Car Dealerships: Inventory, Test Drives and Leads That Show Up"
 metaTitle: "Facebook Ads for Car Dealerships: Leads That Show Up"
 description: Facebook ads for car dealerships: inventory ads from your vehicle catalog, test-drive lead forms, finance-offer rules and follow-up that brings visits.
-date: 2026-12-26
+date: 2027-01-02
 type: guide
 keyword: facebook ads for car dealerships
 image: blog-facebook-ads-for-car-dealerships
