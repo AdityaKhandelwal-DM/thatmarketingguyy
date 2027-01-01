@@ -1,0 +1,15 @@
+{
+  "type": "flow",
+  "eyebrow": "Hypothetical example, not a client",
+  "title": "From dealership ad to test drive",
+  "highlight": "test drive",
+  "platforms": ["meta"],
+  "steps": [
+    { "label": "Sees the car ad", "value": "20,000", "note": "Drive-time area" },
+    { "label": "Fills in the form", "value": "100", "note": "Name, phone, car, day" },
+    { "label": "Reached the same day", "value": "40", "note": "Most leads wait too long" },
+    { "label": "Test drive booked", "value": "25", "note": "A slot, not a maybe" }
+  ],
+  "leak": 2,
+  "takeaway": "Example numbers: the leak is the lead nobody calls in time."
+}

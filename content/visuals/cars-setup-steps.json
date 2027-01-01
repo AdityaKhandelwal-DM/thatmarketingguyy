@@ -1,0 +1,17 @@
+{
+  "type": "steps",
+  "eyebrow": "Set-up order",
+  "title": "Dealership ads in seven steps",
+  "highlight": "seven steps",
+  "platforms": ["meta"],
+  "steps": [
+    { "title": "Objective", "detail": "Leads or test drives" },
+    { "title": "Local area", "detail": "Where buyers live" },
+    { "title": "One car", "detail": "Or one offer per ad" },
+    { "title": "Real photos", "detail": "Short walk-around" },
+    { "title": "Short form", "detail": "Name, phone, car, day" },
+    { "title": "Track visits", "detail": "Pixel, API or a sheet" },
+    { "title": "Budget", "detail": "Three to four weeks" }
+  ],
+  "takeaway": "Judge it on booked test drives, not clicks."
+}
