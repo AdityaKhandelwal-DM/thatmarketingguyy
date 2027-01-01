@@ -110,6 +110,6 @@ Meta sets a small minimum daily budget that varies by currency and campaign type
 
 ## The short version
 
-Facebook ads cost depends on your market, your offer and your goal. Start with a test you can measure, keep most of your money in the ads, and judge by cost per lead or sale. If you sell tickets or venue dates, my guide to [Facebook ads for events](/blog/facebook-ads-for-events) shows how I plan the budget around a deadline. If you run a studio or gym, my guide to [Facebook ads for personal trainers](/blog/facebook-ads-for-personal-trainers) covers intro offers and tight local radii.
+Facebook ads cost depends on your market, your offer and your goal. Start with a test you can measure, keep most of your money in the ads, and judge by cost per lead or sale. If you sell tickets or venue dates, my guide to [Facebook ads for events](/blog/facebook-ads-for-events) shows how I plan the budget around a deadline, and if you sell cars, [Facebook ads for car dealerships](/blog/facebook-ads-for-car-dealerships) covers budgeting around a longer sales cycle. If you run a studio or gym, my guide to [Facebook ads for personal trainers](/blog/facebook-ads-for-personal-trainers) covers intro offers and tight local radii.
 
 If you want to see how I've done this for other businesses, look at the [results](/results), including the campaigns that didn't go to plan. Then [get in touch](/contact) with your business, your market and your budget. I'll tell you honestly whether Facebook ads make sense for you, and what I'd charge to run them.
