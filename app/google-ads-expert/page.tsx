@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import ServicePage from "@/components/service/ServicePage";
+import { getAllPosts } from "@/lib/blog";
+import { SERVICE_GUIDES, pickPosts } from "@/lib/clusters";
 import { GoogleAdsLogo } from "@/components/ui/BrandLogos";
 import { Search, Store, MapPin, PlayCircle, Gauge, Scissors } from "lucide-react";
 import { stats } from "@/lib/stats";
@@ -219,6 +221,7 @@ export default function GoogleAdsExpertPage() {
           a: "Access to your Google Ads account or a manager-account link, your Google Business Profile if you have physical locations, your offer, your budget, and how you want enquiries to reach you. Conversion tracking gets checked first.",
         },
       ]}
+      guides={{ heading: "Guides for hiring Google Ads help", posts: pickPosts(SERVICE_GUIDES.google, getAllPosts()) }}
       sibling={{ href: "/facebook-ads-expert", label: "Facebook ads" }}
       serviceLd={{
         name: "Google Ads Management",

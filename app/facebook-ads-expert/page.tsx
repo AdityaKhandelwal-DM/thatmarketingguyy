@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import ServicePage from "@/components/service/ServicePage";
+import { getAllPosts } from "@/lib/blog";
+import { SERVICE_GUIDES, pickPosts } from "@/lib/clusters";
 import { MetaLogo } from "@/components/ui/BrandLogos";
 import { SearchCheck, Target, Clapperboard, Users, TrendingUp, BarChart3 } from "lucide-react";
 import fs from "fs";
@@ -223,6 +225,7 @@ export default function FacebookAdsExpertPage() {
           a: "Partner access to your Meta Business Manager and ad account, your offer and pricing, your monthly budget, and who handles the leads when they arrive. If tracking isn't set up properly, that's the first thing I fix.",
         },
       ]}
+      guides={{ heading: "Guides for hiring Facebook ads help", posts: pickPosts(SERVICE_GUIDES.meta, getAllPosts()) }}
       sibling={{ href: "/google-ads-expert", label: "Google Ads" }}
       serviceLd={{
         name: "Facebook & Instagram Ads Management",

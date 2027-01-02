@@ -8,6 +8,7 @@ import Media from "@/components/ui/Media";
 import BreadcrumbLd from "@/components/ui/BreadcrumbLd";
 import { getAllPosts, getPost } from "@/lib/blog";
 import { stats } from "@/lib/stats";
+import { relatedFor } from "@/lib/clusters";
 
 export function generateStaticParams() {
   return getAllPosts().map((p) => ({ slug: p.slug }));
@@ -51,6 +52,7 @@ export default async function PostPage({
   const { slug } = await params;
   const post = getPost(slug);
   if (!post) notFound();
+  const related = relatedFor(post.slug, getAllPosts());
 
   // Posts about Google topics point to the Google Ads page; everything else to Meta.
   const isGoogle = /google/i.test(`${post.keyword ?? ""} ${post.title}`);
@@ -127,6 +129,68 @@ export default async function PostPage({
             className="prose-post w-full max-w-[760px] mx-auto px-4 sm:px-6 lg:px-10"
             dangerouslySetInnerHTML={{ __html: post.html }}
           />
+          {/* "More on this topic": the group's hub, the next posts in the group
+              and the same guide for the other platform (lib/clusters.ts). */}
+          {related && (related.hubs.length > 0 || related.posts.length > 0) && (
+            <nav
+              aria-label={`More on ${related.cluster.name}`}
+              className="w-full max-w-[760px] mx-auto px-4 sm:px-6 lg:px-10 mt-12"
+            >
+              <div className="border border-border rounded-card p-6">
+                <h2 className="text-[18px] font-bold text-text-primary">More on {related.cluster.name}</h2>
+                {related.hubs.length > 0 && (
+                  <p className="text-[14px] text-text-secondary mt-2">
+                    Start here:{" "}
+                    {related.hubs.map((h, i) => (
+                      <span key={h.href}>
+                        {i > 0 && " · "}
+                        <Link href={h.href} className="font-semibold text-primary hover:text-primary-dark">
+                          {h.label}
+                        </Link>
+                      </span>
+                    ))}
+                  </p>
+                )}
+                {related.posts.length > 0 && (
+                  <ul className="mt-3 space-y-2 text-[15px]">
+                    {related.posts.map((p) => (
+                      <li key={p.slug}>
+                        <Link href={`/blog/${p.slug}`} className="text-primary hover:text-primary-dark">
+                          {p.title}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+                {(related.pair || related.tools.length > 0) && (
+                  <p className="text-[14px] text-text-secondary mt-4">
+                    {related.pair && (
+                      <>
+                        Same business, other platform:{" "}
+                        <Link href={`/blog/${related.pair.slug}`} className="font-semibold text-primary hover:text-primary-dark">
+                          {related.pair.title}
+                        </Link>
+                      </>
+                    )}
+                    {related.pair && related.tools.length > 0 && <br />}
+                    {related.tools.length > 0 && (
+                      <>
+                        Free calculators:{" "}
+                        {related.tools.map((t, i) => (
+                          <span key={t.href}>
+                            {i > 0 && " · "}
+                            <Link href={t.href} className="font-semibold text-primary hover:text-primary-dark">
+                              {t.label}
+                            </Link>
+                          </span>
+                        ))}
+                      </>
+                    )}
+                  </p>
+                )}
+              </div>
+            </nav>
+          )}
           {/* Author box: who wrote this and why they're worth listening to (E-E-A-T). */}
           <div className="w-full max-w-[760px] mx-auto px-4 sm:px-6 lg:px-10 mt-12">
             <div className="flex flex-col sm:flex-row gap-5 items-start bg-bg-light border border-border rounded-card p-6">
