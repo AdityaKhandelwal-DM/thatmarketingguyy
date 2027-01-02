@@ -31,9 +31,14 @@ H2/H3 in the searcher's wording.
 
 **Cluster mode, 3 Jan – 15 Feb 2027 (RULES.md section 3a):** new posts only
 in the three focus groups in `content/blog-briefs/CLUSTERS.md` (hiring, cost,
-local and service businesses), at most three a week. The rows below are
-ordered for it; rows outside the groups are on hold until 15 Feb. Rows 21,
-54, 57 and 59 already have approved PRs publishing 3–6 Jan.
+local and service businesses), at most three a week. While it lasts, this
+note overrides "take the first todo row":
+
+- **Take rows in this order** (first one that passes the gates and has no
+  open PR): 47 · 23 · 46 · 63 · 68 · 69 · 62 · 71 · 70 · 36.
+- **On hold until 2027-02-15** (outside the focus groups, don't write even
+  if marked todo): 26 · 58 · 60 · 61 · 64 · 65 · 67.
+- Rows 21, 54, 57 and 59 already have approved PRs publishing 3–6 Jan.
 
 | # | Status | Platform | Working title | Target keyword (vol) | Also answer |
 |---|---|---|---|---|---|
@@ -73,7 +78,7 @@ ordered for it; rows outside the groups are on hold until 15 Feb. Rows 21,
 | 42 | done 2026-12-19 | Google | Google Ads Management: What It Includes, What It Costs and What to Ask | google ads management (1,900) · post | [brief](blog-briefs/google-ads-management.md) |
 | 29 | done 2026-12-19 | Meta | Facebook Ads for Schools and Colleges: How to Fill Admissions | facebook ads for schools (260) · guide | [brief](blog-briefs/facebook-ads-for-schools.md) |
 | 48 | done 2026-12-19 | Google | How Much Do YouTube Ads Cost? What I Paid and What It Brought Back | youtube ads cost (1,000) · post | [brief](blog-briefs/youtube-ads-cost.md) |
-| 47 | todo | Google | PPC Agency or PPC Specialist? How to Choose (and What PPC Management Includes) | ppc agency (6,600) + ppc management (1,900) · post | [brief](blog-briefs/ppc-agency.md) |
+| 21 | todo | Meta | Facebook Ads for Local Business: What Actually Brings Customers In | facebook ads for local business (260) · post | [brief](blog-briefs/facebook-ads-for-local-business.md) |
 | 43 | done 2026-12-19 | Google | Google Ads for Contractors and Roofers: High-Ticket Jobs Without the Waste | google ads for contractors (170) + roofers (110) + landscaping (90) · guide | [brief](blog-briefs/google-ads-for-contractors.md) |
 | 50 | done 2026-12-20 | Meta | Facebook Ads for Lawyers and Law Firms: Getting Cases Without Breaking the Rules | facebook ads for lawyers (390) + law firms (320) · guide | [brief](blog-briefs/facebook-ads-for-lawyers.md) |
 | 51 | done 2026-12-21 | Google | Google Ads Audit: The 12 Things I Check First (and What You Should Get) | google ads audit (320) · post | [brief](blog-briefs/google-ads-audit.md) |
@@ -82,25 +87,25 @@ ordered for it; rows outside the groups are on hold until 15 Feb. Rows 21,
 | 23 | todo | Meta | Facebook Ads Agency Near Me, or a Remote Specialist? How to Choose | facebook ads agency near me (720) · post | [brief](blog-briefs/facebook-ads-agency-near-me.md) |
 | 52 | done 2026-12-30 | Google | Google Ads for Ecommerce and Shopify Stores: Shopping, Search and Performance Max | google ads for ecommerce (390) + shopify (390) · guide | [brief](blog-briefs/google-ads-for-ecommerce.md) |
 | 53 | done 2027-01-02 | Meta | Facebook Ads for Car Dealerships: Inventory, Test Drives and Leads That Show Up | facebook ads for car dealerships (260) · guide | [brief](blog-briefs/facebook-ads-for-car-dealerships.md) |
-| 46 | todo | Google | Google Ads for Chiropractors: Get Found When Patients Search Nearby | google ads for chiropractors (170) · guide | [brief](blog-briefs/google-ads-for-chiropractors.md) |
-| 63 | todo | Meta | Facebook Ads Consultant: When You Need an Audit, Advice or Someone to Run It | facebook ads consultant (70) + meta ads consultant (50) = 120 · post | [brief](blog-briefs/facebook-ads-consultant.md) |
-| 68 | todo | Google | Google Ads Agency in Dubai: What It Costs, What Clicks Cost and How to Choose | google ads agency dubai (260, UAE only) + ppc agency dubai (260) · post | [brief](blog-briefs/google-ads-agency-dubai.md) |
-| 69 | todo | Meta | Facebook Ads for Plumbers, Electricians and HVAC: Jobs Booked Before the Emergency | facebook ads for plumbers (140) + electricians (50, KP 13 Dec) + hvac (30) = 220 · guide | [brief](blog-briefs/facebook-ads-for-plumbers.md) |
-| 62 | todo | Google | White Label PPC: How Agencies Outsource Google Ads Without Losing the Client | white label ppc (260) + white label google ads (210) + white label ppc agency (140) + white label google ads management (110) + outsource ppc (70, incl. ppc outsourcing) = 790 · post | [brief](blog-briefs/white-label-ppc.md) |
-| 71 | todo | Meta | Facebook Ads Management: What It Includes, Week by Week, and What to Ask | facebook ads management (74,000, mostly 'ads manager' tool searches); clean hire intent re-checked 13 Dec: facebook ads management services (320) + meta ads management (260) = 580 · post | [brief](blog-briefs/facebook-ads-management.md) |
-| 70 | todo | Google | Google Partner Agency: What the Badge Means (and Doesn't) When You're Hiring | google partner agency (110) + premier partner agency (20) + ads partner agency (10) + certified partner agency (10) = 150; google partners directory 880 · post | [brief](blog-briefs/google-partner-agency.md) |
+| 26 | todo | Google | Why Are My Google Ads Not Working? 9 Things I Check First | google ads not working (90) + Search Console cluster · post | [brief](blog-briefs/why-are-my-google-ads-not-working.md) |
 | 36 | todo | Meta | Facebook Ads for Contractors: Roofing, Remodeling and Painting Leads That Close | facebook ads for contractors (210) + roofers (90) · guide | [brief](blog-briefs/facebook-ads-for-contractors.md) |
-| 21 | todo | Meta | Facebook Ads for Local Business: What Actually Brings Customers In | facebook ads for local business (260) · post | [brief](blog-briefs/facebook-ads-for-local-business.md) |
+| 46 | todo | Google | Google Ads for Chiropractors: Get Found When Patients Search Nearby | google ads for chiropractors (170) · guide | [brief](blog-briefs/google-ads-for-chiropractors.md) |
 | 54 | todo | Meta | Facebook Ads for Personal Trainers and Gyms: Filling Sessions With Local Clients | facebook ads for personal trainers (210) + gyms (90) · guide | [brief](blog-briefs/facebook-ads-for-personal-trainers.md) |
+| 47 | todo | Google | PPC Agency or PPC Specialist? How to Choose (and What PPC Management Includes) | ppc agency (6,600) + ppc management (1,900) · post | [brief](blog-briefs/ppc-agency.md) |
+| 58 | todo | Meta | Facebook Ads for Financial Advisors: Getting Leads Within Meta's Financial Ad Rules | facebook ads for financial advisors (110) + insurance agents (50) + mortgage brokers (40) · guide | [brief](blog-briefs/facebook-ads-for-financial-advisors.md) |
 | 57 | todo | Google | Google Ads for Nonprofits: Google Ad Grants, the Rules and When to Pay for Ads | google ad grants (4,400) + google ads for nonprofits (590) · guide | [brief](blog-briefs/google-ads-for-nonprofits.md) |
+| 60 | todo | Meta | Facebook Ads for Cleaning Businesses: Booked Jobs and Repeat Clients | facebook ads for cleaning business (110) · guide | [brief](blog-briefs/facebook-ads-for-cleaning-business.md) |
 | 59 | todo | Google | Google Ads for SaaS: Getting Trials and Demos Without Paying for Every "Free Tool" Search | google ads for saas (110) · guide | [brief](blog-briefs/google-ads-for-saas.md) |
-| 26 | hold: cluster mode until 2027-02-15 | Google | Why Are My Google Ads Not Working? 9 Things I Check First | google ads not working (90) + Search Console cluster · post | [brief](blog-briefs/why-are-my-google-ads-not-working.md) |
-| 58 | hold: cluster mode until 2027-02-15 | Meta | Facebook Ads for Financial Advisors: Getting Leads Within Meta's Financial Ad Rules | facebook ads for financial advisors (110) + insurance agents (50) + mortgage brokers (40) · guide | [brief](blog-briefs/facebook-ads-for-financial-advisors.md) |
-| 60 | hold: cluster mode until 2027-02-15 | Meta | Facebook Ads for Cleaning Businesses: Booked Jobs and Repeat Clients | facebook ads for cleaning business (110) · guide | [brief](blog-briefs/facebook-ads-for-cleaning-business.md) |
-| 61 | hold: cluster mode until 2027-02-15 | Meta | Facebook Ads for Interior Designers: Getting Project Leads Worth a Call | facebook ads for interior designers (110) + meta ads for interior design (10) = 120 · guide | [brief](blog-briefs/facebook-ads-for-interior-designers.md) |
-| 64 | hold: cluster mode until 2027-02-15 | Google | Google Ads for B2B: How to Get Qualified Leads, Not Just Form Fills | google ads for b2b (140) · guide | [brief](blog-briefs/google-ads-for-b2b.md) |
-| 65 | hold: cluster mode until 2027-02-15 | Meta | Facebook Ads for Plastic Surgeons and Aesthetic Clinics: Consults, Within Meta's Rules | facebook ads for plastic surgeons (140) + aesthetic clinics (10) = 150 · guide | [brief](blog-briefs/facebook-ads-for-plastic-surgeons.md) |
-| 67 | hold: cluster mode until 2027-02-15 | Meta | TikTok Ads vs Facebook Ads: Which One Should a Small Business Use? | are tiktok ads worth it (140) + tiktok ads vs facebook ads (20) + facebook ads vs tiktok ads (20) + is tiktok ads better than facebook ads (10) = 190; most demand is "are tiktok ads worth it", give it its own H2 · post | [brief](blog-briefs/tiktok-ads-vs-facebook-ads.md) |
+| 61 | todo | Meta | Facebook Ads for Interior Designers: Getting Project Leads Worth a Call | facebook ads for interior designers (110) + meta ads for interior design (10) = 120 · guide | [brief](blog-briefs/facebook-ads-for-interior-designers.md) |
+| 62 | todo | Google | White Label PPC: How Agencies Outsource Google Ads Without Losing the Client | white label ppc (260) + white label google ads (210) + white label ppc agency (140) + white label google ads management (110) + outsource ppc (70, incl. ppc outsourcing) = 790 · post | [brief](blog-briefs/white-label-ppc.md) |
+| 63 | todo | Meta | Facebook Ads Consultant: When You Need an Audit, Advice or Someone to Run It | facebook ads consultant (70) + meta ads consultant (50) = 120 · post | [brief](blog-briefs/facebook-ads-consultant.md) |
+| 64 | todo | Google | Google Ads for B2B: How to Get Qualified Leads, Not Just Form Fills | google ads for b2b (140) · guide | [brief](blog-briefs/google-ads-for-b2b.md) |
+| 65 | todo | Meta | Facebook Ads for Plastic Surgeons and Aesthetic Clinics: Consults, Within Meta's Rules | facebook ads for plastic surgeons (140) + aesthetic clinics (10) = 150 · guide | [brief](blog-briefs/facebook-ads-for-plastic-surgeons.md) |
+| 68 | todo | Google | Google Ads Agency in Dubai: What It Costs, What Clicks Cost and How to Choose | google ads agency dubai (260, UAE only) + ppc agency dubai (260) · post | [brief](blog-briefs/google-ads-agency-dubai.md) |
+| 67 | todo | Meta | TikTok Ads vs Facebook Ads: Which One Should a Small Business Use? | are tiktok ads worth it (140) + tiktok ads vs facebook ads (20) + facebook ads vs tiktok ads (20) + is tiktok ads better than facebook ads (10) = 190; most demand is "are tiktok ads worth it", give it its own H2 · post | [brief](blog-briefs/tiktok-ads-vs-facebook-ads.md) |
+| 70 | todo | Google | Google Partner Agency: What the Badge Means (and Doesn't) When You're Hiring | google partner agency (110) + premier partner agency (20) + ads partner agency (10) + certified partner agency (10) = 150; google partners directory 880 · post | [brief](blog-briefs/google-partner-agency.md) |
+| 69 | todo | Meta | Facebook Ads for Plumbers, Electricians and HVAC: Jobs Booked Before the Emergency | facebook ads for plumbers (140) + electricians (50, KP 13 Dec) + hvac (30) = 220 · guide | [brief](blog-briefs/facebook-ads-for-plumbers.md) |
+| 71 | todo | Meta | Facebook Ads Management: What It Includes, Week by Week, and What to Ask | facebook ads management (74,000, mostly 'ads manager' tool searches); clean hire intent re-checked 13 Dec: facebook ads management services (320) + meta ads management (260) = 580 · post | [brief](blog-briefs/facebook-ads-management.md) |
 | 66 | hold: under 100 searches/mo (gate 1) | Google | Google Ads for Events: How to Sell Tickets and Fill Seats Before the Date | google ads for events (30) + event ticket sale (10) + how to promote an event on google (10) + concerts (—) = 50 (KP 13 Dec) | [brief](blog-briefs/google-ads-for-events.md) |
 | 72 | hold: under 100 searches/mo (gate 1) | Google | Google Ads for Education: How Colleges and Training Institutes Turn Searches Into Enrolments | google ads for education (20) + colleges (10) + educational institutions (10) + higher education (—) + universities (—) = 40 (KP 13 Dec) | [brief](blog-briefs/google-ads-for-education.md) |
 | 33 | hold: under 100 searches/mo (gate 1) | Google | Google Ads for Schools and Colleges | google ads for schools (40) | [brief](blog-briefs/google-ads-for-schools.md) |
