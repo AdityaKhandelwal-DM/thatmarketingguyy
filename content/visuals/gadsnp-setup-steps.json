@@ -1,0 +1,16 @@
+{
+  "type": "steps",
+  "eyebrow": "Set-up order",
+  "title": "Nonprofit Google Ads in six moves",
+  "highlight": "six moves",
+  "platforms": ["google-ads"],
+  "steps": [
+    { "title": "Apply and verify", "detail": "Follow your country's steps" },
+    { "title": "Set up tracking", "detail": "Test every action first" },
+    { "title": "Build tight campaigns", "detail": "One theme each" },
+    { "title": "Match ads to searches", "detail": "Send to the right page" },
+    { "title": "Read search terms", "detail": "Every week, add negatives" },
+    { "title": "Keep it active", "detail": "A named owner, a weekly slot" }
+  ],
+  "takeaway": "Tracking comes before ads. The grant is judged on results."
+}

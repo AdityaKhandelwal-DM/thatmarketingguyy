@@ -65,6 +65,8 @@ You do. Whether it's ads or SEO, your Google Ads account and Google Business Pro
 
 If your business serves people near a shop or office, my [step-by-step guide to Google Ads for a local business](/blog/google-ads-for-local-business) shows how I set it up. If paid search looks like the right first step, you can [hire a Google Ads expert](/google-ads-expert) who will show you the numbers every month.
 
+A nonprofit with a Google Ad Grants budget starts from a different place, since the ad budget is free; I cover how that works in my guide to [Google Ads for nonprofits](/blog/google-ads-for-nonprofits).
+
 ## The short version
 
 Need leads soon and have search demand? Start with Google Ads. Have more time than money? Start with SEO and your Google Business Profile. Once ads show you what converts, add the other.
