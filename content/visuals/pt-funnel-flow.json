@@ -1,0 +1,16 @@
+{
+  "type": "flow",
+  "eyebrow": "Hypothetical example, not a client",
+  "title": "From lead to paying client",
+  "highlight": "paying client",
+  "platforms": ["meta"],
+  "steps": [
+    { "label": "Leads", "value": "10", "note": "From the ad" },
+    { "label": "Replied", "value": "6", "note": "Message within the hour" },
+    { "label": "Intro session", "value": "3", "note": "Booked" },
+    { "label": "Attended", "value": "2", "note": "Turned up" },
+    { "label": "Joined", "value": "1", "note": "Worth $960 in fees (example)" }
+  ],
+  "leak": 2,
+  "takeaway": "Example: 1 lead in 10 joins, so each lead is worth about $96 in fees."
+}

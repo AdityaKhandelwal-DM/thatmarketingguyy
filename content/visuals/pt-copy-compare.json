@@ -1,0 +1,19 @@
+{
+  "type": "compare",
+  "eyebrow": "Meta's personal attributes rule",
+  "title": "Fitness ad copy: risky vs safer",
+  "highlight": "risky vs safer",
+  "platforms": ["meta"],
+  "left": {
+    "name": "Risky",
+    "rows": [["Opens with", "\"Struggling with your weight?\""], ["Talks about", "The viewer's body"], ["Promises", "\"Lose 10 kg in 30 days\""]],
+    "verdict": "Implies you know something about them."
+  },
+  "right": {
+    "name": "Safer",
+    "rows": [["Opens with", "\"Free first session in [Suburb]\""], ["Talks about", "The session and the coach"], ["Promises", "A clear first visit"]],
+    "verdict": "Describes the service, not the person.",
+    "good": true
+  },
+  "takeaway": "Check Meta's current policy and your local rules before launch."
+}
