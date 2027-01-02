@@ -1,0 +1,10 @@
+{
+  "type": "compare",
+  "eyebrow": "Hypothetical example",
+  "title": "Optimising for sign-ups vs paid customers",
+  "highlight": "paid customers",
+  "platforms": ["google-ads"],
+  "left": { "name": "Counting every sign-up", "rows": [["Spend", "$3,000"], ["Trials at $30", "100"], ["Paid (6 in 100)", "6"], ["Per paid customer", "$500"]], "verdict": "Cheapest trials, dearest customers" },
+  "right": { "name": "Importing paid customers", "rows": [["Spend", "$2,750"], ["Trials at $50", "55"], ["Paid (1 in 5)", "11"], ["Per paid customer", "$250"]], "verdict": "Dearer trials, half the cost per customer", "good": true },
+  "takeaway": "Made-up numbers to show the maths, not results."
+}

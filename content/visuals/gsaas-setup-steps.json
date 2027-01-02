@@ -1,0 +1,16 @@
+{
+  "type": "steps",
+  "eyebrow": "Set-up order",
+  "title": "Google Ads for SaaS in six moves",
+  "highlight": "six moves",
+  "platforms": ["google-ads"],
+  "steps": [
+    { "title": "Pick the goal", "detail": "Trial or demo, one at first" },
+    { "title": "Choose countries", "detail": "Where you sell and can support" },
+    { "title": "Build one tier", "detail": "Solution keywords, tight groups" },
+    { "title": "Add the negatives", "detail": "Free, jobs, login, open source" },
+    { "title": "Track the sign-up", "detail": "Then import the paid ones" },
+    { "title": "Judge on paid", "detail": "Not on trials alone" }
+  ],
+  "takeaway": "Add the next tier only when the first one pays."
+}

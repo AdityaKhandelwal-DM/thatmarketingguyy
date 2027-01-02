@@ -1,0 +1,15 @@
+{
+  "type": "map",
+  "eyebrow": "The Keyword Tier Map",
+  "title": "Four keyword tiers for a SaaS account",
+  "highlight": "Four keyword tiers",
+  "platforms": ["google-ads"],
+  "columns": ["Tier", "What they type", "First move"],
+  "rows": [
+    { "name": "Problem", "cells": ["how to track client invoices", "Test small, judge on paid"] },
+    { "name": "Solution", "cells": ["invoicing software for freelancers", "Start here, tight negatives"] },
+    { "name": "Competitor", "cells": ["[rival] alternative", "Own page, no rival name in ads"] },
+    { "name": "Brand", "cells": ["[your name] pricing", "Cheap, protect it, run separately"] }
+  ],
+  "takeaway": "Examples are made up. Judge each tier on paid customers."
+}

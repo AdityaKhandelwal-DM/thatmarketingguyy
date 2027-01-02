@@ -120,4 +120,6 @@ Ask each candidate three things: who will work on my account, who owns it, and w
 
 If you want to [hire a Google Ads expert](/google-ads-expert) who works on your account personally, start by looking at the [results](/results), including the campaigns that failed. Then [get in touch](/contact) with your business, your budget and what you've tried. I'll tell you honestly whether Google Ads makes sense for you yet, and if an agency would suit you better, I'll say so.
 
+If your product is software, I wrote a separate guide to [Google Ads for SaaS](/blog/google-ads-for-saas), because a trial sign-up and a paying customer are different things.
+
 For the Facebook side of the same decision, read [how to hire a Facebook ads expert](/blog/how-to-hire-a-facebook-ads-expert).
