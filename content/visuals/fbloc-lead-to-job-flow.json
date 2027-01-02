@@ -1,0 +1,16 @@
+{
+  "type": "flow",
+  "eyebrow": "Hypothetical example",
+  "title": "Same $1,000, different follow-up",
+  "highlight": "follow-up",
+  "platforms": ["meta"],
+  "steps": [
+    { "label": "Ad spend", "value": "$1,000", "note": "$40 a lead" },
+    { "label": "Leads", "value": "25" },
+    { "label": "Reached by phone", "value": "12 of 25", "note": "20 with a callback in the hour" },
+    { "label": "Quotes", "value": "5", "note": "8 when reached fast" },
+    { "label": "Jobs booked", "value": "3", "note": "5 when reached fast" }
+  ],
+  "leak": 2,
+  "takeaway": "Slow: $333 a job. Fast: $200 a job. Made-up numbers."
+}

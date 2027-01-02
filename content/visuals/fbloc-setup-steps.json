@@ -1,0 +1,15 @@
+{
+  "type": "steps",
+  "eyebrow": "Set-up order",
+  "title": "A local campaign in five moves",
+  "highlight": "five moves",
+  "platforms": ["meta"],
+  "steps": [
+    { "title": "Know your break-even", "detail": "Profit per job sets the ceiling" },
+    { "title": "One service, one area", "detail": "Tight radius, one clear offer" },
+    { "title": "Choose the contact method", "detail": "Form for details, chat for speed" },
+    { "title": "Use real photos", "detail": "Two or three ads from your own jobs" },
+    { "title": "Own the inbox", "detail": "One person, a reply within the hour" }
+  ],
+  "takeaway": "Run it a full month before you judge it."
+}
