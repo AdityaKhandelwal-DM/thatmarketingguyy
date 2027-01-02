@@ -125,6 +125,21 @@ A local account doesn't need daily fiddling, but it does need a short weekly loo
 
 Fifteen minutes a week on this does more than any new campaign type. It's also the list I go through on a first [Google Ads consultation call](/blog/google-ads-consultation) with a store owner.
 
+## Google Ads for your type of local business
+
+The steps above hold for any business people visit or call. What changes from one trade to the next is the conversion you track, the searches worth paying for and the rules Google applies. I've written a separate guide for each of these:
+
+- **Plumbers, HVAC and electricians:** emergency searches, ad hours that match when someone answers the phone, and Local Services Ads. [Google Ads for plumbers and home services](/blog/google-ads-for-plumbers).
+- **Contractors, roofers and landscapers:** fewer, higher-value jobs, seasonality and a longer wait between the lead and the signed quote. [Google Ads for contractors](/blog/google-ads-for-contractors).
+- **Lawyers and law firms:** some of the most expensive clicks on Google, campaigns split by practice area and proper call intake. [Google Ads for law firms](/blog/google-ads-for-law-firms).
+- **Dentists and medical practices:** cost per patient enquiry and what I set up in the first 90 days. [Google Ads for medical practices](/blog/medical-practice-google-ads).
+- **Therapists and counsellors:** Google's health ad rules and tracking that keeps client details private. [Google Ads for therapists](/blog/google-ads-for-therapists).
+- **Restaurants:** calls, directions and bookings per outlet, and budgets set around busy hours. [Google Ads for restaurants](/blog/google-ads-for-restaurants).
+- **Hotels:** direct bookings instead of paying a booking site's commission. [Google Ads for hotels](/blog/google-ads-for-hotels).
+- **Real estate agents:** seller valuation searches, buyer area searches and the housing ad rules. [Google Ads for real estate](/blog/google-ads-for-real-estate).
+
+If your trade qualifies, Google's pay-per-lead product may beat Search ads for you: [Local Services Ads explained](/blog/google-local-services-ads). For what other small businesses got from Search and Performance Max, see [Google Ads success stories from small businesses](/blog/google-ads-for-small-business).
+
 ## Frequently asked questions
 
 ### Can Google Ads track store visits?

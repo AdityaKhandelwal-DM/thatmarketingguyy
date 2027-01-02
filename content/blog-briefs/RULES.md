@@ -144,6 +144,37 @@ site adds a quiet line under the post automatically.
 - Keep at least 10 rows in the queue that pass all gates; research more when
   it drops below that.
 
+## 3a. Cluster mode (3 Jan – 15 Feb 2027)
+
+Search Console in December showed rising impressions but most of them at
+position 41 or lower, with one post on page 1. The site covers many topics
+once each. For six weeks new writing goes deeper into three topic groups
+instead of wider (map: `content/blog-briefs/CLUSTERS.md`, code:
+`lib/clusters.ts`).
+
+- **Only the three focus groups get new posts:** hiring someone to run your
+  ads, what ads cost, and ads for local and service businesses. In the local
+  group, only the other-platform pair of a guide that already exists
+  (e.g. facebook-ads-for-plumbers next to google-ads-for-plumbers). Rows
+  outside these are on `hold: cluster mode until 2027-02-15`.
+- **At most three new posts a week** (Monday to Sunday, counting merged posts
+  and open `blog/` PRs opened that week). On a fourth writing day, write
+  nothing new and say so; refreshes don't count.
+- **Gate 6 in cluster mode:** the limit for the three focus groups is four
+  posts per group in any 30 days instead of two. Platforms still alternate,
+  and gate 3 (one question, one page) is checked strictly, since posts in one
+  group sit close together.
+- **Every new post joins its group in the same PR:** add its slug to the
+  group in `lib/clusters.ts`; link the hub in the first half of the body with
+  a descriptive anchor; link at least two posts of the same group where they
+  help; add a line linking the new post to the hub (the hub's list of guides,
+  or the service page's list via `SERVICE_GUIDES`).
+- **Refreshes first:** the refresh routine takes the rows marked
+  `cluster` in the refresh backlog, in order, before any other refresh row.
+- **Review on 15 Feb 2027** with Search Console: share of impressions on
+  pages 1–2 for each group, clicks, and which hubs moved. Then decide whether
+  to continue, widen or go back to the normal rules.
+
 ## 4. Never
 
 - Pages made for search engines instead of people, or posts that rewrite a

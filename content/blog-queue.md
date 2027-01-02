@@ -29,6 +29,17 @@ Vol = monthly US Google searches from AnswerThePublic (30 Sep 2026). "n/m" =
 not measured yet. "Also answer" = real questions people type; each gets its own
 H2/H3 in the searcher's wording.
 
+**Cluster mode, 3 Jan – 15 Feb 2027 (RULES.md section 3a):** new posts only
+in the three focus groups in `content/blog-briefs/CLUSTERS.md` (hiring, cost,
+local and service businesses), at most three a week. While it lasts, this
+note overrides "take the first todo row":
+
+- **Take rows in this order** (first one that passes the gates and has no
+  open PR): 47 · 23 · 46 · 63 · 68 · 69 · 62 · 71 · 70 · 36.
+- **On hold until 2027-02-15** (outside the focus groups, don't write even
+  if marked todo): 26 · 58 · 60 · 61 · 64 · 65 · 67.
+- Rows 21, 54, 57 and 59 already have approved PRs publishing 3–6 Jan.
+
 | # | Status | Platform | Working title | Target keyword (vol) | Also answer |
 |---|---|---|---|---|---|
 | 0 | done 2026-08-02 | Meta | Why Are My Facebook Ads Not Working? | why are my facebook ads not working | — |
@@ -138,11 +149,23 @@ coaches (40), social media agency Dubai (organic social intent).
 
 ## Refresh backlog (existing posts with bigger keywords — 1 refresh per 6 new posts)
 
+In cluster mode (RULES.md 3a) take the `cluster:` rows first, in order; the
+cost rows further down are folded into cluster rows 2 and 3.
+
 Volumes: Keyword Planner, 20 Nov 2026, US+UK+AU+SG+UAE. Refresh = retitle /
 add sections and FAQ for the bigger keyword, set `updated:`; never change the URL.
 
 | Post | Bigger keyword to target | Volume | Status |
 |---|---|---|---|
+| /blog/how-to-hire-a-facebook-ads-expert | cluster 1 (hiring): the open refresh PR #75 (facebook ads specialist + meta ads specialist + meta ads expert) | ~480 | cluster: in review (PR #75) |
+| /blog/google-ads-cost-per-day | cluster 2 (cost hub): the 2027 update and the "average cost per click" H2 + FAQ rows below, done as one refresh; add a short "Costs on other platforms" section linking facebook-ads-cost, instagram-ads-cost, youtube-ads-cost and the budget calculator | 5,400 + 590 | cluster: todo |
+| /blog/facebook-ads-cost | cluster 3 (cost, Meta side): the 2027 update row below; clearer answer first; link back to google-ads-cost-per-day and instagram-ads-cost | 1,900 + 4,400 | cluster: todo |
+| /blog/google-ads-management | cluster 4 (hiring): GSC 28 d to 24 Dec position 32.2 with 50 impressions; match the title and H2s to the queries it shows for (pull them first), add FAQ, link /google-ads-expert | GSC | cluster: todo |
+| /blog/google-ads-for-contractors | cluster 5 (local): GSC position 25.3 with 20 impressions (published 19 Dec); add the roofer / landscaper / remodeler questions it shows for, link the local hub and google-ads-for-plumbers | GSC | cluster: todo |
+| /blog/how-to-hire-a-google-ads-consultant | cluster 6 (hiring): GSC position 25.0 but impressions fell 88 → 7 after google-ads-consultation took the "consultant" queries; decide the split with the 9 Jan query check first, then deepen (1,263 words) | 880 | cluster: todo (not before 2027-01-09) |
+| /blog/google-ads-consultation | cluster 7 (hiring): position 31.3, 287 impressions; retitled in PR #70 on 26 Dec, so check CTR on 9 Jan before touching it again | GSC | cluster: todo (not before 2027-01-09) |
+| /blog/google-ads-for-small-business | cluster 8 (local): position 35.1, 267 impressions; retitled in PR #70 on 26 Dec, check on 9 Jan; below case-study length (1,231 words) | GSC | cluster: todo (not before 2027-01-09) |
+| /blog/google-ads-for-law-firms | cluster 9 (local): 622 impressions at position 82 (the most of any post); pull its queries, tighten the title to the "google ads for lawyers" wording and answer the cost questions first | 260 + 320 | cluster: todo |
 | /blog/google-ads-cost-per-day | google ads cost | 5,400 | done 2026-11-20 |
 | /blog/facebook-ads-cost | facebook ads cost (plus "instagram ads cost" link) | 1,900 | done 2026-11-20 |
 | /blog/facebook-ads-for-real-estate | facebook ads for real estate agents + realtors | 480 + 480 | done 2026-11-20 |

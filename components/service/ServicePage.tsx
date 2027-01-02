@@ -51,6 +51,12 @@ export interface ServicePageProps {
    * rank: approach, decision framework, fees, how to choose, onboarding.
    */
   article?: { eyebrow: string; heading: string; markdown: string };
+  /**
+   * Blog posts for people still deciding, listed after the long-form guide.
+   * This page is the hub of the "hiring" topic group (lib/clusters.ts), so it
+   * links to every hiring post for its platform.
+   */
+  guides?: { heading: string; posts: { slug: string; title: string; description: string }[] };
   remote: { title: string; desc: string }[];
   steps: { title: string; desc: string }[];
   faqs: FAQItem[];
@@ -259,6 +265,26 @@ export default function ServicePage(p: ServicePageProps) {
               className="prose-post"
               dangerouslySetInnerHTML={{ __html: renderMarkdown(fillStats(p.article.markdown)) }}
             />
+          </div>
+        </section>
+      )}
+
+      {/* ══ GUIDES FOR PEOPLE STILL DECIDING ══════════════════════════════════ */}
+      {p.guides && p.guides.posts.length > 0 && (
+        <section className="py-10 md:py-14">
+          <div className="w-full max-w-[760px] mx-auto px-4 sm:px-6 lg:px-10">
+            <span className="eyebrow block mb-4">Still deciding?</span>
+            <h2 className="text-[clamp(22px,3.3vw,36px)] font-bold text-text-primary mb-6">{p.guides.heading}</h2>
+            <ul className="flex flex-col gap-5">
+              {p.guides.posts.map((g) => (
+                <li key={g.slug}>
+                  <Link href={`/blog/${g.slug}`} className="text-[17px] font-semibold text-primary hover:text-primary-dark">
+                    {g.title}
+                  </Link>
+                  <p className="text-[14px] text-text-secondary mt-1 leading-relaxed">{g.description}</p>
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
       )}
