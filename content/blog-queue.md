@@ -155,7 +155,7 @@ add sections and FAQ for the bigger keyword, set `updated:`; never change the UR
 | /blog/facebook-ads-agency-or-freelancer-cost | facebook advertising agency + meta ads agency + facebook ads services | 2,900 + 880 + 320 | done 2026-12-13 |
 | /blog/google-ads-expert-vs-agency | google ads specialist + google ads freelancer | 1,000 + 320 | done 2026-12-13 |
 | /blog/facebook-ads-vs-google-ads-for-local-business | google ads vs facebook ads | 590 | todo |
-| /blog/how-to-hire-a-facebook-ads-expert | facebook ads specialist + meta ads specialist + meta ads expert | ~480 | todo |
+| /blog/how-to-hire-a-facebook-ads-expert | facebook ads specialist + meta ads specialist + meta ads expert | ~480 | done 2027-01-02 (PR) |
 | /blog/medical-practice-google-ads | google ads for doctors + google ads for healthcare | 110 + 110 | todo |
 | /blog/google-ads-cost-per-day | google ads cost per click (add an H2 + FAQ "What is the average cost per click on Google Ads?") | 590 | todo |
 | /blog/are-facebook-ads-worth-it-for-small-business | facebook ads for business + are facebook ads worth it (924 words, no FAQ: add an H2 per question and a FAQ, post length is 1,800–2,800) | 4,400 + 210 | done 2026-12-13 |
